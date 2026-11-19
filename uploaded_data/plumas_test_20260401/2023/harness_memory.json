@@ -1,0 +1,21 @@
+{
+  "plumas_test_20260401_2023": {
+    "auditee_name": "PLUMAS COUNTY COMMUNITY DEVELOPMENT COMMISSION",
+    "last_run": "2026-06-12T14:13:46",
+    "validation_passed": false,
+    "risk_level": "High",
+    "report_path": "",
+    "steps": {
+      "load_documents": "completed",
+      "extract_tables": "completed",
+      "validate_totals": "pending",
+      "query_erp": "pending",
+      "compare_values": "pending",
+      "generate_report": "pending",
+      "query_previous_results": "pending",
+      "assess_major_programs": "completed",
+      "save_audit_trail": "completed",
+      "return_result": "completed"
+    }
+  }
+}

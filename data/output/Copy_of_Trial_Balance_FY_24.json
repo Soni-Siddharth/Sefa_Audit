@@ -1,0 +1,902 @@
+[
+    {
+        "STRING":"0000-1001",
+        "FUND_CODE":"0000",
+        "GL_CODE":1001,
+        "ACCOUNT":"Chase Bank",
+        "TYPE":"Asset",
+        "Balance":1104427.8600000001,
+        "Map_No":10000,
+        "Map Description":"Cash and Cash Equivalents"
+    },
+    {
+        "STRING":"0000-1005",
+        "FUND_CODE":"0000",
+        "GL_CODE":1005,
+        "ACCOUNT":"PayPal",
+        "TYPE":"Asset",
+        "Balance":10594.6,
+        "Map_No":10000,
+        "Map Description":"Cash and Cash Equivalents"
+    },
+    {
+        "STRING":"0000-1010",
+        "FUND_CODE":"0000",
+        "GL_CODE":1010,
+        "ACCOUNT":"Petty Cash",
+        "TYPE":"Asset",
+        "Balance":101.36,
+        "Map_No":10000,
+        "Map Description":"Cash and Cash Equivalents"
+    },
+    {
+        "STRING":"0000-1012",
+        "FUND_CODE":"0000",
+        "GL_CODE":1012,
+        "ACCOUNT":"Petty Cash for Refugees",
+        "TYPE":"Asset",
+        "Balance":3375.0,
+        "Map_No":10000,
+        "Map Description":"Cash and Cash Equivalents"
+    },
+    {
+        "STRING":"0000-1100",
+        "FUND_CODE":"0000",
+        "GL_CODE":1100,
+        "ACCOUNT":"Accounts Receivable",
+        "TYPE":"Asset",
+        "Balance":615104.39,
+        "Map_No":12100,
+        "Map Description":"Grants Receivable"
+    },
+    {
+        "STRING":"0000-1102",
+        "FUND_CODE":"0000",
+        "GL_CODE":1102,
+        "ACCOUNT":"Pledges Receivable",
+        "TYPE":"Asset",
+        "Balance":271177.58,
+        "Map_No":12500,
+        "Map Description":"Pledges Receivable"
+    },
+    {
+        "STRING":"0000-1103",
+        "FUND_CODE":"0000",
+        "GL_CODE":1103,
+        "ACCOUNT":"Allowance on Pledges Receivable",
+        "TYPE":"Asset",
+        "Balance":-5249.0,
+        "Map_No":12500,
+        "Map Description":"Pledges Receivable"
+    },
+    {
+        "STRING":"0000-1260",
+        "FUND_CODE":"0000",
+        "GL_CODE":1260,
+        "ACCOUNT":"Grant Rev Not Billed",
+        "TYPE":"Asset",
+        "Balance":1726113.21,
+        "Map_No":12100,
+        "Map Description":"Grants Receivable"
+    },
+    {
+        "STRING":"0000-1262",
+        "FUND_CODE":"0000",
+        "GL_CODE":1262,
+        "ACCOUNT":"Deposits",
+        "TYPE":"Asset",
+        "Balance":29174.76,
+        "Map_No":12800,
+        "Map Description":"Deposit"
+    },
+    {
+        "STRING":"0000-1402",
+        "FUND_CODE":"0000",
+        "GL_CODE":1402,
+        "ACCOUNT":"RBC- Endowment",
+        "TYPE":"Asset",
+        "Balance":525083.5,
+        "Map_No":11000,
+        "Map Description":"Investment"
+    },
+    {
+        "STRING":"0000-1404",
+        "FUND_CODE":"0000",
+        "GL_CODE":1404,
+        "ACCOUNT":"RBC",
+        "TYPE":"Asset",
+        "Balance":277185.43,
+        "Map_No":11000,
+        "Map Description":"Investment"
+    },
+    {
+        "STRING":"0000-1406",
+        "FUND_CODE":"0000",
+        "GL_CODE":1406,
+        "ACCOUNT":"JSV Investment",
+        "TYPE":"Asset",
+        "Balance":172807.82,
+        "Map_No":11000,
+        "Map Description":"Investment"
+    },
+    {
+        "STRING":"0000-1202",
+        "FUND_CODE":"0000",
+        "GL_CODE":1202,
+        "ACCOUNT":"Inventory - Gift Cards",
+        "TYPE":"Asset",
+        "Balance":2361.0,
+        "Map_No":13000,
+        "Map Description":"Inventory"
+    },
+    {
+        "STRING":"0000-1250",
+        "FUND_CODE":"0000",
+        "GL_CODE":1250,
+        "ACCOUNT":"Prepaid Expenses",
+        "TYPE":"Asset",
+        "Balance":45258.89,
+        "Map_No":14000,
+        "Map Description":"Prepaid Expenses"
+    },
+    {
+        "STRING":"0000-1902",
+        "FUND_CODE":"0000",
+        "GL_CODE":1902,
+        "ACCOUNT":"Right of Use Assets Accumulated",
+        "TYPE":"Asset",
+        "Balance":-25155.0,
+        "Map_No":16000,
+        "Map Description":"Right of Use Assets"
+    },
+    {
+        "STRING":"0000-1901",
+        "FUND_CODE":"0000",
+        "GL_CODE":1901,
+        "ACCOUNT":"Right of Use Asset",
+        "TYPE":"Asset",
+        "Balance":368045.0,
+        "Map_No":16000,
+        "Map Description":"Right of Use Assets"
+    },
+    {
+        "STRING":"0000-1520",
+        "FUND_CODE":"0000",
+        "GL_CODE":1520,
+        "ACCOUNT":"Accumulated Depreciation",
+        "TYPE":"Asset",
+        "Balance":-33952.0,
+        "Map_No":15500,
+        "Map Description":"Accumulated Depreciation"
+    },
+    {
+        "STRING":"0000-1502",
+        "FUND_CODE":"0000",
+        "GL_CODE":1502,
+        "ACCOUNT":"Equipment",
+        "TYPE":"Asset",
+        "Balance":40391.01,
+        "Map_No":15000,
+        "Map Description":"Property & Equipment"
+    },
+    {
+        "STRING":"0000-2000",
+        "FUND_CODE":"0000",
+        "GL_CODE":2000,
+        "ACCOUNT":"Accounts Payable",
+        "TYPE":"Liability",
+        "Balance":-795251.45,
+        "Map_No":21000,
+        "Map Description":"Accounts Payable"
+    },
+    {
+        "STRING":"0000-2010",
+        "FUND_CODE":"0000",
+        "GL_CODE":2010,
+        "ACCOUNT":"Divvy - Credit Card",
+        "TYPE":"Liability",
+        "Balance":-10988.59,
+        "Map_No":24000,
+        "Map Description":"Other Current Liability"
+    },
+    {
+        "STRING":"0000-2132",
+        "FUND_CODE":"0000",
+        "GL_CODE":2132,
+        "ACCOUNT":"Payroll Tax Liabilities:State Withholding",
+        "TYPE":"Liability",
+        "Balance":-1080.98,
+        "Map_No":22200,
+        "Map Description":"Payroll Liabilities"
+    },
+    {
+        "STRING":"0000-2133",
+        "FUND_CODE":"0000",
+        "GL_CODE":2133,
+        "ACCOUNT":"Payroll Tax Liabilities:Federal Withholding",
+        "TYPE":"Liability",
+        "Balance":-34009.28,
+        "Map_No":22200,
+        "Map Description":"Payroll Liabilities"
+    },
+    {
+        "STRING":"0000-2131",
+        "FUND_CODE":"0000",
+        "GL_CODE":2131,
+        "ACCOUNT":"Payroll Tax Liabilities:SUI",
+        "TYPE":"Liability",
+        "Balance":-1048.7,
+        "Map_No":22200,
+        "Map Description":"Payroll Liabilities"
+    },
+    {
+        "STRING":"0000-2157",
+        "FUND_CODE":"0000",
+        "GL_CODE":2157,
+        "ACCOUNT":"401B \/ FLAP 'ER liability",
+        "TYPE":"Liability",
+        "Balance":-23111.71,
+        "Map_No":22000,
+        "Map Description":"Accrued Expenses"
+    },
+    {
+        "STRING":"0000-2154",
+        "FUND_CODE":"0000",
+        "GL_CODE":2154,
+        "ACCOUNT":"Garnishments",
+        "TYPE":"Liability",
+        "Balance":-308.65,
+        "Map_No":24000,
+        "Map Description":"Other Current Liability"
+    },
+    {
+        "STRING":"0000-2158",
+        "FUND_CODE":"0000",
+        "GL_CODE":2158,
+        "ACCOUNT":"403B EE Liability",
+        "TYPE":"Liability",
+        "Balance":-10573.61,
+        "Map_No":22000,
+        "Map Description":"Accrued Expenses"
+    },
+    {
+        "STRING":"0000-2101",
+        "FUND_CODE":"0000",
+        "GL_CODE":2101,
+        "ACCOUNT":"Accrued Payroll",
+        "TYPE":"Liability",
+        "Balance":-26300.82,
+        "Map_No":22000,
+        "Map Description":"Accrued Expenses"
+    },
+    {
+        "STRING":"0000-2200",
+        "FUND_CODE":"0000",
+        "GL_CODE":2200,
+        "ACCOUNT":"Accrued Expenses",
+        "TYPE":"Liability",
+        "Balance":-217916.5,
+        "Map_No":22000,
+        "Map Description":"Accrued Expenses"
+    },
+    {
+        "STRING":"0000-2205",
+        "FUND_CODE":"0000",
+        "GL_CODE":2205,
+        "ACCOUNT":"Accrued Vacation",
+        "TYPE":"Liability",
+        "Balance":-157988.05,
+        "Map_No":22500,
+        "Map Description":"Accrued Compensation"
+    },
+    {
+        "STRING":"0000-2210",
+        "FUND_CODE":"0000",
+        "GL_CODE":2210,
+        "ACCOUNT":"Deferred Revenue",
+        "TYPE":"Liability",
+        "Balance":-1054229.3899999999,
+        "Map_No":24000,
+        "Map Description":"Deferred Revenue"
+    },
+    {
+        "STRING":"0000-2701",
+        "FUND_CODE":"0000",
+        "GL_CODE":2701,
+        "ACCOUNT":"Lease liability Long-term",
+        "TYPE":"Liability",
+        "Balance":-342890.0,
+        "Map_No":25000,
+        "Map Description":"Lease liabilitiy Long term"
+    },
+    {
+        "STRING":"0000-3005",
+        "FUND_CODE":"0000",
+        "GL_CODE":3005,
+        "ACCOUNT":"Net Assets With Restrictions",
+        "TYPE":"Equity",
+        "Balance":-2336369.6499999999,
+        "Map_No":31000,
+        "Map Description":"Purpose and time restrictions"
+    },
+    {
+        "STRING":"0000-3010",
+        "FUND_CODE":"0000",
+        "GL_CODE":3010,
+        "ACCOUNT":"Net Assets Without Restrictions",
+        "TYPE":"Equity",
+        "Balance":-114778.03,
+        "Map_No":32000,
+        "Map Description":"Without Donor Restrictions"
+    },
+    {
+        "STRING":"0000-3015",
+        "FUND_CODE":"0000",
+        "GL_CODE":3015,
+        "ACCOUNT":"Net Asset Allocation",
+        "TYPE":"Equity",
+        "Balance":-1590506.02,
+        "Map_No":32000,
+        "Map Description":"Without Donor Restrictions"
+    },
+    {
+        "STRING":"0000-4000",
+        "FUND_CODE":"0000",
+        "GL_CODE":4000,
+        "ACCOUNT":"Contracts",
+        "TYPE":"Revenue",
+        "Balance":-8394106.2899999991,
+        "Map_No":41000,
+        "Map Description":"Contract and awards"
+    },
+    {
+        "STRING":"0000-4300",
+        "FUND_CODE":"0000",
+        "GL_CODE":4300,
+        "ACCOUNT":"Donations & Fundraising",
+        "TYPE":"Revenue",
+        "Balance":-50.0,
+        "Map_No":43000,
+        "Map Description":"Donations"
+    },
+    {
+        "STRING":"0000-4315",
+        "FUND_CODE":"0000",
+        "GL_CODE":4315,
+        "ACCOUNT":"Donations & Fundraising - Other",
+        "TYPE":"Revenue",
+        "Balance":9351.13,
+        "Map_No":43000,
+        "Map Description":"Donations"
+    },
+    {
+        "STRING":"0000-4310",
+        "FUND_CODE":"0000",
+        "GL_CODE":4310,
+        "ACCOUNT":"Endowment Donation",
+        "TYPE":"Revenue",
+        "Balance":-520130.01,
+        "Map_No":43000,
+        "Map Description":"Donations"
+    },
+    {
+        "STRING":"0000-4302",
+        "FUND_CODE":"0000",
+        "GL_CODE":4302,
+        "ACCOUNT":"Services Where Most Needed",
+        "TYPE":"Revenue",
+        "Balance":-51617.89,
+        "Map_No":53000,
+        "Map Description":"Professional Services"
+    },
+    {
+        "STRING":"0000-4390",
+        "FUND_CODE":"0000",
+        "GL_CODE":4390,
+        "ACCOUNT":"Donations & Fundraising:In-Kind Donations",
+        "TYPE":"Revenue",
+        "Balance":-34712.01,
+        "Map_No":43500,
+        "Map Description":"In-Kind Donations"
+    },
+    {
+        "STRING":"0000-4304",
+        "FUND_CODE":"0000",
+        "GL_CODE":4304,
+        "ACCOUNT":"Donations & Fundraising:Tributes and Donations",
+        "TYPE":"Revenue",
+        "Balance":-311362.24,
+        "Map_No":43000,
+        "Map Description":"Donations"
+    },
+    {
+        "STRING":"0000-4403",
+        "FUND_CODE":"0000",
+        "GL_CODE":4403,
+        "ACCOUNT":"Good Day JFS! 2024  Expense",
+        "TYPE":"Revenue",
+        "Balance":48163.92,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-4402",
+        "FUND_CODE":"0000",
+        "GL_CODE":4402,
+        "ACCOUNT":"Good Day JFS",
+        "TYPE":"Revenue",
+        "Balance":-200841.82,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-",
+        "FUND_CODE":"0000",
+        "GL_CODE":4403,
+        "ACCOUNT":"Counseling and Homecare Fees",
+        "TYPE":"Revenue",
+        "Balance":-12179.1,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-4110",
+        "FUND_CODE":"0000",
+        "GL_CODE":4110,
+        "ACCOUNT":"Grants",
+        "TYPE":"Revenue",
+        "Balance":-60000.0,
+        "Map_No":42000,
+        "Map Description":"Grants"
+    },
+    {
+        "STRING":"0000-4102",
+        "FUND_CODE":"0000",
+        "GL_CODE":4102,
+        "ACCOUNT":"CAL AIM --Services Home Care Income",
+        "TYPE":"Revenue",
+        "Balance":-75.0,
+        "Map_No":45000,
+        "Map Description":"Program Fees"
+    },
+    {
+        "STRING":"0000-4120",
+        "FUND_CODE":"0000",
+        "GL_CODE":4120,
+        "ACCOUNT":"Chai House Income",
+        "TYPE":"Revenue",
+        "Balance":-100000.0,
+        "Map_No":41000,
+        "Map Description":"Contract and awards"
+    },
+    {
+        "STRING":"0000-4156",
+        "FUND_CODE":"0000",
+        "GL_CODE":4156,
+        "ACCOUNT":"Other foundations",
+        "TYPE":"Revenue",
+        "Balance":-95000.0,
+        "Map_No":42000,
+        "Map Description":"Grants"
+    },
+    {
+        "STRING":"0000-4600",
+        "FUND_CODE":"0000",
+        "GL_CODE":4600,
+        "ACCOUNT":"Investment Income",
+        "TYPE":"Revenue",
+        "Balance":-176083.77,
+        "Map_No":46000,
+        "Map Description":"Other Income"
+    },
+    {
+        "STRING":"0000-4999",
+        "FUND_CODE":"0000",
+        "GL_CODE":4999,
+        "ACCOUNT":"Use of Restricted Funds",
+        "TYPE":"Revenue",
+        "Balance":-2522775.1400000001,
+        "Map_No":47000,
+        "Map Description":"Use of Restricted Funds"
+    },
+    {
+        "STRING":"0000-6410",
+        "FUND_CODE":"0000",
+        "GL_CODE":6410,
+        "ACCOUNT":"In-kind donation Expense",
+        "TYPE":"Expense",
+        "Balance":21247.77,
+        "Map_No":55500,
+        "Map Description":"Occupancy"
+    },
+    {
+        "STRING":"0000-6600",
+        "FUND_CODE":"0000",
+        "GL_CODE":6600,
+        "ACCOUNT":"Operating Expenses",
+        "TYPE":"Expense",
+        "Balance":13.13,
+        "Map_No":53500,
+        "Map Description":"Advertising"
+    },
+    {
+        "STRING":"0000-6602",
+        "FUND_CODE":"0000",
+        "GL_CODE":6602,
+        "ACCOUNT":"Advertising",
+        "TYPE":"Expense",
+        "Balance":2909.16,
+        "Map_No":53500,
+        "Map Description":"Advertising"
+    },
+    {
+        "STRING":"0000-6604",
+        "FUND_CODE":"0000",
+        "GL_CODE":6604,
+        "ACCOUNT":"Bank and Credit Card Charge",
+        "TYPE":"Expense",
+        "Balance":7863.1,
+        "Map_No":54000,
+        "Map Description":"Office Expenses"
+    },
+    {
+        "STRING":"0000-6606",
+        "FUND_CODE":"0000",
+        "GL_CODE":6606,
+        "ACCOUNT":"Conference and Meetings",
+        "TYPE":"Expense",
+        "Balance":30788.06,
+        "Map_No":54500,
+        "Map Description":"Conference and Meetings"
+    },
+    {
+        "STRING":"0000-6630",
+        "FUND_CODE":"0000",
+        "GL_CODE":6630,
+        "ACCOUNT":"Office Expenses",
+        "TYPE":"Expense",
+        "Balance":87066.78,
+        "Map_No":54000,
+        "Map Description":"Office Expenses"
+    },
+    {
+        "STRING":"0000-6632",
+        "FUND_CODE":"0000",
+        "GL_CODE":6632,
+        "ACCOUNT":"Postage",
+        "TYPE":"Expense",
+        "Balance":8171.93,
+        "Map_No":54000,
+        "Map Description":"Office Expenses"
+    },
+    {
+        "STRING":"0000-6631",
+        "FUND_CODE":"0000",
+        "GL_CODE":6631,
+        "ACCOUNT":"Dues and Subscriptions",
+        "TYPE":"Expense",
+        "Balance":66394.18,
+        "Map_No":54000,
+        "Map Description":"Office Expenses"
+    },
+    {
+        "STRING":"0000-6800",
+        "FUND_CODE":"0000",
+        "GL_CODE":6800,
+        "ACCOUNT":"Professional Services",
+        "TYPE":"Expense",
+        "Balance":0.0,
+        "Map_No":53000,
+        "Map Description":"Professional Services"
+    },
+    {
+        "STRING":"0000-6804",
+        "FUND_CODE":"0000",
+        "GL_CODE":6804,
+        "ACCOUNT":"HR",
+        "TYPE":"Expense",
+        "Balance":9620.0,
+        "Map_No":53000,
+        "Map Description":"Professional Services"
+    },
+    {
+        "STRING":"0000-6802",
+        "FUND_CODE":"0000",
+        "GL_CODE":6802,
+        "ACCOUNT":"Other Services",
+        "TYPE":"Expense",
+        "Balance":161164.71,
+        "Map_No":53000,
+        "Map Description":"Professional Services"
+    },
+    {
+        "STRING":"0000-6808",
+        "FUND_CODE":"0000",
+        "GL_CODE":6808,
+        "ACCOUNT":"Legal",
+        "TYPE":"Expense",
+        "Balance":64262.5,
+        "Map_No":53000,
+        "Map Description":"Professional Services"
+    },
+    {
+        "STRING":"0000-6806",
+        "FUND_CODE":"0000",
+        "GL_CODE":6806,
+        "ACCOUNT":"Accounting",
+        "TYPE":"Expense",
+        "Balance":257245.0,
+        "Map_No":53000,
+        "Map Description":"Professional Services"
+    },
+    {
+        "STRING":"0000-6636",
+        "FUND_CODE":"0000",
+        "GL_CODE":6636,
+        "ACCOUNT":"Travel",
+        "TYPE":"Expense",
+        "Balance":15876.61,
+        "Map_No":54500,
+        "Map Description":"Conference and Meetings"
+    },
+    {
+        "STRING":"0000-6640",
+        "FUND_CODE":"0000",
+        "GL_CODE":6640,
+        "ACCOUNT":"Volunteer Expense",
+        "TYPE":"Expense",
+        "Balance":3077.15,
+        "Map_No":54000,
+        "Map Description":"Office Expenses"
+    },
+    {
+        "STRING":"0000-6514",
+        "FUND_CODE":"0000",
+        "GL_CODE":6514,
+        "ACCOUNT":"Security",
+        "TYPE":"Expense",
+        "Balance":80194.0,
+        "Map_No":54000,
+        "Map Description":"Office Expenses"
+    },
+    {
+        "STRING":"0000-6590",
+        "FUND_CODE":"0000",
+        "GL_CODE":6590,
+        "ACCOUNT":"Depreciation Expense",
+        "TYPE":"Expense",
+        "Balance":3285.0,
+        "Map_No":56000,
+        "Map Description":"Depreciation"
+    },
+    {
+        "STRING":"0000-6504",
+        "FUND_CODE":"0000",
+        "GL_CODE":6504,
+        "ACCOUNT":"Storage - Admin",
+        "TYPE":"Expense",
+        "Balance":2142.0,
+        "Map_No":54000,
+        "Map Description":"Office Expenses"
+    },
+    {
+        "STRING":"0000-6506",
+        "FUND_CODE":"0000",
+        "GL_CODE":6506,
+        "ACCOUNT":"Repairs & Maint",
+        "TYPE":"Expense",
+        "Balance":11305.17,
+        "Map_No":54000,
+        "Map Description":"Office Expenses"
+    },
+    {
+        "STRING":"0000-6508",
+        "FUND_CODE":"0000",
+        "GL_CODE":6508,
+        "ACCOUNT":"Property Insurance",
+        "TYPE":"Expense",
+        "Balance":9450.11,
+        "Map_No":56500,
+        "Map Description":"Insurance"
+    },
+    {
+        "STRING":"0000-6510",
+        "FUND_CODE":"0000",
+        "GL_CODE":6510,
+        "ACCOUNT":"IT\/Internet Service",
+        "TYPE":"Expense",
+        "Balance":104995.88,
+        "Map_No":55000,
+        "Map Description":"IT Services"
+    },
+    {
+        "STRING":"0000-6512",
+        "FUND_CODE":"0000",
+        "GL_CODE":6512,
+        "ACCOUNT":"Occupancy",
+        "TYPE":"Expense",
+        "Balance":277957.01,
+        "Map_No":55500,
+        "Map Description":"Occupancy"
+    },
+    {
+        "STRING":"0000-6118",
+        "FUND_CODE":"0000",
+        "GL_CODE":6118,
+        "ACCOUNT":"Indirect - Retirement Benefits",
+        "TYPE":"Expense",
+        "Balance":92824.98,
+        "Map_No":55500,
+        "Map Description":"Occupancy"
+    },
+    {
+        "STRING":"0000-6117",
+        "FUND_CODE":"0000",
+        "GL_CODE":6117,
+        "ACCOUNT":"Indirect - Benefits Insurance",
+        "TYPE":"Expense",
+        "Balance":381025.5,
+        "Map_No":52000,
+        "Map Description":"Employee Benefits"
+    },
+    {
+        "STRING":"0000-6116",
+        "FUND_CODE":"0000",
+        "GL_CODE":6116,
+        "ACCOUNT":"Indirect - Workers Comp Ins",
+        "TYPE":"Expense",
+        "Balance":74246.38,
+        "Map_No":52000,
+        "Map Description":"Employee Benefits"
+    },
+    {
+        "STRING":"0000-6115",
+        "FUND_CODE":"0000",
+        "GL_CODE":6115,
+        "ACCOUNT":"Indirect - Payroll Taxes",
+        "TYPE":"Expense",
+        "Balance":272241.37,
+        "Map_No":51500,
+        "Map Description":"Payroll Taxes"
+    },
+    {
+        "STRING":"0000-6021",
+        "FUND_CODE":"0000",
+        "GL_CODE":6021,
+        "ACCOUNT":"Indirect - Vacation Accrual",
+        "TYPE":"Expense",
+        "Balance":45443.89,
+        "Map_No":22500,
+        "Map Description":"Accrued Compensation"
+    },
+    {
+        "STRING":"0000-6015",
+        "FUND_CODE":"0000",
+        "GL_CODE":6015,
+        "ACCOUNT":"Indirect Labor",
+        "TYPE":"Expense",
+        "Balance":3335307.9500000002,
+        "Map_No":52000,
+        "Map Description":"Employee Benefits"
+    },
+    {
+        "STRING":"0000-6135",
+        "FUND_CODE":"0000",
+        "GL_CODE":6135,
+        "ACCOUNT":"Staffing & Hiring",
+        "TYPE":"Expense",
+        "Balance":4858.0,
+        "Map_No":53000,
+        "Map Description":"Professional Services"
+    },
+    {
+        "STRING":"0000-5208",
+        "FUND_CODE":"0000",
+        "GL_CODE":5208,
+        "ACCOUNT":"Homecare",
+        "TYPE":"Expense",
+        "Balance":4779641.1600000001,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-5202",
+        "FUND_CODE":"0000",
+        "GL_CODE":5202,
+        "ACCOUNT":"Direct Assistance",
+        "TYPE":"Expense",
+        "Balance":313626.24,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-5204",
+        "FUND_CODE":"0000",
+        "GL_CODE":5204,
+        "ACCOUNT":"Housing",
+        "TYPE":"Expense",
+        "Balance":1475027.5700000001,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-5212",
+        "FUND_CODE":"0000",
+        "GL_CODE":5212,
+        "ACCOUNT":"Emergency Assistance:Phones",
+        "TYPE":"Expense",
+        "Balance":17624.56,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-5214",
+        "FUND_CODE":"0000",
+        "GL_CODE":5214,
+        "ACCOUNT":"Professional",
+        "TYPE":"Expense",
+        "Balance":14757.93,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-5216",
+        "FUND_CODE":"0000",
+        "GL_CODE":5216,
+        "ACCOUNT":"Emergency Assistance:Supplies",
+        "TYPE":"Expense",
+        "Balance":28493.29,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-5218",
+        "FUND_CODE":"0000",
+        "GL_CODE":5218,
+        "ACCOUNT":"Storage",
+        "TYPE":"Expense",
+        "Balance":24929.0,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-5220",
+        "FUND_CODE":"0000",
+        "GL_CODE":5220,
+        "ACCOUNT":"Transportation",
+        "TYPE":"Expense",
+        "Balance":29568.8,
+        "Map_No":52500,
+        "Map Description":"Grants expenses"
+    },
+    {
+        "STRING":"0000-7012",
+        "FUND_CODE":"0000",
+        "GL_CODE":7012,
+        "ACCOUNT":"Restricted Contributions",
+        "TYPE":"Revenue",
+        "Balance":-618127.52,
+        "Map_No":47000,
+        "Map Description":"Use of Restricted Funds"
+    },
+    {
+        "STRING":"0000-7014",
+        "FUND_CODE":"0000",
+        "GL_CODE":7014,
+        "ACCOUNT":"Releases From Restrictions",
+        "TYPE":"Revenue",
+        "Balance":2522775.1400000001,
+        "Map_No":47000,
+        "Map Description":"Use of Restricted Funds"
+    },
+    {
+        "STRING":"0000-8020",
+        "FUND_CODE":"0000",
+        "GL_CODE":8020,
+        "ACCOUNT":"Other Expenses",
+        "TYPE":"Expense",
+        "Balance":-7369.25,
+        "Map_No":54000,
+        "Map Description":"Office Expenses"
+    }
+]

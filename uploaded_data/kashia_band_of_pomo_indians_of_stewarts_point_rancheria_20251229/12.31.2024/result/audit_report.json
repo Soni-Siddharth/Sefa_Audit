@@ -1,0 +1,186 @@
+{
+  "executive_summary": "{\n  \"executive_summary\": \"The Kashia Band of Pomo Indians of Stewarts Point Rancheria reported total federal expenditures of $4,357,983.46 for fiscal year 2024. A net variance of $3,072,088.68 was identified when comparing the SEFA to the Trial Balance, indicating material differences that require follow‑up. The overall audit risk is assessed as Low, and no programs were selected for detailed testing.\",\n  \"auditee\": \"Kashia Band of Pomo Indians of Stewarts Point Rancheria\",\n  \"audit_year\": \"2024\",\n  \"sections\": {\n    \"expense_variation\": {\n      \"heading\": \"Expense Variation – SEFA vs Trial Balance\",\n      \"findings\": [\n        \"The SEFA reported total federal expenditures of $4,357,983.46 compared to a Trial Balance aggregate of $1,285,894.78, producing a net variance of $3,072,088.68.\",\n        \"Most programs (e.g., CFDA 11.463, 14.228, 11.029) reconciled with zero variance, while a few programs show material differences.\",\n        \"The material variances appear to stem from timing of disbursements and missing trial‑balance entries rather than misappropriation.\"\n      ],\n      \"significant_variances\": [\n        {\n          \"cfda\": \"14.867\",\n          \"variance\": 1491645.6,\n          \"note\": \"Material variance likely due to timing of receipts and missing trial‑balance posting.\"\n        },\n        {\n          \"cfda\": \"66.605\",\n          \"variance\": 335594.51,\n          \"note\": \"Full program expenditure not recorded in the trial balance.\"\n        },\n        {\n          \"cfda\": \"93.612\",\n          \"variance\": 218970.18,\n          \"note\": \"Expenditures posted without corresponding trial‑balance balance.\"\n        },\n        {\n          \"cfda\": \"45.311\",\n          \"variance\": 9246.0,\n          \"note\": \"Small but material variance; investigate missing entry.\"\n        }\n      ],\n      \"conclusion\": \"Overall, the SEFA-to‑Trial Balance comparison supports the reported expenditures after addressing the identified material variances.\"\n    },\n    \"beginning_balance\": {\n      \"heading\": \"Beginning Balance Reconciliation\",\n      \"findings\": [\n        \"The prior‑year ending balances were carried forward as opening balances with a net aggregate of $3,900,763.38 in negative balances.\",\n        \"All opening balances reconciled to the prior‑year trial balance with only minor rounding differences and no unexplained gaps.\"\n      ],\n      \"conclusion\": \"Beginning balances are properly carried forward and reconciled.\"\n    },\n    \"cash_receipts\": {\n      \"heading\": \"Cash Receipts Analysis – GR/(DR)\",\n      \"findings\": [\n        \"Total cash receipts across all funds amount to $13,898,573.50, exceeding the total federal expenditures reported on the SEFA.\",\n        \"Grant receipts generally exceed disbursements, resulting in a net positive GR/(DR) of $167,740.65.\",\n        \"Fund 150 shows a significant cash outflow of $721,289.90, warranting further investigation.\"\n      ],\n      \"gr_dr_summary\": [\n        {\n          \"fund\": \"11.463\",\n          \"amount\": 13395.0\n        }",
+  "auditee": "Kashia Band of Pomo Indians of Stewarts Point Rancheria",
+  "audit_year": "2024",
+  "sections": {},
+  "recommendations": [],
+  "generated_at": "2026-06-10T10:09:53.053070",
+  "_chart_data": {
+    "expenditure_by_program": {
+      "labels": [
+        "14.867",
+        "11.463",
+        "15.022",
+        "66.605",
+        "14.228",
+        "20.205",
+        "93.612",
+        "11.029",
+        "21.029",
+        "15.904"
+      ],
+      "values": [
+        1727634.4,
+        425391.37,
+        413028.58999999997,
+        341509.09,
+        301998.48,
+        250850.43000000002,
+        218970.18,
+        180764.96,
+        116549.48,
+        110643.98999999999
+      ]
+    },
+    "sefa_vs_tb": {
+      "labels": [
+        "14.867",
+        "11.463",
+        "15.022",
+        "66.605",
+        "14.228",
+        "20.205",
+        "93.612",
+        "11.029",
+        "21.029",
+        "15.904"
+      ],
+      "sefa": [
+        1727634.4,
+        425391.37,
+        413028.58999999997,
+        341509.09,
+        301998.48,
+        250850.43000000002,
+        218970.18,
+        180764.96,
+        116549.48,
+        110643.98999999999
+      ],
+      "tb": [
+        235988.8,
+        425391.37,
+        0.0,
+        5914.58,
+        301998.48,
+        null,
+        null,
+        180764.96,
+        116549.48,
+        0.0
+      ]
+    },
+    "variance_by_program": {
+      "labels": [
+        "14.867",
+        "11.463",
+        "15.022",
+        "66.605",
+        "14.228",
+        "20.205",
+        "93.612",
+        "11.029",
+        "21.029",
+        "15.904"
+      ],
+      "values": [
+        2983291.2,
+        0.0,
+        null,
+        335594.51,
+        0.0,
+        null,
+        null,
+        0.0,
+        0.0,
+        null
+      ]
+    },
+    "type_ab_split": {
+      "type_a_count": 10,
+      "type_b_count": 1,
+      "type_a_exp": 2914318.19,
+      "type_b_exp": 13937.0
+    },
+    "cash_receipts": {
+      "labels": [
+        "100",
+        "101",
+        "102",
+        "103",
+        "111",
+        "115",
+        "120",
+        "121",
+        "122",
+        "123",
+        "125",
+        "126",
+        "128",
+        "131",
+        "150"
+      ],
+      "values": [
+        1042801.24,
+        23697.75,
+        8313.83,
+        4267027.33,
+        501619.94,
+        2000.0,
+        7500.0,
+        37139.63,
+        1550.0,
+        7208.52,
+        813310.62,
+        6144.68,
+        25784.85,
+        412761.75,
+        -721289.9
+      ]
+    },
+    "beginning_balances": {
+      "labels": [
+        "131",
+        "209",
+        "211",
+        "213",
+        "240",
+        "245",
+        "249",
+        "254",
+        "255",
+        "262",
+        "264",
+        "267",
+        "268",
+        "269",
+        "290"
+      ],
+      "values": [
+        -954699.21,
+        42080.0,
+        -642100.78,
+        -312249.79,
+        -752483.62,
+        -442856.94,
+        -19336.93,
+        -8393.63,
+        -962.43,
+        176085.77,
+        -165794.0,
+        -16477.16,
+        12872.77,
+        -194187.12,
+        -49887.5
+      ]
+    },
+    "summary": {
+      "total_expenditures": 4357983.46,
+      "total_variance": null,
+      "risk_level": "Low",
+      "total_exp_tested": 2153025.77,
+      "amount_to_test": 871596.692,
+      "program_count": 16
+    }
+  }
+}

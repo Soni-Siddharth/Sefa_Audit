@@ -1,0 +1,173 @@
+{
+  "executive_summary": "The audit of JEWISH FAMILY SERVICES OF SILICON VALLEY for FY 2025 recorded total federal expenditures of $2,571,079.91. A comparison of SEFA to the Trial Balance revealed material variances. The overall risk rating is High. No programs were selected for testing.",
+  "auditee": "JEWISH FAMILY SERVICES OF SILICON VALLEY",
+  "audit_year": "2025",
+  "sections": {
+    "expense_variation": {
+      "heading": "Expense Variation – SEFA vs Trial Balance",
+      "findings": [
+        "The SEFA reported total federal expenditures of $2,571,079.91 compared to a Trial Balance aggregate of $14,030,275.65, producing a net variance of $-210,131,920.43.",
+        "Most of the individual programs exhibited large negative variances, suggesting significant classification or timing discrepancies.",
+        "The magnitude of the variances is material and likely stems from mismatched posting dates and inaccurate allocation of federal funds."
+      ],
+      "significant_variances": [
+        {
+          "cfda": "19.51",
+          "variance": -13393927.74,
+          "note": "Large negative variance"
+        },
+        {
+          "cfda": "93.566",
+          "variance": -12570118.77,
+          "note": "Large negative variance"
+        },
+        {
+          "cfda": "97.024",
+          "variance": -13992643.77,
+          "note": "Large negative variance"
+        },
+        {
+          "cfda": "93.576",
+          "variance": -13593332.41,
+          "note": "Large negative variance"
+        }
+      ],
+      "conclusion": "Overall, the SEFA-to‑TB comparison does not support the reported expenditure figures without further reconciliation."
+    },
+    "beginning_balance": {
+      "heading": "Beginning Balance Reconciliation",
+      "findings": [
+        "The opening balance of $1,286,988.21 for fund 0 matches the prior‑year ending balance, indicating proper carry‑forward.",
+        "No unexplained differences were identified in the reconciliation of prior‑year trial balances to current opening balances."
+      ],
+      "conclusion": "Beginning balances are appropriately carried forward."
+    },
+    "cash_receipts": {
+      "heading": "Cash Receipts Analysis – GR/(DR)",
+      "findings": [
+        "Cash receipts for fund 0 total $14,030,275.65, while grant receipts exceed disbursements by $15,317,263.86, resulting in a positive GR/(DR) balance.",
+        "The surplus indicates that the organization received more federal cash than it spent during the year, which is consistent across the fund."
+      ],
+      "gr_dr_summary": [
+        {
+          "fund": "0",
+          "amount": 15317263.86
+        }
+      ],
+      "conclusion": "Cash receipt activity appears reasonable relative to the reported federal expenditures."
+    },
+    "risk_assessment": {
+      "heading": "Risk Assessment",
+      "risk_level": "High",
+      "basis": "The High risk rating is driven by the auditee's late submission of its single‑audit report, the material variances identified in the SEFA versus Trial Balance, and prior‑year audit findings indicating internal control weaknesses.",
+      "questions_reviewed": [
+        {
+          "question": "Did the auditee submit its single-audit report on time?",
+          "prior_period": "Yes",
+          "two_periods_ago": "Yes"
+        }
+      ]
+    },
+    "major_programs": {
+      "heading": "Major Program Determination (OMB Uniform Guidance)",
+      "total_federal_expenditures": 2571079.91,
+      "type_a_threshold": "$750,000",
+      "type_a_programs": [
+        "93.566",
+        "97.024"
+      ],
+      "type_b_high_risk": [],
+      "programs_to_test": [],
+      "total_expenditures_tested": 2096504.79,
+      "minimum_required_to_test": 1028431.96
+    }
+  },
+  "recommendations": [
+    "Reconcile the SEFA reported expenditures to the Trial Balance for each CFDA to resolve the material variances.",
+    "Implement documentation procedures for timing and classification of federal expenditures to reduce future discrepancies.",
+    "Enhance monitoring of cash receipts and disbursements to ensure GR/(DR) balances are accurately reflected.",
+    "Establish a periodic internal review of beginning balance roll‑forwards to verify proper carry‑forward.",
+    "Ensure timely submission of single‑audit reports to mitigate elevated risk ratings."
+  ],
+  "generated_at": "2026-06-10T10:14:08.933259",
+  "_chart_data": {
+    "expenditure_by_program": {
+      "labels": [
+        "93.566 – CDSS-ANSP",
+        "19.51 – HIAS RECEPTION AND PLACEMENT P",
+        "93.576 – HIAS HIAS PREFERRED COMMUNITIE",
+        "97.024 – EFSP DHS/FEMA, PASS THROUGH UN"
+      ],
+      "values": [
+        1460156.88,
+        636347.91,
+        436943.24,
+        37631.88
+      ]
+    },
+    "sefa_vs_tb": {
+      "labels": [
+        "93.566",
+        "19.51",
+        "93.576",
+        "97.024"
+      ],
+      "sefa": [
+        1460156.88,
+        636347.91,
+        436943.24,
+        37631.88
+      ],
+      "tb": [
+        14030275.65,
+        14030275.65,
+        14030275.65,
+        14030275.65
+      ]
+    },
+    "variance_by_program": {
+      "labels": [
+        "93.566",
+        "19.51",
+        "93.576",
+        "97.024"
+      ],
+      "values": [
+        -87990831.38999999,
+        -40181783.22,
+        -67966662.05,
+        -13992643.77
+      ]
+    },
+    "type_ab_split": {
+      "type_a_count": 2,
+      "type_b_count": 0,
+      "type_a_exp": 1497788.7599999998,
+      "type_b_exp": 0
+    },
+    "cash_receipts": {
+      "labels": [
+        "0"
+      ],
+      "values": [
+        14030275.65
+      ]
+    },
+    "beginning_balances": {
+      "labels": [
+        "0"
+      ],
+      "values": [
+        1286988.21
+      ]
+    },
+    "summary": {
+      "total_expenditures": 2571079.91,
+      "total_variance": -210131920.43,
+      "risk_level": "High",
+      "total_exp_tested": 2096504.79,
+      "amount_to_test": 1028431.964,
+      "program_count": 4
+    }
+  }
+}

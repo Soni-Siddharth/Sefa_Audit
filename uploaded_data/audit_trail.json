@@ -1,0 +1,72 @@
+{
+  "card_id": "",
+  "year": "",
+  "auditee_name": "",
+  "compliance_year": "",
+  "risk_level": "Low",
+  "validation_passed": false,
+  "validation_issues": [],
+  "cash_receipt_time_seconds": 0.0,
+  "steps": {
+    "load_documents": {
+      "status": "completed",
+      "started_at": "2026-06-09T14:47:32",
+      "finished_at": "2026-06-09T14:47:32",
+      "summary": "Located 0 file(s): ",
+      "error": ""
+    },
+    "extract_tables": {
+      "status": "completed",
+      "started_at": "2026-06-09T14:47:32",
+      "finished_at": "2026-06-09T14:47:32",
+      "summary": "SEFA=0, TB=0, GL=0",
+      "error": ""
+    },
+    "validate_totals": {
+      "status": "skipped",
+      "started_at": "2026-06-09T14:47:32",
+      "finished_at": "",
+      "summary": "SEFA or TB data not available.",
+      "error": ""
+    },
+    "query_erp": {
+      "status": "skipped",
+      "started_at": "2026-06-09T14:47:32",
+      "finished_at": "",
+      "summary": "Missing SEFA / TB / GL data.",
+      "error": ""
+    },
+    "compare_values": {
+      "status": "completed",
+      "started_at": "2026-06-09T14:47:32",
+      "finished_at": "2026-06-09T14:47:32",
+      "summary": "GR/DR rows=0, cash-receipt funds=0, time=0.0s",
+      "error": ""
+    },
+    "generate_report": {
+      "status": "completed",
+      "started_at": "2026-06-09T14:47:32",
+      "finished_at": "2026-06-09T14:48:10",
+      "summary": "Saved D:\\CODE\\Sefa-Audit_new\\results\\audit__sefa_analysis.xlsx",
+      "error": ""
+    },
+    "save_audit_trail": {
+      "status": "running",
+      "started_at": "2026-06-09T14:48:10",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    },
+    "return_result": {
+      "status": "pending",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    }
+  },
+  "llm_analysis": {
+    "executive_summary": "The SEFA audit did not pass validation, although no specific issues were identified and the overall risk is assessed as low. This suggests that the failure may be due to missing or incomplete documentation rather than substantive control weaknesses. We recommend the auditee review the submission requirements, resolve any gaps in the supporting evidence, and resubmit the data for re\u2011validation. A follow\u2011up review should be scheduled shortly after the corrections are made to confirm that the valid"
+  },
+  "report_path": "D:\\CODE\\Sefa-Audit_new\\results\\audit__sefa_analysis.xlsx"
+}

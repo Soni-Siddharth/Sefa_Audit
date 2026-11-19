@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEFA Agent Harness — Interactive Architecture Guide</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-primary: #ffffff;
+            --bg-secondary: #f5f5f5;
+            --bg-tertiary: #efefef;
+            --text-primary: #1a1a1a;
+            --text-secondary: #666;
+            --border: #ddd;
+            --accent-blue: #0066cc;
+            --accent-teal: #00a878;
+            --accent-purple: #7c3aed;
+            --accent-amber: #d97706;
+            --accent-coral: #ff6b6b;
+            --accent-gray: #999;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-primary: #1a1a1a;
+                --bg-secondary: #2d2d2d;
+                --bg-tertiary: #404040;
+                --text-primary: #e0e0e0;
+                --text-secondary: #aaa;
+                --border: #444;
+                --accent-blue: #5b9fd9;
+                --accent-teal: #4ecdc4;
+                --accent-purple: #a78bfa;
+                --accent-amber: #fbbf24;
+                --accent-coral: #ff9999;
+            }
+        }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg-primary); color: var(--text-primary); line-height: 1.6; overflow-x: hidden; }
+        header { background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue)); color: white; padding: 2rem; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        header p { font-size: 1.1rem; opacity: 0.95; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+        .section { margin-bottom: 3rem; background: var(--bg-secondary); border-radius: 12px; padding: 2rem; border: 1px solid var(--border); }
+        .section h2 { font-size: 1.8rem; margin-bottom: 1rem; color: var(--accent-purple); }
+        .section > p { color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 0.95rem; }
+        svg { display: block; margin: 1.5rem auto; max-width: 100%; background: var(--bg-primary); border-radius: 8px; border: 1px solid var(--border); }
+        .node { cursor: pointer; transition: opacity 0.2s; }
+        .node:hover rect, .node:hover circle { opacity: 0.85; filter: brightness(1.1); }
+        .explanation-panel { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 1000; align-items: center; justify-content: center; }
+        .explanation-panel.active { display: flex; }
+        .explanation-content { background: var(--bg-primary); border-radius: 12px; padding: 2rem; max-width: 600px; max-height: 80vh; overflow-y: auto; box-shadow: 0 20px 60px rgba(0,0,0,0.3); position: relative; }
+        .explanation-content h3 { font-size: 1.5rem; margin-bottom: 1rem; color: var(--accent-purple); }
+        .explanation-content p { color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.8; }
+        .explanation-content code { background: var(--bg-tertiary); padding: 2px 6px; border-radius: 4px; font-family: 'Courier New', monospace; font-size: 0.9rem; }
+        .explanation-content pre { background: var(--bg-tertiary); padding: 1rem; border-radius: 8px; overflow-x: auto; margin: 1rem 0; font-size: 0.85rem; }
+        .close-btn { position: absolute; top: 1rem; right: 1rem; background: var(--bg-secondary); border: none; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 20px; color: var(--text-primary); }
+        .close-btn:hover { background: var(--border); }
+        .issue-box { background: rgba(220, 38, 38, 0.1); border-left: 4px solid #dc2626; padding: 1rem; border-radius: 6px; margin: 1rem 0; }
+        .issue-box strong { color: #dc2626; }
+        .info-box { background: rgba(59, 130, 246, 0.1); border-left: 4px solid #3b82f6; padding: 1rem; border-radius: 6px; margin: 1rem 0; }
+        .legend { display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.5rem 0; font-size: 0.9rem; }
+        .legend-item { display: flex; align-items: center; gap: 8px; }
+        .legend-color { width: 24px; height: 24px; border-radius: 4px; border: 1px solid var(--border); }
+        footer { text-align: center; padding: 2rem; color: var(--text-secondary); border-top: 1px solid var(--border); margin-top: 3rem; }
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8rem; }
+            .explanation-content { margin: 1rem; max-width: calc(100% - 2rem); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏗️ SEFA Agent Harness</h1>
+        <p>Interactive Architecture Guide — Click any element to learn more</p>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>📋 8-Step Pipeline</h2>
+            <p>The core orchestration loop that runs when you call <code>SEFAHarness.run()</code>. Each step reads from and writes to the shared <code>AuditAgentState</code> object.</p>
+
+            <svg width="100%" viewBox="0 0 900 900" role="img">
+                <defs>
+                    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M2 1L8 5L2 9" fill="none" stroke="#666" stroke-width="1.5" stroke-linecap="round"/>
+                    </marker>
+                </defs>
+
+                <text x="450" y="30" font-size="18" font-weight="bold" text-anchor="middle" fill="var(--text-primary)">8-Step Linear Pipeline</text>
+
+                <g class="node" onclick="showExplanation('step1')">
+                    <rect x="50" y="60" width="800" height="90" rx="8" fill="#00a878" opacity="0.15" stroke="#00a878" stroke-width="1.5"/>
+                    <text x="70" y="90" font-size="14" font-weight="bold" fill="var(--accent-teal)">Step 1: load_documents</text>
+                    <text x="70" y="115" font-size="12" fill="var(--text-secondary)">Scans uploaded_data folder → classifies files by pattern → populates state.raw_files</text>
+                </g>
+                <line x1="450" y1="150" x2="450" y2="170" stroke="#ccc" stroke-width="2" marker-end="url(#arrow)"/>
+
+                <g class="node" onclick="showExplanation('step2')">
+                    <rect x="50" y="170" width="800" height="90" rx="8" fill="#00a878" opacity="0.15" stroke="#00a878" stroke-width="1.5"/>
+                    <text x="70" y="200" font-size="14" font-weight="bold" fill="var(--accent-teal)">Step 2: extract_tables</text>
+                    <text x="70" y="225" font-size="12" fill="var(--text-secondary)">Reads CSV/Excel → normalizes columns → LLM schema check</text>
+                </g>
+                <line x1="450" y1="260" x2="450" y2="280" stroke="#ccc" stroke-width="2" marker-end="url(#arrow)"/>
+
+                <g class="node" onclick="showExplanation('step3')">
+                    <rect x="50" y="280" width="800" height="90" rx="8" fill="#7c3aed" opacity="0.15" stroke="#7c3aed" stroke-width="1.5"/>
+                    <text x="70" y="310" font-size="14" font-weight="bold" fill="var(--accent-purple)">Step 3: validate_totals</text>
+                    <text x="70" y="335" font-size="12" fill="var(--text-secondary)">SEFAProcessor calculations → variance scan → LLM anomaly analysis</text>
+                </g>
+                <line x1="450" y1="370" x2="450" y2="390" stroke="#ccc" stroke-width="2" marker-end="url(#arrow)"/>
+
+                <g class="node" onclick="showExplanation('step4')">
+                    <rect x="50" y="390" width="800" height="90" rx="8" fill="#7c3aed" opacity="0.15" stroke="#7c3aed" stroke-width="1.5"/>
+                    <text x="70" y="420" font-size="14" font-weight="bold" fill="var(--accent-purple)">Step 4: query_erp</text>
+                    <text x="70" y="445" font-size="12" fill="var(--text-secondary)">Filter TB and GL by keywords → LLM fund classification</text>
+                </g>
+                <line x1="450" y1="480" x2="450" y2="500" stroke="#ccc" stroke-width="2" marker-end="url(#arrow)"/>
+
+                <g class="node" onclick="showExplanation('step5')">
+                    <rect x="50" y="500" width="800" height="90" rx="8" fill="#d97706" opacity="0.15" stroke="#d97706" stroke-width="1.5"/>
+                    <text x="70" y="530" font-size="14" font-weight="bold" fill="var(--accent-amber)">Step 5: compare_values</text>
+                    <text x="70" y="555" font-size="12" fill="var(--text-secondary)">GR/DR calculation → LLM cash-receipt batch classification per fund</text>
+                </g>
+                <line x1="450" y1="590" x2="450" y2="610" stroke="#ccc" stroke-width="2" marker-end="url(#arrow)"/>
+
+                <g class="node" onclick="showExplanation('step6')">
+                    <rect x="50" y="610" width="800" height="90" rx="8" fill="#d97706" opacity="0.15" stroke="#d97706" stroke-width="1.5"/>
+                    <text x="70" y="640" font-size="14" font-weight="bold" fill="var(--accent-amber)">Step 6: generate_report</text>
+                    <text x="70" y="665" font-size="12" fill="var(--text-secondary)">Parse cash responses → generate Excel → LLM executive summary</text>
+                </g>
+                <line x1="450" y1="700" x2="450" y2="720" stroke="#ccc" stroke-width="2" marker-end="url(#arrow)"/>
+
+                <g class="node" onclick="showExplanation('step7')">
+                    <rect x="50" y="720" width="800" height="90" rx="8" fill="#888" opacity="0.15" stroke="#888" stroke-width="1.5"/>
+                    <text x="70" y="750" font-size="14" font-weight="bold" fill="var(--accent-gray)">Step 7: save_audit_trail</text>
+                    <text x="70" y="775" font-size="12" fill="var(--text-secondary)">Serialize state to audit_trail.json (called defensively on any failure)</text>
+                </g>
+                <line x1="450" y1="810" x2="450" y2="830" stroke="#ccc" stroke-width="2" marker-end="url(#arrow)"/>
+
+                <g class="node" onclick="showExplanation('step8')">
+                    <rect x="50" y="830" width="800" height="60" rx="8" fill="#888" opacity="0.15" stroke="#888" stroke-width="1.5"/>
+                    <text x="70" y="860" font-size="14" font-weight="bold" fill="var(--accent-gray)">Step 8: return_result</text>
+                    <text x="70" y="880" font-size="12" fill="var(--text-secondary)">Assemble final dict with samples, risk, all 5 LLM outputs, step statuses</text>
+                </g>
+            </svg>
+
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #00a878; opacity: 0.15;"></div>
+                    <span>Data loading</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #7c3aed; opacity: 0.15;"></div>
+                    <span>Calculation + LLM</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #d97706; opacity: 0.15;"></div>
+                    <span>Report generation</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #888; opacity: 0.15;"></div>
+                    <span>Persistence</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>⚠️ Known Critical Issues</h2>
+
+            <div class="issue-box">
+                <strong>Issue #1: SEFAProcessor Import Path (CRITICAL)</strong>
+                <p>harness.py imports from wrong location:</p>
+                <p><code>from strategies.sefa_strategy_manager import SEFAProcessor</code></p>
+                <p>But the real class is in <code>ui/ui.py</code>. This breaks:</p>
+                <p>• Step 3: calculate_expense_variance()<br>
+                • Step 3: calculate_beginning_balance()<br>
+                • Step 5: calculate_gr_dr_tb()</p>
+                <p><strong>Result:</strong> Excel output has empty calculation columns. Only LLM analyses work.</p>
+                <p><strong>Fix:</strong> Change import to <code>from ui.ui import SEFAProcessor</code></p>
+            </div>
+
+            <div class="issue-box">
+                <strong>Issue #2: Duplicate Ollama Client (Path D)</strong>
+                <p>server.py's _ollama_call() creates its own OpenAI client instead of reusing OllamaModel through ModelFactory.</p>
+                <p><strong>Used by:</strong> /build_report, /query_report endpoints</p>
+                <p><strong>Fix:</strong> Use ModelFactory.get_model('ollama') instead</p>
+            </div>
+
+            <div class="issue-box">
+                <strong>Issue #3: Routing Gotcha</strong>
+                <p>The chat bot's "run analysis" intent calls processFiles() (manual WebSocket), NOT runAgentPipeline().</p>
+                <p>So the chat bot never directly triggers SEFAHarness unless the WebSocket fails.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📁 File Map</h2>
+            <p>Where everything is located and what each file does.</p>
+
+            <svg width="100%" viewBox="0 0 900 500" role="img">
+                <text x="450" y="25" font-size="18" font-weight="bold" text-anchor="middle">Repository Structure</text>
+
+                <g onclick="showExplanation('harness_package')">
+                    <rect x="30" y="50" width="270" height="180" rx="10" fill="#00a878" opacity="0.1" stroke="#00a878" stroke-width="1.5" stroke-dasharray="5,5"/>
+                    <text x="50" y="75" font-size="12" font-weight="bold">agent_harness/</text>
+                </g>
+
+                <g class="node" onclick="showExplanation('harness_py')">
+                    <rect x="50" y="95" width="235" height="35" rx="6" fill="var(--bg-tertiary)" stroke="#00a878" stroke-width="1"/>
+                    <text x="70" y="120" font-size="11" font-weight="bold">harness.py - SEFAHarness orchestrator</text>
+                </g>
+
+                <g class="node" onclick="showExplanation('state_py')">
+                    <rect x="50" y="145" width="235" height="35" rx="6" fill="var(--bg-tertiary)" stroke="#00a878" stroke-width="1"/>
+                    <text x="70" y="170" font-size="11" font-weight="bold">state.py - AuditAgentState</text>
+                </g>
+
+                <g class="node" onclick="showExplanation('server_py')">
+                    <rect x="340" y="50" width="270" height="80" rx="8" fill="#d97706" opacity="0.15" stroke="#d97706" stroke-width="1.5"/>
+                    <text x="360" y="75" font-size="12" font-weight="bold">server.py - Flask API</text>
+                    <text x="360" y="95" font-size="10">/run_agent, /agent_chat, /build_report</text>
+                </g>
+
+                <g class="node" onclick="showExplanation('ollama_model')">
+                    <rect x="340" y="150" width="270" height="80" rx="8" fill="#0066cc" opacity="0.15" stroke="#0066cc" stroke-width="1.5"/>
+                    <text x="360" y="175" font-size="12" font-weight="bold">LLM Layer</text>
+                    <text x="360" y="195" font-size="10">model_factory.py, ollama_model.py</text>
+                </g>
+
+                <g class="node" onclick="showExplanation('sefa_processor')">
+                    <rect x="650" y="50" width="250" height="80" rx="8" fill="#7c3aed" opacity="0.15" stroke="#7c3aed" stroke-width="1.5"/>
+                    <text x="750" y="75" font-size="12" font-weight="bold">Calculations</text>
+                    <text x="750" y="95" font-size="10">ui/ui.py - SEFAProcessor (REAL)</text>
+                </g>
+
+                <g class="node" onclick="showExplanation('app_py')">
+                    <rect x="650" y="150" width="250" height="80" rx="8" fill="#7c3aed" opacity="0.15" stroke="#7c3aed" stroke-width="1.5"/>
+                    <text x="750" y="175" font-size="12" font-weight="bold">Report Generation</text>
+                    <text x="750" y="195" font-size="10">app.py - generate_sefa_excel_output()</text>
+                </g>
+
+                <g class="node" onclick="showExplanation('config_files')">
+                    <rect x="30" y="260" width="870" height="200" rx="8" fill="#888" opacity="0.08" stroke="#888" stroke-width="1"/>
+                    <text x="50" y="285" font-size="12" font-weight="bold">Configuration & Data Files</text>
+
+                    <text x="50" y="310" font-size="11" font-weight="500">Input Data:</text>
+                    <text x="60" y="328" font-size="10">uploaded_data/SEFA_1.pkl, TB_2.pkl, PYTB_3.pkl, GL_4.pkl</text>
+
+                    <text x="50" y="355" font-size="11" font-weight="500">Config:</text>
+                    <text x="60" y="373" font-size="10">config.json (data_dir, output_dir, llm_model, batch_size)</text>
+                    <text x="60" y="388" font-size="10">.env (OLLAMA_USE_CLOUD, OLLAMA_URL, OLLAMA_MODEL, OLLAMA_API_KEY)</text>
+
+                    <text x="50" y="410" font-size="11" font-weight="500">Other Files:</text>
+                    <text x="60" y="428" font-size="10">prompts.md (cash_prompt template), cash_recipts_key_words.csv</text>
+
+                    <text x="50" y="450" font-size="11" font-weight="500">Outputs:</text>
+                    <text x="60" y="468" font-size="10">result/SEFA_ANALYSIS.xlsx, audit_trail.json, harness_memory.json, logs/harness.log</text>
+                </g>
+            </svg>
+        </div>
+
+        <div class="section">
+            <h2>🤖 LLM Integration - 4 Paths</h2>
+
+            <svg width="100%" viewBox="0 0 900 350" role="img">
+                <text x="450" y="25" font-size="18" font-weight="bold" text-anchor="middle">Four LLM Client Paths</text>
+
+                <g class="node" onclick="showExplanation('path_a')">
+                    <rect x="30" y="60" width="200" height="70" rx="8" fill="#00a878" opacity="0.2" stroke="#00a878" stroke-width="2"/>
+                    <text x="130" y="85" font-size="12" font-weight="bold" text-anchor="middle">Path A: SEFAHarness</text>
+                    <text x="130" y="105" font-size="10" text-anchor="middle">harness._llm_ask()</text>
+                    <text x="130" y="120" font-size="9" text-anchor="middle">(5 LLM calls)</text>
+                </g>
+
+                <g class="node" onclick="showExplanation('path_b')">
+                    <rect x="280" y="60" width="200" height="70" rx="8" fill="#7c3aed" opacity="0.2" stroke="#7c3aed" stroke-width="2"/>
+                    <text x="380" y="85" font-size="12" font-weight="bold" text-anchor="middle">Path B: Detect Headers</text>
+                    <text x="380" y="105" font-size="10" text-anchor="middle">/agent_detect_headers</text>
+                    <text x="380" y="120" font-size="9" text-anchor="middle">(column mapping)</text>
+                </g>
+
+                <g class="node" onclick="showExplanation('path_c')">
+                    <rect x="530" y="60" width="200" height="70" rx="8" fill="#ff6b6b" opacity="0.2" stroke="#ff6b6b" stroke-width="2"/>
+                    <text x="630" y="85" font-size="12" font-weight="bold" text-anchor="middle">Path C: Chat Bot</text>
+                    <text x="630" y="105" font-size="10" text-anchor="middle">/agent_chat</text>
+                    <text x="630" y="120" font-size="9" text-anchor="middle">(intent classification)</text>
+                </g>
+
+                <g class="node" onclick="showExplanation('path_d')">
+                    <rect x="780" y="60" width="120" height="70" rx="8" fill="#d97706" opacity="0.2" stroke="#d97706" stroke-width="2"/>
+                    <text x="840" y="85" font-size="12" font-weight="bold" text-anchor="middle">Path D: Reports</text>
+                    <text x="840" y="105" font-size="10" text-anchor="middle">_ollama_call()</text>
+                    <text x="840" y="120" font-size="9" text-anchor="middle">(DUPLICATES)</text>
+                </g>
+
+                <rect x="30" y="170" width="870" height="150" rx="8" fill="var(--accent-blue)" opacity="0.1" stroke="var(--accent-blue)" stroke-width="1"/>
+                <text x="450" y="195" font-size="12" font-weight="bold" text-anchor="middle" fill="var(--text-primary)">Key Points</text>
+                <text x="50" y="220" font-size="11" fill="var(--text-primary)">✓ Only Path A goes through SEFAHarness and runs the 8-step pipeline</text>
+                <text x="50" y="242" font-size="11" fill="var(--text-primary)">✓ Paths B, C, D all bypass SEFAHarness and call the LLM model directly via ModelFactory</text>
+                <text x="50" y="264" font-size="11" fill="var(--text-primary)">⚠️ Path D creates its own OpenAI client instead of reusing OllamaModel (code duplication)</text>
+                <text x="50" y="286" font-size="11" fill="var(--text-primary)">⚠️ Chat bot's "run analysis" actually calls the manual WebSocket pipeline, NOT /run_agent</text>
+                <text x="50" y="305" font-size="11" fill="var(--text-primary)">Only reaches SEFAHarness if the WebSocket fails (automatic fallback)</text>
+            </svg>
+        </div>
+
+        <div class="section">
+            <h2>🚀 Quick Start</h2>
+
+            <h3 style="color: var(--accent-purple); margin-top: 1rem;">Python</h3>
+            <pre><code>from agent_harness import SEFAHarness
+
+harness = SEFAHarness(root="/path/to/project")
+result = harness.run(
+    card_id="client_123",
+    year=2024,
+    auditee_name="Acme Corp"
+)
+
+print(result["validation_passed"])
+print(result["risk_level"])</code></pre>
+
+            <h3 style="color: var(--accent-purple); margin-top: 2rem;">REST API</h3>
+            <pre><code>curl -X POST http://localhost:5000/run_agent/client_123/2024 \
+  -H "Content-Type: application/json" \
+  -d '{"auditee_name": "Acme Corp"}'</code></pre>
+
+            <h3 style="color: var(--accent-purple); margin-top: 2rem;">Environment (.env)</h3>
+            <pre><code>OLLAMA_USE_CLOUD=false
+OLLAMA_URL=http://localhost:11434
+OLLAMA_MODEL=qwen2.5:7b-instruct
+OLLAMA_API_KEY=ollama</code></pre>
+        </div>
+    </div>
+
+    <footer>
+        <p>SEFA Agent Harness — Interactive Architecture Guide</p>
+        <p style="font-size: 0.9rem; margin-top: 0.5rem;">Click any element to see detailed explanations. No external APIs required.</p>
+    </footer>
+
+    <!-- Explanation Modal -->
+    <div class="explanation-panel" id="modal" onclick="closeModal(event)">
+        <div class="explanation-content" onclick="event.stopPropagation()">
+            <button class="close-btn" onclick="closeModal()">✕</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script>
+        // All explanations - DEFINED FIRST before functions reference them
+        const explanations = {
+            step1: { title: "Step 1: load_documents", content: "<p>Scans the input folder and classifies files by filename pattern into sefa/tb/bb/gl/report categories.</p><p><strong>Output:</strong> state.raw_files dictionary with file paths.</p><p>Raises FileNotFoundError if folder doesn't exist, but audit trail is still written.</p>" },
+            step2: { title: "Step 2: extract_tables", content: "<p>Reads CSV/Excel files into pandas DataFrames and normalizes column names to canonical forms (CFDA, FUND_CODE, AMOUNT, GL_DESCRIPTION, DATE).</p><p><strong>LLM call #1:</strong> Schema check — validates column structure.</p><p>Output: state.sefa_df, state.tb_df, state.gl_df, state.bb_df</p>" },
+            step3: { title: "Step 3: validate_totals", content: "<p>Calls SEFAProcessor to calculate expense variance, beginning balance, and performs variance scan.</p><p><strong>⚠️ CRITICAL:</strong> Imports SEFAProcessor from wrong location, so these calculations fail.</p><p><strong>LLM call #2:</strong> Anomaly analysis — identifies suspicious variances.</p>" },
+            step4: { title: "Step 4: query_erp", content: "<p>Filters Trial Balance and General Ledger by fund codes and cash keywords.</p><p>Loads keyword list from cash_recipts_key_words.csv.</p><p><strong>LLM call #3:</strong> Fund classification — buckets fund codes into federal/non-federal.</p>" },
+            step5: { title: "Step 5: compare_values", content: "<p>Calculates GR/(DR) balance. Then, for each fund, batches GL entries (20 per batch) and calls LLM to classify cash receipts.</p><p><strong>LLM call #4 (multiple batches):</strong> Cash-receipt classification — identifies relevant federal cash movements.</p><p>Tracks total LLM time in state.cash_receipt_time.</p>" },
+            step6: { title: "Step 6: generate_report", content: "<p>Parses cash receipt responses, calls app.generate_sefa_excel_output() to build Excel file.</p><p>Saves to result/SEFA_ANALYSIS.xlsx.</p><p><strong>LLM call #5:</strong> Executive summary — 3-5 sentence plain-language summary of audit results.</p>" },
+            step7: { title: "Step 7: save_audit_trail", content: "<p>Serializes entire state to audit_trail.json including all step statuses, timings, errors, and LLM outputs.</p><p>Called defensively on any failure, so a partial audit trail is always produced.</p>" },
+            step8: { title: "Step 8: return_result", content: "<p>Assembles final result dict with:</p><p>• Samples (first 5 rows of each calculated DF)<br>• Risk level and validation status<br>• All 5 LLM analysis outputs<br>• Report paths<br>• Per-step execution statuses</p>" },
+            harness_package: { title: "agent_harness/ package", content: "<p>Core harness package with:</p><p>• <strong>harness.py</strong> — SEFAHarness class (914 lines)<br>• <strong>state.py</strong> — AuditAgentState dataclass<br>• <strong>manifest.json</strong> — Metadata<br>• <strong>react_harness_ollama.py</strong> — Experimental async ReAct orchestrator</p><p>Public exports: SEFAHarness, run()</p>" },
+            harness_py: { title: "harness.py", content: "<p>Main orchestrator with SEFAHarness class:</p><p>• __init__(root) — Initialize with project root<br>• run() — Execute 8 steps in order<br>• step_load_documents() through step_return_result()<br>• _init_llm() — Lazy LLM initialization<br>• _llm_ask(prompt) — Single call site for all LLM access</p><p>Module-level: column alias maps, cash keywords, helper functions.</p>" },
+            state_py: { title: "state.py", content: "<p>AuditAgentState dataclass fields:</p><p><strong>Metadata:</strong> card_id, year, auditee_name, compliance_year, meta_path, output_dir<br><strong>Step outputs:</strong> raw_files, sefa_df, tb_df, expense_variance_df, gr_dr_df<br><strong>Tracking:</strong> steps dict, validation_passed, validation_issues, risk_level<br><strong>LLM results:</strong> llm_analysis dict<br><strong>Output:</strong> excel_buffer, report_path, final_result</p>" },
+            server_py: { title: "server.py", content: "<p>Flask API with endpoints:</p><p>• <strong>POST /run_agent</strong> — Runs SEFAHarness (steps 3-8 only, loads .pkl files)<br>• <strong>POST /agent_detect_headers</strong> — Column mapping via LLM<br>• <strong>POST /agent_chat</strong> — Conversational intent classification<br>• <strong>POST /build_report</strong> — Generates audit report via LLM<br>• <strong>GET /query_report</strong> — Q&A over saved report</p>" },
+            ollama_model: { title: "OllamaModel", content: "<p>Wrapper around OpenAI SDK for Ollama's /v1 endpoint.</p><p><strong>Config from .env:</strong></p><p>OLLAMA_USE_CLOUD (local vs cloud)<br>OLLAMA_URL (base endpoint)<br>OLLAMA_MODEL (local model name)<br>OLLAMA_CLOUD_MODEL (cloud model)<br>OLLAMA_API_KEY (bearer token)</p><p>Methods: predict(), predict_json(), chat()</p>" },
+            sefa_processor: { title: "SEFAProcessor", content: "<p>Real implementation in ui/ui.py with methods:</p><p>• calculate_expense_variance(sefa_df, tb_df)<br>• calculate_beginning_balance(sefa_df, bb_df)<br>• calculate_gr_dr_tb(sefa_df, tb_df)</p><p><strong>⚠️ Problem:</strong> harness.py imports from wrong location (strategies.sefa_strategy_manager), so steps 3 & 5 fail.</p>" },
+            app_py: { title: "app.py", content: "<p>Contains generate_sefa_excel_output() which builds Excel sheets:</p><p>• SEFA Analysis<br>• TB Expenses<br>• Beginning Balance<br>• Cash Receipts<br>• Major Programs</p><p>Used by step 6 to create the final report file.</p>" },
+            config_files: { title: "Configuration & Data Files", content: "<p><strong>Input:</strong> .pkl files (from legacy /process pipeline)<br><strong>Config:</strong> config.json, .env with Ollama settings<br><strong>Prompts:</strong> prompts.md (cash_prompt template)<br><strong>Keywords:</strong> cash_recipts_key_words.csv<br><strong>Outputs:</strong> SEFA_ANALYSIS.xlsx, audit_trail.json, harness_memory.json</p>" },
+            path_a: { title: "Path A: SEFAHarness", content: "<p>The structured LLM path. All 5 LLM calls go through harness._llm_ask().</p><p>Only entry point for SEFAHarness. Called from:</p><p>1. POST /run_agent endpoint<br>2. Manual 'Run AI Agent' button<br>3. Fallback if WebSocket fails</p>" },
+            path_b: { title: "Path B: Detect Headers", content: "<p>Endpoint /agent_detect_headers that helps UI suggest column mappings.</p><p>Calls ModelFactory.get_model('ollama') directly, bypasses SEFAHarness.</p><p>Returns: {mapping: {...}, header_row: int, confidence: float}</p>" },
+            path_c: { title: "Path C: Chat Bot", content: "<p>Endpoint /agent_chat for conversational interface.</p><p>Intent classification with action schema (run_agent, build_report, detect_headers, etc.)</p><p>Calls ModelFactory.get_model('ollama') directly.</p><p><strong>⚠️ Gotcha:</strong> run_agent intent routes to WebSocket pipeline, NOT /run_agent endpoint.</p>" },
+            path_d: { title: "Path D: Report Builder", content: "<p>Endpoints /build_report and /query_report.</p><p>Uses _ollama_call() which creates its own OpenAI client.</p><p><strong>Problem:</strong> Duplicates OllamaModel logic instead of reusing it through ModelFactory.</p><p>Should be refactored to use shared client.</p>" }
+        };
+
+        // NOW define the functions that use explanations
+        function showExplanation(key) {
+            const exp = explanations[key];
+            if (!exp) return;
+            document.getElementById('modalBody').innerHTML = `<h3>${exp.title}</h3>${exp.content}`;
+            document.getElementById('modal').classList.add('active');
+        }
+
+        function closeModal(event) {
+            if (event && event.target !== document.getElementById('modal')) return;
+            document.getElementById('modal').classList.remove('active');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+    </script>
+</body>
+</html>

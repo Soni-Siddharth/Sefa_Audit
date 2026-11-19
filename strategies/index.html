@@ -1,0 +1,3388 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SEFA</title>
+    <style>
+      body {
+        background: #f4f6fb;
+        font-family: "Inter", Arial, sans-serif;
+        margin: 0;
+        color: #232543;
+        font-size: 0.98em;
+        overflow-y: scroll; /* or auto */
+        scrollbar-width: none; /* Firefox */
+      }
+      
+      .custom-alert {
+        position: fixed;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #232543;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        z-index: 9999;
+        font-size: 14px;
+        opacity: 1;
+        transition: opacity 0.3s ease-in-out;
+        border-left: 4px solid #39cffd;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+        background-color: #1976d2;
+        padding: 0px 19px 2px 19px;
+      }
+
+      #clientListTitle {
+        grid-column: 1 / -1;
+        margin: 0;
+      }
+
+      .card:hover .delete-card-btn {
+        display: inline-block;
+      }
+      .delete-card-btn {
+        position: absolute;
+        top: 8px;
+        right: 10px;
+        background: #e53935;
+        color: white;
+        border: none;
+        padding: 6px 10px;
+        border-radius: 4px;
+        font-size: 0.85em;
+        cursor: pointer;
+        display: none;
+      }
+
+      .delete-year-btn {
+        position: absolute;
+        top: 8px;
+        right: 10px;
+        background: #e53935;
+        color: white;
+        border: none;
+        padding: 6px 10px;
+        border-radius: 4px;
+        font-size: 0.85em;
+        cursor: pointer;
+        display: none;
+      }
+
+      .card:hover .delete-year-btn {
+        display: inline-block;
+      }
+      .header-content {
+        max-width: 100%;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 18px;
+        min-height: 38px;
+      }
+      .header-title {
+        font-size: 1.5em;
+        font-weight: 600;
+        color: #ffffff;
+      }
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        width: 220px;
+        background: #18264e;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 1px;
+        box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+      }
+      .sidebar-logo-band {
+        width: 100%;
+        height: 60px;
+        background: linear-gradient(90deg, #1976d2, #39cffd);
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 10px;
+        padding-left: 20px;
+        box-sizing: border-box;
+        margin-bottom: 34px;
+      }
+      .sidebar-logo-band i {
+        color: #fff;
+        font-size: 1.6em;
+      }
+      .sidebar-logo-band span {
+        color: #fff;
+        font-weight: 600;
+        font-size: 1.1em;
+        letter-spacing: 0.5px;
+      }
+      .sidebar-link {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        color: #fff;
+        padding: 12px 20px;
+        text-decoration: none;
+        font-size: 1em;
+        border-left: 4px solid transparent;
+        transition: background 0.2s, border-left-color 0.2s, padding-left 0.2s;
+        box-sizing: border-box;
+      }
+      .sidebar-link i {
+        font-size: 1.3em;
+        margin-right: 12px;
+        color: #39cffd;
+      }
+      .sidebar-link.active,
+      .sidebar-link:hover {
+        background: #223873;
+        border-left: 4px solid #39cffd;
+        padding-left: 18px;
+      }
+      .main-content {
+        margin-left: 220px;
+        padding: 0px;
+        min-height: 100vh;
+      }
+      .card-section {
+        margin: 10px 19px 10px 19px;
+      }
+      .btn-add-client {
+        width: 7.5rem;
+        background-color: #18264e;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        padding: 0.5em 1em;
+        font-size: 0.94em;
+        font-weight: 500;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        transition: 0.2s;
+        box-shadow: 0 3px 10px rgba(25, 118, 210, 0.2);
+      }
+      .btn-add-client:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(25, 118, 210, 0.25);
+      }
+      .card-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        background: #fff;
+        border-radius: 10px;
+        padding: 18px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        transition: 0.25s;
+        cursor: pointer;
+      }
+      .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+      }
+      .card-title {
+        font-weight: 600;
+        font-size: 1em;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .card-subtitle {
+        font-size: 0.85em;
+        color: #6c757d;
+        margin-top: 4px;
+      }
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: 10;
+        left: 0;
+        top: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 188, 212, 0.13);
+        justify-content: center;
+        align-items: center;
+      }
+      .modal-content {
+        background: #fff;
+        padding: 2.7rem 2.2rem;
+        border-radius: 16px;
+        min-width: 340px;
+        max-height: 90vh;
+        overflow-y: auto;
+        box-shadow: 0 8px 32px rgba(0, 188, 212, 0.13);
+        border: 1.5px solid #e3e8f0;
+      }
+      .close-modal {
+        float: right;
+        cursor: pointer;
+        color: #888;
+        font-size: 1.2rem;
+      }
+      .file-upload-form {
+        width: 100%;
+      }
+      .file-upload-form label {
+        font-weight: 600;
+        color: #18264e;
+        margin-bottom: 0.3em;
+        display: block;
+      }
+      .file-upload-form input[type="text"],
+      .file-upload-form input[type="date"] {
+        width: 100%;
+        padding: 0.4em 0.7em;
+        border: 1.5px solid #c5cae9;
+        border-radius: 8px;
+        margin-bottom: 1.2em;
+        font-size: 1.05rem;
+        background: #f8fafc;
+        transition: border 0.2s, box-shadow 0.2s;
+        box-shadow: 0 1px 4px rgba(57, 73, 171, 0.04);
+      }
+      .file-upload-form input[type="text"]:focus,
+      .file-upload-form input[type="date"]:focus {
+        border: 2px solid #00bcd4;
+        outline: none;
+        box-shadow: 0 2px 8px rgba(0, 188, 212, 0.1);
+      }
+      #metaSection {
+        width: 100%;
+        box-sizing: border-box;
+      }
+      #metaSection input[type="text"],
+      #metaSection input[type="date"] {
+        max-width: 600px;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      #metaSection select[name="meta_date"] {
+        border-radius: 8px;
+        border: 1.5px solid #b3e5fc;
+        padding: 0.4em 0.7em;
+        font-size: 1.05rem;
+        background: #f8fafc;
+        transition: border 0.2s, box-shadow 0.2s;
+        box-shadow: 0 1px 4px rgba(57, 73, 171, 0.04);
+        width: 100%;
+        margin-bottom: 1.2em;
+      }
+      #metaSection select[name="meta_date"]:focus {
+        border: 2px solid #00bcd4;
+        outline: none;
+        box-shadow: 0 2px 8px rgba(0, 188, 212, 0.1);
+      }
+      .outlined-section {
+        position: relative;
+        border: 2px solid #90caf9;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #f8fbff 0%, #e3f2fd 100%);
+        margin-bottom: 2em;
+        margin-top: 1em;
+        padding: 2.2em 1.2em 1.2em 1.2em;
+        box-shadow: 0 2px 12px rgba(33, 150, 243, 0.07);
+      }
+      .outlined-section .floating-label {
+        position: absolute;
+        top: -0.7em;
+        left: 1.2em;
+        background: #f8fbff;
+        padding: 0 0.5em;
+        font-size: 1.1em;
+        color: #18264e;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+      }
+      .custom-file-input {
+        display: none;
+      }
+      .custom-file-label,
+      .reupload-btn {
+        width: 7.5rem;
+        background-color: #18264e;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        padding: 0.5em 1em;
+        font-size: 0.94em;
+        font-weight: 500;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        justify-content: center;
+        transition: 0.2s;
+        box-shadow: 0 3px 10px rgba(25, 118, 210, 0.2);
+      }
+      .custom-file-label:hover,
+      .reupload-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(25, 118, 210, 0.25);
+      }
+      /* .expand-btn {
+        background: linear-gradient(90deg, #1976d2 0%, #00bcd4 100%);
+        color: #fff;
+        border: none;
+        padding: 0.5em 1.5em;
+        border-radius: 8px;
+        font-size: 1.05em;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 2px 8px rgba(33, 150, 243, 0.1);
+        transition: background 0.2s, box-shadow 0.2s, transform 0.18s;
+        margin-left: 0.5em;
+      }
+      .expand-btn:hover {
+        background: linear-gradient(90deg, #1565c0 0%, #0097a7 100%);
+        box-shadow: 0 8px 24px rgba(0, 188, 212, 0.18);
+        transform: translateY(-1px) scale(1.04);
+      } */
+      .process-btn {
+        background: linear-gradient(90deg, #00bcd4 0%, #43a047 100%);
+        color: #fff;
+        border: none;
+        padding: 1em 2.5em;
+        border-radius: 12px;
+        font-size: 1.18rem;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 2px 12px rgba(0, 188, 212, 0.13);
+        transition: background 0.2s, box-shadow 0.2s, transform 0.18s;
+        margin-top: 1.2em;
+        margin-bottom: 2em;
+        letter-spacing: 1px;
+      }
+      .process-btn:hover {
+        background: linear-gradient(90deg, #0097a7 0%, #388e3c 100%);
+        box-shadow: 0 8px 32px rgba(0, 188, 212, 0.18);
+        transform: translateY(-2px) scale(1.04);
+      }
+      .download-excel-btn {
+        background: linear-gradient(90deg, #00bcd4 0%, #43a047 100%);
+        color: #fff;
+        border: none;
+        padding: 1em 2.5em;
+        border-radius: 12px;
+        font-size: 1.18rem;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 2px 12px rgba(0, 188, 212, 0.13);
+        transition: background 0.2s, box-shadow 0.2s, transform 0.18s;
+        margin-top: 1.2em;
+        margin-bottom: 2em;
+        letter-spacing: 1px;
+      }
+      .download-excel-btn:hover {
+        background: linear-gradient(90deg, #0097a7 0%, #388e3c 100%);
+        box-shadow: 0 8px 32px rgba(0, 188, 212, 0.18);
+        transform: translateY(-2px) scale(1.04);
+      }
+      .add-year-btn {
+        background: linear-gradient(90deg, #43a047 0%, #00bcd4 100%);
+        color: #fff;
+        border: none;
+        padding: 0.7rem 1.5rem;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1.05rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+        transition: background 0.2s, box-shadow 0.2s, transform 0.18s;
+        box-shadow: 0 2px 8px rgba(0, 188, 212, 0.1);
+      }
+      .add-year-btn:hover {
+        background: linear-gradient(90deg, #388e3c 0%, #0097a7 100%);
+        box-shadow: 0 8px 32px rgba(0, 188, 212, 0.13);
+        transform: translateY(-1px) scale(1.04);
+      }
+      .df-preview-container {
+        background: linear-gradient(135deg, #f8fafc 0%, #e3e8f0 100%);
+        border: 1.5px solid #c5cae9;
+        border-radius: 10px;
+        padding: 1em 1em 0.5em 1em;
+        margin-bottom: 1.2em;
+        overflow-x: auto;
+        max-width: 100%;
+        box-shadow: 0 2px 8px rgba(57, 73, 171, 0.06);
+        position: relative;
+      }
+      .df-preview-container table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 1.01rem;
+        background: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .df-preview-container th,
+      .df-preview-container td {
+        border: 1px solid #e3e8f0;
+        padding: 0.55em 0.8em;
+        text-align: left;
+        max-width: 220px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .df-preview-container th {
+        background-color: #18264e;
+        color: #ffffff;
+        font-weight: 700;
+        position: sticky;
+        top: 0;
+        z-index: 1;
+      }
+      .df-preview-container tr:nth-child(even) td {
+        background: #f8fafc;
+      }
+      #dfModal {
+        display: none;
+        position: fixed;
+        z-index: 100;
+        left: 0;
+        top: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.5);
+        justify-content: center;
+        align-items: center;
+      }
+      #dfModal .modal-content {
+        max-width: 95vw;
+        max-height: 92vh;
+        overflow: auto;
+        padding: 2.2rem;
+        border-radius: 16px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        border: 1.5px solid #e3e8f0;
+        background: #fff;
+      }
+      #dfModalClose {
+        float: right;
+        cursor: pointer;
+        color: #555;
+        font-size: 1.7rem;
+        font-weight: bold;
+        margin-bottom: 1em;
+        transition: color 0.2s;
+      }
+      #dfModalClose:hover {
+        color: #3949ab;
+      }
+      #dfModalContent .table-container {
+        max-height: 70vh;
+        overflow: auto;
+        border: 1px solid #e3e8f0;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      }
+      #dfModalContent table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.95rem;
+        background: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+        margin: 0;
+      }
+      #dfModalContent th,
+      #dfModalContent td {
+        border: 1px solid #e3e8f0;
+        padding: 0.6em 0.8em;
+        text-align: left;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      #dfModalContent th {
+        background-color: #18264e;
+        color: #ffffff;
+        font-weight: 600;
+        position: sticky;
+        top: 0;
+        z-index: 1;
+      }
+      #dfModalContent tr:nth-child(even) td {
+        background: #f8fafc;
+      }
+      #dfModalContent tr:hover td {
+        background-color: #f0f7ff;
+      }
+      /* Loading spinner */
+      .loader {
+        border: 4px solid #f3f3f3;
+        border-radius: 50%;
+        border-top: 4px solid #3949ab;
+        width: 40px;
+        height: 40px;
+        margin: 0 auto 15px auto;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      #sefaColumnSection {
+        background: #f4faff;
+        border: 1.5px solid #b3e5fc;
+        border-radius: 10px;
+        padding: 2em 1.5em 1.5em 1.5em;
+        margin-top: 1em;
+        margin-bottom: 1em;
+        box-shadow: 0 2px 8px rgba(33, 150, 243, 0.06);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2em;
+        align-items: flex-start;
+        max-width: 100%;
+        overflow-x: auto;
+      }
+      #sefaColumnSection .choose-file-label {
+        min-width: 160px;
+        margin-bottom: 1.2em;
+      }
+      #sefaColumnSection .sefa-form-wrapper {
+        flex: 1;
+        min-width: 220px;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      #sefaColumnSection select,
+      #sefaColumnSection button,
+      #sefaColumnSection input[type="text"] {
+        border-radius: 7px;
+        border: 1.5px solid #b3e5fc;
+        padding: 0.4em 1em;
+        font-size: 1em;
+        margin-bottom: 1em;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      #sefaColumnSection select:focus,
+      #sefaColumnSection button:focus,
+      #sefaColumnSection input[type="text"]:focus {
+        outline: 2px solid #00bcd4;
+      }
+      #sefaColumnSection label {
+        font-weight: 600;
+        color: #1976d2;
+        margin-bottom: 0.3em;
+        display: block;
+      }
+      #sefaColumnSection h3 {
+        margin-top: 0;
+        margin-bottom: 1.2em;
+        font-size: 1.25em;
+      }
+      #sefaColumnSection .sefa-save-btn {
+        background: linear-gradient(90deg, #1976d2 0%, #00bcd4 100%);
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        padding: 0.5em 1.5em;
+        font-size: 1.05em;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 2px 8px rgba(33, 150, 243, 0.1);
+        transition: background 0.2s, box-shadow 0.2s, transform 0.18s;
+        margin-top: 0.5em;
+        letter-spacing: 1px;
+      }
+      #sefaColumnSection .sefa-save-btn:hover {
+        background: linear-gradient(90deg, #1565c0 0%, #0097a7 100%);
+        color: #fff;
+        box-shadow: 0 8px 24px rgba(0, 188, 212, 0.18);
+        transform: translateY(-1px) scale(1.04);
+      }
+      #glColumnSection {
+        background: #f4faff;
+        border: 1.5px solid #b3e5fc;
+        border-radius: 10px;
+        padding: 2em 1.5em 1.5em 1.5em;
+        margin-top: 1em;
+        margin-bottom: 1em;
+        box-shadow: 0 2px 8px rgba(33, 150, 243, 0.06);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2em;
+        align-items: flex-start;
+        max-width: 100%;
+        overflow-x: auto;
+      }
+      #glColumnSection .choose-file-label {
+        min-width: 160px;
+        margin-bottom: 1.2em;
+      }
+      #glColumnSection .gl-form-wrapper {
+        flex: 1;
+        min-width: 220px;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      #glColumnSection select,
+      #glColumnSection button,
+      #glColumnSection input[type="text"] {
+        border-radius: 7px;
+        border: 1.5px solid #b3e5fc;
+        padding: 0.4em 1em;
+        font-size: 1em;
+        margin-bottom: 1em;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      #glColumnSection select:focus,
+      #glColumnSection button:focus,
+      #glColumnSection input[type="text"]:focus {
+        outline: 2px solid #00bcd4;
+      }
+      #glColumnSection label {
+        font-weight: 600;
+        color: #1976d2;
+        margin-bottom: 0.3em;
+        display: block;
+      }
+      #glColumnSection h3 {
+        margin-top: 0;
+        margin-bottom: 1.2em;
+        font-size: 1.25em;
+      }
+      #glColumnSection .gl-save-btn {
+        background: linear-gradient(90deg, #1976d2 0%, #00bcd4 100%);
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        padding: 0.5em 1.5em;
+        font-size: 1.05em;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 2px 8px rgba(33, 150, 243, 0.1);
+        transition: background 0.2s, box-shadow 0.2s, transform 0.18s;
+        margin-top: 0.5em;
+        letter-spacing: 1px;
+      }
+      #glColumnSection .gl-save-btn:hover {
+        background: linear-gradient(90deg, #1565c0 0%, #0097a7 100%);
+        color: #fff;
+        box-shadow: 0 8px 24px rgba(0, 188, 212, 0.18);
+        transform: translateY(-1px) scale(1.04);
+      }
+      .progress-bar {
+        width: 0%;
+        height: 8px;
+        background: linear-gradient(90deg, #3949ab 0%, #00bcd4 100%);
+        margin-top: 4px;
+        display: none;
+        border-radius: 4px;
+        box-shadow: 0 1px 4px rgba(57, 73, 171, 0.08);
+      }
+      /* #saveMetaBtn {
+        background: linear-gradient(90deg, #43a047 0%, #00bcd4 100%);
+        color: #fff;
+        border: none;
+        padding: 0.8em 2em;
+        border-radius: 8px;
+        font-size: 1.08rem;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 0.5em;
+        margin-bottom: 1.2em;
+        transition: background 0.2s, box-shadow 0.2s, transform 0.18s;
+        box-shadow: 0 2px 8px rgba(67, 160, 71, 0.1);
+        letter-spacing: 1px;
+      }
+      #saveMetaBtn:hover {
+        background: linear-gradient(90deg, #388e3c 0%, #0097a7 100%);
+        box-shadow: 0 8px 32px rgba(0, 188, 212, 0.13);
+        transform: translateY(-1px) scale(1.04);
+      } */
+      /* Breadcrumb Styles */
+      .breadcrumb {
+        display: flex;
+        align-items: center;
+        /* padding: 0.5em 1em; */
+        background: #f8fafc;
+        border-radius: 8px;
+        margin: 1em 19px;
+        box-shadow: 0 1px 4px rgba(33, 150, 243, 0.06);
+      }
+      .breadcrumb-item {
+        color: #1976d2;
+        font-size: 0.95em;
+        font-weight: 600;
+        cursor: pointer;
+        transition: color 0.2s, transform 0.2s;
+      }
+      .breadcrumb-item:hover {
+        color: #1565c0;
+        transform: translateY(-1px);
+      }
+      .breadcrumb-item.active {
+        color: #232543;
+        font-weight: 700;
+        cursor: default;
+      }
+      .breadcrumb-item:not(:last-child)::after {
+        content: ">";
+        margin: 0 0.5em;
+        color: #6c757d;
+        font-weight: 400;
+      }
+      .breadcrumb-item:not(.active):hover::after {
+        color: #1565c0;
+      }
+      /* Responsive Styles */
+      @media (max-width: 600px) {
+        .container {
+          padding: 20px 8px;
+          margin-top: 24px;
+        }
+        header {
+          padding: 30px 0 18px 0;
+        }
+        .outlined-section {
+          padding: 2.2em 0.5em 1.2em 0.5em;
+        }
+        .outlined-section .floating-label {
+          left: 0.5em;
+        }
+      }
+      @media (max-width: 900px) {
+        .file-upload-form {
+          max-width: 99vw;
+          padding: 1em 0.5em;
+        }
+        #metaSection {
+          width: 99vw;
+          padding: 1em 0.5em;
+        }
+        #metaSection input[type="text"],
+        #metaSection input[type="date"] {
+          max-width: 99vw;
+        }
+        #sefaColumnSection {
+          flex-direction: column;
+          gap: 1em;
+          padding: 1em 0.5em;
+        }
+        #sefaColumnSection .sefa-form-wrapper {
+          max-width: 99vw;
+        }
+        #glColumnSection {
+          flex-direction: column;
+          gap: 1em;
+          padding: 1em 0.5em;
+        }
+        #glColumnSection .gl-form-wrapper {
+          max-width: 99vw;
+        }
+      }
+      /* Ensure PDF preview text wraps */
+      #pdfPreview1,
+      #pdfPreview2,
+      #pdfPreview1 div,
+      #pdfPreview2 div {
+        word-break: break-word !important;
+        overflow-wrap: break-word !important;
+        white-space: pre-wrap !important;
+      }
+      /* Ensure DataFrame preview tables allow horizontal scroll */
+      .df-preview-container {
+        overflow-x: auto !important;
+        max-width: 100%;
+      }
+      .df-preview-container table {
+        table-layout: auto !important;
+        word-break: break-word !important;
+        overflow-wrap: break-word !important;
+      }
+      .df-preview-container th,
+      .df-preview-container td {
+        word-break: break-word !important;
+        overflow-wrap: break-word !important;
+      }
+    </style>
+    <link
+      href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="sidebar-logo-band">
+        <i class="material-icons">assessment</i>
+        <span>HCLLP</span>
+      </div>
+      <a class="sidebar-link active" onclick="showCardList()">
+        <i class="material-icons">groups</i><span>SEFA</span>
+      </a>
+      <!-- <a class="sidebar-link" href="#">
+        <i class="material-icons">settings</i><span>Settings</span>
+      </a> -->
+    </aside>
+    <div id="statusModal" class="modal" style="display:none;">
+    <div class="modal-content" style="max-width:500px;">
+      <span class="close-modal" onclick="closeStatusModal()">&times;</span>
+      <h3>Process Status</h3>
+      <div id="statusList"></div>
+    </div>
+  </div>
+    <div class="main-content">
+      <header>
+        <h1 class="header-title">SEFA Automation</h1>
+        <button class="btn-add-client" id="addCardBtn" onclick="openModal()">
+          + Add Client
+        </button>
+        <button
+          class="btn-add-client"
+          id="addYearBtn"
+          onclick="addYear()"
+          style="display: none"
+        >
+          + Add Year
+        </button>
+        <button
+          id="showResultBtn"
+          type="button"
+          class="btn-add-client"
+          style="display: none"
+          onclick="showResultSection()"
+        >
+          Show Result
+        </button>
+        <!-- <button
+          v-if="addCardModal"
+          class="bg-blue-500 text-white px-4 py-2 rounded ml-2"
+          @click="openAddYearDialog"
+        >
+          + Add Year
+        </button> -->
+      </header>
+      <div class="breadcrumb" id="breadcrumb">
+        <span class="breadcrumb-item active" onclick="showCardList()"
+          >SEFA</span
+        >
+      </div>
+      <div class="container card-section">
+        <!-- <h2 id="yearListTitle" style="margin: 0 0 1.5rem 0">Clients</h2> -->
+        <div class="card-list" id="cardList"></div>
+        <!-- Year List Section -->
+        <div id="yearListSection" style="display: none">
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: flex-end;
+              margin-bottom: 0.5rem;
+            "
+          >
+            <!-- <button
+              class="add-year-btn"
+              onclick="addYear()"
+              style="min-width: 140px; margin-top: 0; margin-bottom: 0"
+            >
+              + Add Year
+            </button> -->
+          </div>
+          <h2 id="yearListTitle" style="margin: 0 0 1.5rem 0"></h2>
+          <div id="yearCardList" class="card-list"></div>
+        </div>
+        <!-- Upload and Result Sections -->
+
+        <button
+          id="showResultBtn"
+          type="button"
+          class="btn-add-client"
+          style="
+            display: none;
+            margin-top: 1.5em;
+            font-weight: 700;
+            width: 100%;
+          "
+          onclick="showResultSection()"
+        >
+          Show Result
+        </button>
+
+        <div id="tabContentUpload">
+          <div id="uploadPage" style="display: none">
+            <h2 id="uploadTitle"></h2>
+            <form class="file-upload-form" id="multiFileUploadForm">
+              <div id="metaSection" class="outlined-section">
+                <span class="floating-label"
+                  >Metadata<span style="color: red">*</span></span
+                >
+                <label>Client Name<span style="color: red">*</span></label>
+                <input
+                  type="text"
+                  name="meta_title"
+                  id="metaTitle"
+                  required
+                /><br />
+                <label>UEI Number<span style="color: red">*</span></label>
+                <input type="text" name="meta_uei" id="metaUEI" required/><br />
+                <label>Year<span style="color: red">*</span></label>
+                <select name="meta_date" id="metaDate" required></select
+                ><br />
+                <button type="button" id="saveMetaBtn" class="btn-add-client">
+                  Save
+                </button>
+                <div id="metaStatus" style="margin-top: 0.5em"></div>
+              </div>
+              <div id="sefaSection" class="outlined-section">
+                <span class="floating-label"
+                  >SEFA<span style="color: red">*</span></span
+                >
+                <div
+                  style="
+                    margin-bottom: 0.7em;
+                    display: flex;
+                    gap: 0.7em;
+                    align-items: center;
+                  "
+                >
+                  <label
+                    class="choose-file-label"
+                    style="margin: 0; display: block; position: relative"
+                  >
+                    <span class="custom-file-label">Choose File</span>
+                    <input
+                      type="file"
+                      accept=".xls,.xlsx"
+                      name="file1"
+                      class="custom-file-input"
+                    />
+                  </label>
+                  <button
+                    type="button"
+                    class="reupload-btn"
+                    style="display: none"
+                    onclick="triggerReupload(1)"
+                  >
+                    Re-upload
+                  </button>
+                </div>
+                <div id="sefaColumnSection" style="display: none"></div>
+                <div id="preview1"></div>
+                <div id="sefaProgress" class="progress-bar"></div>
+              </div>
+              <div id="tbSection" class="outlined-section">
+                <span class="floating-label"
+                  >TB<span style="color: red">*</span></span
+                >
+                <div
+                  style="
+                    margin-bottom: 0.7em;
+                    display: flex;
+                    gap: 0.7em;
+                    align-items: center;
+                  "
+                >
+                  <label
+                    class="choose-file-label"
+                    style="margin: 0; display: block; position: relative"
+                  >
+                    <span class="custom-file-label">Choose File</span>
+                    <input
+                      type="file"
+                      accept=".xls,.xlsx"
+                      name="file2"
+                      data-slot="2"
+                      class="custom-file-input"
+                    />
+                  </label>
+                  <button
+                    type="button"
+                    class="reupload-btn"
+                    style="display: none"
+                    onclick="triggerReupload(2)"
+                  >
+                    Re-upload
+                  </button>
+                </div>
+                <div id="preview2"></div>
+                <div id="tbProgress" class="progress-bar"></div>
+              </div>
+              <div id="pytbSection" class="outlined-section">
+                <span class="floating-label"
+                  >PYTB<span style="color: red">*</span></span
+                >
+                <div
+                  style="
+                    margin-bottom: 0.7em;
+                    display: flex;
+                    gap: 0.7em;
+                    align-items: center;
+                  "
+                >
+                  <label
+                    class="choose-file-label"
+                    style="margin: 0; display: block; position: relative"
+                  >
+                    <span class="custom-file-label">Choose File</span>
+                    <input
+                      type="file"
+                      accept=".xls,.xlsx"
+                      name="file3"
+                      data-slot="3"
+                      class="custom-file-input"
+                    />
+                  </label>
+                  <button
+                    type="button"
+                    class="reupload-btn"
+                    style="display: none"
+                    onclick="triggerReupload(3)"
+                  >
+                    Re-upload
+                  </button>
+                </div>
+                <div id="preview3"></div>
+                <div id="pytbProgress" class="progress-bar"></div>
+              </div>
+              <div id="glSection" class="outlined-section">
+                <span class="floating-label"
+                  >GL<span style="color: red">*</span></span
+                >
+                <div
+                  style="
+                    margin-bottom: 0.7em;
+                    display: flex;
+                    gap: 0.7em;
+                    align-items: center;
+                  "
+                >
+                  <label
+                    class="choose-file-label"
+                    style="margin: 0; display: block; position: relative"
+                  >
+                    <span class="custom-file-label">Choose File</span>
+                    <input
+                      type="file"
+                      accept=".xls,.xlsx"
+                      name="file4"
+                      data-slot="4"
+                      class="custom-file-input"
+                    />
+                  </label>
+                  <button
+                    type="button"
+                    class="reupload-btn"
+                    style="display: none"
+                    onclick="triggerReupload(4)"
+                  >
+                    Re-upload
+                  </button>
+                </div>
+                <div id="glColumnSection" style="display: none"></div>
+                <div id="preview4"></div>
+                <div id="glProgress" class="progress-bar"></div>
+              </div>
+              <div id="file5Section" class="outlined-section">
+                <span class="floating-label"
+                  >PY Report<span style="color: red">*</span></span
+                >
+                <div
+                  style="
+                    margin-bottom: 0.7em;
+                    display: flex;
+                    gap: 0.7em;
+                    align-items: center;
+                  "
+                >
+                  <label
+                    class="choose-file-label"
+                    style="margin: 0; display: block; position: relative"
+                  >
+                    <span class="custom-file-label">Choose File</span>
+                    <input
+                      type="file"
+                      accept=".pdf"
+                      name="file5"
+                      data-slot="1"
+                      class="custom-file-input"
+                    />
+                  </label>
+                  <button
+                    type="button"
+                    class="reupload-btn"
+                    style="display: none"
+                    onclick="triggerReupload(5)"
+                  >
+                    Re-upload
+                  </button>
+                </div>
+                <div id="pdfPreview1"></div>
+                <div id="file5Progress" class="progress-bar"></div>
+              </div>
+              <div id="file6Section" class="outlined-section">
+                <span class="floating-label"
+                  >2 Year Previous Report:
+                  <span style="color: red">*</span></span
+                >
+                <div
+                  style="
+                    margin-bottom: 0.7em;
+                    display: flex;
+                    gap: 0.7em;
+                    align-items: center;
+                  "
+                >
+                  <label
+                    class="choose-file-label"
+                    style="margin: 0; display: block; position: relative"
+                  >
+                    <span class="custom-file-label">Choose File</span>
+                    <input
+                      type="file"
+                      accept=".pdf"
+                      name="file6"
+                      data-slot="2"
+                      class="custom-file-input"
+                    />
+                  </label>
+                  <button
+                    type="button"
+                    class="reupload-btn"
+                    style="display: none"
+                    onclick="triggerReupload(6)"
+                  >
+                    Re-upload
+                  </button>
+                </div>
+                <div id="pdfPreview2"></div>
+                <div id="file6Progress" class="progress-bar"></div>
+              </div>
+              <button
+                type="button"
+                onclick="processFiles()"
+                class="btn-add-client"
+                style="margin-bottom: 2em"
+              >
+                <span style="font-weight: 700; letter-spacing: 1px"
+                  >&#9881; Process</span
+                >
+              </button>
+              <div
+                id="processStatus"
+                style="margin-top: 1em; margin-bottom: 1.5em"
+              ></div>
+              <button
+                id="showResultBtn"
+                type="button"
+                class="btn-add-client"
+                style="display: none; margin-top: 1.5em; font-weight: 700"
+                onclick="showResultSection()"
+              >
+                Show Result
+              </button>
+            </form>
+          </div>
+        </div>
+        <div id="tabContentResult" style="display: none">
+          <div
+            id="resultSection"
+            style="
+              margin-top: 2.5em;
+              border: 2.5px solid #00bcd4;
+              background: linear-gradient(135deg, #e3f2fd 0%, #ffffff 100%);
+              border-radius: 16px;
+              box-shadow: 0 4px 24px rgba(0, 188, 212, 0.13);
+              padding: 2em 1.5em;
+            "
+          >
+            <h2
+              style="
+                color: #0077b6;
+                margin-top: 0;
+                margin-bottom: 1em;
+                letter-spacing: 1px;
+              "
+            >
+              Result
+            </h2>
+            <div id="resultContent"></div>
+          </div>
+        </div>
+        <div class="modal" id="addCardModal" style="display: none">
+          <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h2
+              style="
+                margin-top: 0;
+                color: #232543;
+                letter-spacing: 1px;
+                font-size: 1.5em;
+                font-weight: 700;
+              "
+            >
+              Add Client
+            </h2>
+            <input
+              type="text"
+              id="cardName"
+              placeholder="Name"
+              style="
+                width: 100%;
+                box-sizing: border-box;
+                padding: 0.7em 1em;
+                border: 1.5px solid #c5cae9;
+                border-radius: 8px;
+                margin-bottom: 1.2em;
+                font-size: 1.05rem;
+                background: #f8fafc;
+                transition: border 0.2s, box-shadow 0.2s;
+                box-shadow: 0 1px 4px rgba(57, 73, 171, 0.04);
+              "
+            />
+            <input
+              type="text"
+              id="tenantName"
+              placeholder="Tenant Name"
+              style="
+                width: 100%;
+                box-sizing: border-box;
+                padding: 0.7em 1em;
+                border: 1.5px solid #c5cae9;
+                border-radius: 8px;
+                margin-bottom: 1.2em;
+                font-size: 1.05rem;
+                background: #f8fafc;
+                transition: border 0.2s, box-shadow 0.2s;
+                box-shadow: 0 1px 4px rgba(57, 73, 171, 0.04);
+              "
+            />
+             
+            <button
+              onclick="addCard()"
+              class="btn-add-client"
+              style="width: 100%; margin: 0"
+            >
+              Create
+            </button>
+          </div>
+        </div>
+        <div class="modal" id="addYearModal" style="display: none">
+          <div class="modal-content">
+            <span class="close-modal" onclick="closeAddYearModal()"
+              >&times;</span
+            >
+            <h2
+              style="
+                margin-top: 0;
+                color: #232543;
+                letter-spacing: 1px;
+                font-size: 1.5em;
+                font-weight: 700;
+              "
+            >
+              Add Audit Year
+            </h2>
+            <input
+              type="text"
+              id="addYearInput"
+              placeholder="Enter new audit year"
+              style="
+                width: 100%;
+                box-sizing: border-box;
+                padding: 0.7em 1em;
+                border: 1.5px solid #c5cae9;
+                border-radius: 8px;
+                margin-bottom: 1.2em;
+                font-size: 1.05rem;
+                background: #f8fafc;
+                transition: border 0.2s, box-shadow 0.2s;
+                box-shadow: 0 1px 4px rgba(57, 73, 171, 0.04);
+              "
+            />
+<div id="warning" style="color: red; font-size: 0.9rem; display: none; margin-bottom: 1em;">
+  '/' is not allowed. Allowed formats: 12-23-2023, 2023, 12.23.2023
+</div>
+
+<script>
+  const input = document.getElementById("addYearInput");
+  const warning = document.getElementById("warning");
+
+  const validFormats = [
+    /^\d{2}-\d{2}-\d{4}$/,  // 12-23-2023
+    /^\d{4}$/,               // 2023
+    /^\d{2}\.\d{2}\.\d{4}$/  // 12.23.2023
+  ];
+
+  input.addEventListener("input", function () {
+    // Remove any '/' characters
+    if (this.value.includes("/")) {
+      this.value = this.value.replace(/\//g, "");
+      warning.style.display = "block";
+    } else {
+      warning.style.display = "none";
+    }
+
+    // Check format
+    const isValidFormat = validFormats.some((regex) => regex.test(this.value));
+    if (this.value && !isValidFormat) {
+      warning.style.display = "block";
+    } else if (!this.value || isValidFormat) {
+      warning.style.display = this.value.includes("/") ? "block" : "none";
+    }
+  });
+</script>
+            <div style="margin-top: 0.5em; display: flex; gap: 1em">
+              <button
+                onclick="submitAddYear()"
+                class="btn-add-client"
+                style="width: 100%; margin: 0"
+              >
+                OK
+              </button>
+              <!-- <button
+                onclick="closeAddYearModal()"
+                class="add-year-btn"
+                style="
+                  background: linear-gradient(90deg, #6c757d 0%, #00bcd4 100%);
+                  min-width: 120px;
+                  margin: 0;
+                "
+              >
+                Cancel
+              </button> -->
+            </div>
+          </div>
+        </div>
+        <div class="modal" id="sefaColumnModal" style="display: none">
+          <div class="modal-content">
+            <span class="close-modal" onclick="closeSefaColumnModal()"
+              >&times;</span
+            >
+            <h2>Select 3 Columns from SEFA</h2>
+            <form id="sefaColumnForm">
+              <div id="sefaColumnOptions"></div>
+              <button type="submit" class="add-year-btn">Save Columns</button>
+            </form>
+          </div>
+        </div>
+        <div class="modal" id="glColumnModal" style="display: none">
+          <div class="modal-content">
+            <span class="close-modal" onclick="closeGlColumnModal()"
+              >&times;</span
+            >
+            <h2>Select 4 Columns from GL</h2>
+            <form id="glColumnForm">
+              <div id="glColumnOptions"></div>
+              <button type="submit" class="add-year-btn">Save Columns</button>
+            </form>
+          </div>
+        </div>
+        <div id="dfModal" class="modal">
+          <div class="modal-content">
+            <span id="dfModalClose">&times;</span>
+            <div id="dfModalContent"></div>
+          </div>
+        </div>
+        <div id="metaDisplay" style="margin-bottom: 1em; display: none"></div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+
+        <script>
+          async function checkYearStatus(cardId, year) {
+            try {
+                const resp = await fetch(`/status/${cardId}/${year}`);
+                const data = await resp.json();
+        
+                if (data.exists && data.status) {
+                    const allCompleted = Object.values(data.status).every(v => v === "Completed");
+        
+                    // Build status list HTML
+                    const statusHTML = Object.entries(data.status)
+                        .map(([step, status]) => `
+                            <div>
+                                <span>${step}</span>
+                                <span style="color:${status === "Completed" ? "green" : "orange"}; font-weight:600;">
+                                    ${status}
+                                </span>
+                            </div>
+                        `).join('');
+        
+                    document.getElementById("statusList").innerHTML = statusHTML;
+        
+                    if (!allCompleted) {
+                        // Disable all inputs
+                        document.querySelectorAll('#uploadPage input, #uploadPage select, #uploadPage button')
+                            .forEach(el => el.disabled = true);
+                        // Show popup
+                        document.getElementById("statusModal").style.display = "flex";
+                        // checkModalAndRun(cardId, year)
+                    }
+                }
+            } catch (err) {
+                console.error("Error checking status:", err);
+            }
+        }
+        
+        function closeStatusModal() {
+            document.getElementById("statusModal").style.display = "none";
+        }
+        
+            </script>
+        
+        <script>
+        function checkModalAndRun(cardId, year) {
+            const modal = document.getElementById("statusModal");
+        console.log("xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx")
+            // Check if modal is visible
+            const isVisible = modal && modal.style.display !== "none";
+        
+                closeStatusModal(); // Close the modal if it's open
+                checkYearStatus(cardId, year) // Call your function
+            
+        }
+        
+        // Replace this with the function you actually want to run
+        function myFunction() {
+            console.log("Modal is visible, running process...");
+        }
+        
+        // Run every 3 seconds
+        // setInterval(checkModalAndRun(tempCardId,tempYear), 2000);
+        setInterval(function() {
+            checkModalAndRun(tempCardId, tempYear);
+        }, 2000);
+        </script>
+
+    <script>
+      let cards = [];
+      let currentCardId = null;
+      let currentYear = null;
+
+      // Breadcrumb Management
+      function updateBreadcrumb(level, cardName, year) {
+        console.log(
+          `Updating breadcrumb for level: ${level}, cardName: ${cardName}, year: ${year}`
+        );
+        const breadcrumb = document.getElementById("breadcrumb");
+        breadcrumb.innerHTML = "";
+        let items = [
+          {
+            text: "SEFA",
+            onclick: "showCardList()",
+            active: level === "clients",
+          },
+        ];
+        if (level === "years" || level === "upload" || level === "result") {
+          items.push({
+            text: cardName || "Client",
+            onclick: `showYearList()`,
+            active: level === "years",
+          });
+        }
+        if (level === "upload" || level === "result") {
+          items.push({
+            text: year || "Year",
+            onclick: `openFileModal('${currentCardId}', '${currentYear}')`,
+            active: level === "upload",
+          });
+        }
+        if (level === "result") {
+          items.push({
+            text: "Result",
+            onclick: `showResultSection()`,
+            active: level === "result",
+          });
+        }
+        breadcrumb.innerHTML = items
+          .map(
+            (item) =>
+              `<span class="breadcrumb-item${item.active ? " active" : ""}"${
+                item.onclick ? ` onclick="${item.onclick}"` : ""
+              }>${item.text}</span>`
+          )
+          .join("");
+      }
+
+      async function fetchCards() {
+        try {
+          const resp = await fetch("/cards");
+          const data = await resp.json();
+          cards = data.cards || [];
+        } catch (e) {
+          cards = [];
+        }
+      }
+
+      async function renderCards() {
+        await fetchCards();
+        document.getElementById("addCardBtn").style.display = "block";
+        const cardList = document.getElementById("cardList");
+        cardList.innerHTML = ""; // Clear first
+        // Add the "Clients" heading at the top
+        const heading = document.createElement("h2");
+        heading.id = "clientListTitle";
+        heading.style.margin = "0 0 1.5rem 0;";
+        heading.textContent = "Clients";
+        cardList.appendChild(heading);
+
+        [...cards].reverse().forEach((card) => {
+          const div = document.createElement("div");
+          div.className = "card";
+          div.innerHTML = `
+            <div class="card-title" title="${card.name}">${card.name}</div>
+            
+            ${card.tenant ? `<div class="card-tenant" style="font-size: 0.85em; color: #1976d2; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${card.tenant}">${card.tenant}</div>` : ''}
+            <button class="delete-card-btn" onclick="event.stopPropagation(); deleteCard('${card.id}')" 
+          >
+    Delete
+  </button>
+          `;
+          div.onclick = () => openYearList(card.id);
+          cardList.appendChild(div);
+        });
+      }
+
+      function showCardList() {
+        document.getElementById("yearListSection").style.display = "none";
+        document.getElementById("addYearBtn").style.display = "none";
+        document.getElementById("uploadPage").style.display = "none";
+        document.getElementById("tabContentUpload").style.display = "";
+        document.getElementById("tabContentResult").style.display = "none";
+        document.getElementById("cardList").style.display = "";
+        document.getElementById("addCardBtn").style.display = "block";
+        document.getElementById("showResultBtn").style.display = "none";
+        updateBreadcrumb("clients");
+      }
+
+      function openYearList(cardId) {
+        currentCardId = cardId;
+        document.getElementById("addCardBtn").style.display = "none";
+        const card = cards.find((c) => c.id === cardId);
+        document.getElementById("cardList").style.display = "none";
+        document.getElementById("yearListSection").style.display = "block";
+        document.getElementById("addYearBtn").style.display = "block";
+        document.getElementById(
+          "yearListTitle"
+        ).innerText = `Audit Years for ${card.name} `;
+        updateBreadcrumb("years", card.name);
+        renderYearCards();
+      }
+
+      function showYearList() {
+        document.getElementById("uploadPage").style.display = "none";
+        document.getElementById("addYearBtn").style.display = "block";
+        document.getElementById("tabContentUpload").style.display = "";
+        document.getElementById("showResultBtn").style.display = "none";
+        document.getElementById("tabContentResult").style.display = "none";
+        document.getElementById("yearListSection").style.display = "block";
+        const card = cards.find((c) => c.id === currentCardId);
+        updateBreadcrumb("years", card ? card.name : "Client");
+      }
+      tempCardId = null;
+      tempYear = null;
+      async function openFileModal(cardId, year) {
+        currentCardId = cardId;
+        tempCardId = cardId;
+        tempYear = year;
+        currentYear = year;
+        checkYearStatus(cardId, year);
+        const card = cards.find((c) => c.id === cardId);
+        document.getElementById(
+          "uploadTitle"
+        ).innerText = `Files for ${card.name} - Audit Year ${year}`;
+        document.querySelector(".container").style.display = "block";
+        document.getElementById("yearListSection").style.display = "none";
+        document.getElementById("uploadPage").style.display = "block";
+        document.getElementById("tabContentUpload").style.display = "";
+        document.getElementById("tabContentResult").style.display = "none";
+        document.getElementById("showResultBtn").style.display = "none";
+        document.getElementById("addYearBtn").style.display = "none";
+        const form = document.getElementById("multiFileUploadForm");
+        form.reset();
+        for (let i = 1; i <= 4; i++) {
+          document.getElementById("preview" + i).innerHTML = "";
+        }
+        await showUploadPreviews(cardId, year);
+        await showPdfPreviews(cardId, year);
+        await showMetaDisplay(cardId, year);
+        const resp = await fetch(`/result_preview/${cardId}/${year}`);
+        if (resp.ok) {
+          const data = await resp.json();
+          if (
+            data.previews &&
+            data.previews.length > 0 &&
+            data.previews.some((p) => p.name)
+          ) {
+            // document.getElementById("showResultBtn").style.display = "";
+          }
+        }
+        updateBreadcrumb("upload", card.name, year);
+      }
+
+      function renderYearCards() {
+        const card = cards.find((c) => c.id === currentCardId);
+        const yearCardList = document.getElementById("yearCardList");
+        yearCardList.innerHTML = "";
+
+        (card.years || []).forEach((year) => {
+          const div = document.createElement("div");
+          div.className = "card";
+          div.innerHTML = `
+      <div class="card-title">${year}</div>
+      <button class="delete-year-btn"
+              onclick="event.stopPropagation(); deleteYear('${card.id}', '${year}')">
+        Delete
+      </button>
+    `;
+          div.onclick = () => openFileModal(card.id, year);
+          yearCardList.appendChild(div);
+        });
+      }
+
+      async function addYear() {
+        document.getElementById("addYearInput").value = "";
+        document.getElementById("addYearModal").style.display = "flex";
+      }
+
+      function closeAddYearModal() {
+        document.getElementById("addYearModal").style.display = "none";
+      }
+
+      async function submitAddYear() {
+        const year = document.getElementById("addYearInput").value.trim();
+        if (!year) return;
+        closeAddYearModal();
+        try {
+          const resp = await fetch(`/add_year/${currentCardId}`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ year }),
+          });
+          if (resp.ok) {
+            await fetchCards();
+            renderYearCards();
+            const card = cards.find((c) => c.id === currentCardId);
+            updateBreadcrumb("years", card ? card.name : "Client");
+          } else {
+            alert("Failed to add year.");
+          }
+        } catch (e) {
+          alert("Failed to add year.");
+        }
+      }
+
+      function showUploadTab() {
+        document.getElementById("tabContentUpload").style.display = "";
+        document.getElementById("tabContentResult").style.display = "none";
+        const card = cards.find((c) => c.id === currentCardId);
+        updateBreadcrumb("upload", card ? card.name : "Client", currentYear);
+      }
+
+      function showResultSection() {
+        document.getElementById("tabContentUpload").style.display = "none";
+        document.getElementById("tabContentResult").style.display = "";
+        const card = cards.find((c) => c.id === currentCardId);
+        updateBreadcrumb("result", card ? card.name : "Client", currentYear);
+        showResultPreviews(currentCardId, currentYear);
+      }
+
+      async function showUploadPreviews(cardId, year) {
+        try {
+          const resp = await fetch(`/preview/${cardId}/${year}`);
+          const data = await resp.json();
+          const slotLabels = ["SEFA", "TB", "PYTB", "GL"];
+          for (let i = 1; i <= 4; i++) {
+            const previewDiv = document.getElementById("preview" + i);
+            const item = data.previews[i - 1];
+            const fileInput = document.querySelector(`input[name='file${i}']`);
+            const fileLabel = fileInput
+              ? fileInput.closest(".choose-file-label")
+              : null;
+            const reuploadBtn = fileLabel
+              ? fileLabel.parentElement.querySelector(".reupload-btn")
+              : null;
+            if (item && item.html) {
+              if (fileLabel) fileLabel.style.display = "none";
+              previewDiv.innerHTML = `
+                <div style='display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8em;'>
+                  <div><button type='button' class='reupload-btn' onclick='triggerReupload(${i})'>Re-upload</button></div>
+                  <button type='button' class='expand-btn btn-add-client' onclick='expandDfModal("${cardId}", "${year}", ${i})' style='min-width: 120px; padding: 0.5em 1em; display: flex; align-items: center; justify-content: center; gap: 5px;'>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M15 3h6v6"/><path d="M10 14L21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                    </svg>
+                    Expand
+                  </button>
+                </div>
+                <div class='df-preview-container'>
+                  <div style='display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5em;'>
+                    <strong>Preview:</strong>
+                    <span style='font-size: 0.85rem; color: #666;'>(Showing limited rows and columns)</span>
+                  </div>
+                  ${item.html}
+                </div>
+              `;
+            } else {
+              if (fileLabel) fileLabel.style.display = "";
+              if (reuploadBtn) reuploadBtn.style.display = "none";
+              previewDiv.innerHTML = "";
+            }
+          }
+        } catch (e) {
+          for (let i = 1; i <= 4; i++) {
+            document.getElementById("preview" + i).innerHTML =
+              '<span style="color:red">Failed to load preview.</span>';
+          }
+        }
+      }
+
+      async function showPdfPreviews(cardId, year) {
+        try {
+          const resp = await fetch(`/pdf_preview/${cardId}/${year}`);
+          const data = await resp.json();
+          for (let i = 1; i <= 2; i++) {
+            const previewDiv = document.getElementById("pdfPreview" + i);
+            const item = data.previews[i - 1];
+            const fileInput = document.querySelector(`input[name='pdf${i}']`);
+            const fileLabel = fileInput
+              ? fileInput.closest(".choose-file-label")
+              : null;
+            const reuploadBtn = fileLabel
+              ? fileLabel.parentElement.querySelector(".reupload-btn")
+              : null;
+            if (item && item.text) {
+              if (fileLabel) fileLabel.style.display = "none";
+              if (reuploadBtn) {
+                reuploadBtn.style.display = "";
+                reuploadBtn.onclick = () => triggerReupload(4 + i);
+              }
+              previewDiv.innerHTML = `<div style='margin:1em 0; white-space:pre-wrap; word-break:break-word; overflow-wrap:break-word;'><strong>Preview:</strong><br>${item.text}</div>`;
+            } else {
+              if (fileLabel) fileLabel.style.display = "";
+              if (reuploadBtn) reuploadBtn.style.display = "none";
+              previewDiv.innerHTML = "";
+            }
+          }
+        } catch (e) {
+          for (let i = 1; i <= 2; i++) {
+            document.getElementById("pdfPreview" + i).innerHTML =
+              "<span style='color:red'>Failed to load PDF preview.</span>";
+          }
+        }
+      }
+
+      function showSefaColumnSection(
+        columns,
+        form,
+        file,
+        allRows,
+        isReupload,
+        reuploadFile
+      ) {
+        const section = document.getElementById("sefaColumnSection");
+        const sefaInputLabel = form.querySelector(
+          'label:has(input[name="file1"])'
+        );
+        if (sefaInputLabel && sefaInputLabel.nextSibling !== section) {
+          sefaInputLabel.parentNode.insertBefore(
+            section,
+            sefaInputLabel.nextSibling
+          );
+        }
+        let html = "<h3>Select Header Row and Columns for SEFA (Required)</h3>";
+        html += '<div><label for="sefaHeaderRow">Select Header Row:</label>';
+        html += '<select id="sefaHeaderRow"></select></div>';
+        html += '<div style="margin-top:1em">';
+        html +=
+          '<label for="fundCodeSelect">Fund Code Column:</label> <select id="fundCodeSelect"></select><br/>';
+        html +=
+          '<label for="cfdaSelect">CFDA Column:</label> <select id="cfdaSelect"></select><br/>';
+        html +=
+          '<label for="amountSelect">Amount Column:</label> <select id="amountSelect"></select>';
+        html += "</div>";
+        html +=
+          '<button id="saveSefaColumnsBtn" type="button" class="sefa-save-btn expand-btn">Save Selected Columns</button>';
+        section.innerHTML = `<div class='sefa-form-wrapper'>${html}</div>`;
+        section.style.display = "block";
+        const headerRowSelect = document.getElementById("sefaHeaderRow");
+        headerRowSelect.innerHTML = "";
+        allRows.slice(0, 100).forEach((row, idx) => {
+          const label =
+            row.map((v, i) => v || `Column ${i + 1}`).join(" | ") ||
+            `[Empty Row #${idx + 1}]`;
+          headerRowSelect.innerHTML += `<option value="${idx}">${label}</option>`;
+        });
+        function updateDropdowns(headerRowIdx) {
+          const row = allRows[headerRowIdx] || [];
+          const numCols = allRows.reduce(
+            (max, r) => Math.max(max, r.length),
+            0
+          );
+          const fundCodeSelect = document.getElementById("fundCodeSelect");
+          const cfdaSelect = document.getElementById("cfdaSelect");
+          const amountSelect = document.getElementById("amountSelect");
+          fundCodeSelect.innerHTML = "";
+          cfdaSelect.innerHTML = "";
+          amountSelect.innerHTML = "";
+          for (let i = 0; i < numCols; i++) {
+            const colName = row[i] || `Column ${i + 1}`;
+            fundCodeSelect.innerHTML += `<option value="${i}">${colName}</option>`;
+            cfdaSelect.innerHTML += `<option value="${i}">${colName}</option>`;
+            amountSelect.innerHTML += `<option value="${i}">${colName}</option>`;
+          }
+        }
+        headerRowSelect.onchange = function () {
+          updateDropdowns(parseInt(headerRowSelect.value));
+          const row = allRows[parseInt(headerRowSelect.value)] || [];
+          if (row.every((cell) => !cell)) {
+            showAlert(
+              "Warning: You selected an empty row as header. Please select a row with column names."
+            );
+          }
+        };
+        updateDropdowns(0);
+      document.getElementById("saveSefaColumnsBtn").onclick = async function () {
+  const CfdaIdx = parseInt(document.getElementById("cfdaSelect").value);
+  const fundIdx = parseInt(document.getElementById("fundCodeSelect").value);
+  const debitIdx = parseInt(document.getElementById("amountSelect").value);
+  // const descriptionIdx = parseInt(document.getElementById("descriptionSelect").value);
+ 
+  if (new Set([CfdaIdx, fundIdx, debitIdx]).size !== 3) {
+    showAlert("Please select different columns for each field.");
+    return;
+  }
+ 
+  const headerRowIdx = parseInt(headerRowSelect.value);
+ 
+  // Clone rows so we don�t overwrite preview data
+  let updatedRows = allRows.map(r => [...r]);
+ 
+  // ? Remove rows above header row
+  updatedRows = updatedRows.slice(headerRowIdx);
+ 
+  // ? Remove empty leading columns
+  let emptyColsToRemove = 0;
+  while (
+    updatedRows.every(row => !row[emptyColsToRemove] || row[emptyColsToRemove].toString().trim() === "")
+  ) {
+    emptyColsToRemove++;
+  }
+  if (emptyColsToRemove > 0) {
+    updatedRows = updatedRows.map(row => row.slice(emptyColsToRemove));
+  }
+ 
+  // Adjust indices because we cut rows/columns
+  const adjustedCfdaIdx = CfdaIdx - emptyColsToRemove;
+  const adjustedFundIdx = fundIdx - emptyColsToRemove;
+  const adjustedDebitIdx = debitIdx - emptyColsToRemove;
+  // const adjustedDescriptionIdx = descriptionIdx - emptyColsToRemove;
+ 
+  // ? Rename selected header columns
+  updatedRows[0][adjustedCfdaIdx] = "CFDA";
+  updatedRows[0][adjustedFundIdx] = "FUND_CODE";
+  updatedRows[0][adjustedDebitIdx] = "EXPENDITURES";
+  // updatedRows[0][adjustedDescriptionIdx] = "description";
+ 
+  // ? Convert to XLSX using SheetJS
+  const wb = XLSX.utils.book_new();
+  const ws = XLSX.utils.aoa_to_sheet(updatedRows);
+  XLSX.utils.book_append_sheet(wb, ws, "Sheet1");
+  const wbout = XLSX.write(wb, { bookType: "xlsx", type: "array" });
+ 
+  const blob = new Blob([wbout], {
+    type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  });
+ 
+  const renamedFile = new File(
+    [blob],
+    file.name.replace(/\.[^.]+$/, "") + "_formatted.xlsx",
+    { type: blob.type }
+  );
+ 
+  // Prepare FormData with XLSX file
+  const formData = new FormData();
+  formData.append("files", renamedFile);
+  formData.append("slot", 1);
+  formData.append("meta_title", document.getElementById("metaTitle").value);
+  formData.append("meta_date", document.getElementById("metaDate").value);
+  formData.append("meta_uei", document.getElementById("metaUEI").value);
+ 
+  try {
+    const resp = await fetch(`/upload/${currentCardId}/${currentYear}`, {
+      method: "POST",
+      body: formData,
+    });
+    if (resp.ok) {
+      showAlert("Sefa file (cleaned & renamed headers) uploaded!");
+      await showUploadPreviews(currentCardId, currentYear);
+    } else {
+      const data = await resp.json();
+      showAlert("Error: " + (data.error || "Failed to upload."));
+    }
+  } catch (e) {
+    showAlert("Failed to upload file.");
+  }
+ 
+  section.style.display = "none";
+};
+ 
+        }
+
+//       function showGlColumnSection(
+//         columns,
+//         form,
+//         file,
+//         allRows,
+//         isReupload,
+//         reuploadFile
+//       ) {
+//         const section = document.getElementById("glColumnSection");
+//         const glInputLabel = form.querySelector(
+//           'label:has(input[name="file4"])'
+//         );
+//         if (glInputLabel && glInputLabel.nextSibling !== section) {
+//           glInputLabel.parentNode.insertBefore(
+//             section,
+//             glInputLabel.nextSibling
+//           );
+//         }
+//         let html = "<h3>Select Header Row and Columns for GL (Required)</h3>";
+//         html += '<div><label for="glHeaderRow">Select Header Row:</label>';
+//         html += '<select id="glHeaderRow"></select></div>';
+//         html += '<div style="margin-top:1em">';
+//         html +=
+//           '<label for="glCodeSelect">GL Code Column:</label> <select id="glCodeSelect"></select><br/>';
+//         html +=
+//           '<label for="fundSelect">Fund Column:</label> <select id="fundSelect"></select><br/>';
+//         html +=
+//           '<label for="debitSelect">Net Amount/ Debit Column:(If Net amount is not avilable then only use Debit)</label> <select id="debitSelect"></select>';
+//         html +=
+//           '<label for="descriptionSelect">Description Column:</label> <select id="descriptionSelect"></select>';
+//         html += "</div>";
+//         html +=
+//           '<button id="saveGlColumnsBtn" type="button" class="gl-save-btn expand-btn">Save Selected Columns</button>';
+//         section.innerHTML = `<div class='gl-form-wrapper'>${html}</div>`;
+//         section.style.display = "block";
+//         const headerRowSelect = document.getElementById("glHeaderRow");
+//         headerRowSelect.innerHTML = "";
+//         allRows.slice(0, 100).forEach((row, idx) => {
+//           const label =
+//             row.map((v, i) => v || `Column ${i + 1}`).join(" | ") ||
+//             `[Empty Row #${idx + 1}]`;
+//           headerRowSelect.innerHTML += `<option value="${idx}">${label}</option>`;
+//         });
+//         function updateDropdowns(headerRowIdx) {
+//           const row = allRows[headerRowIdx] || [];
+//           const numCols = allRows.reduce(
+//             (max, r) => Math.max(max, r.length),
+//             0
+//           );
+//           const glCodeSelect = document.getElementById("glCodeSelect");
+//           const fundSelect = document.getElementById("fundSelect");
+//           const debitSelect = document.getElementById("debitSelect");
+//           const descriptionSelect = document.getElementById("descriptionSelect");
+//           glCodeSelect.innerHTML = "";
+//           fundSelect.innerHTML = "";
+//           debitSelect.innerHTML = "";
+//           descriptionSelect.innerHTML = "";
+//           for (let i = 0; i < numCols; i++) {
+//             const colName = row[i] || `Column ${i + 1}`;
+//             glCodeSelect.innerHTML += `<option value="${i}">${colName}</option>`;
+//             fundSelect.innerHTML += `<option value="${i}">${colName}</option>`;
+//             debitSelect.innerHTML += `<option value="${i}">${colName}</option>`;
+//             descriptionSelect.innerHTML += `<option value="${i}">${colName}</option>`;
+//           }
+//         }
+//         headerRowSelect.onchange = function () {
+//           updateDropdowns(parseInt(headerRowSelect.value));
+//           const row = allRows[parseInt(headerRowSelect.value)] || [];
+//           if (row.every((cell) => !cell)) {
+//             alert(
+//               "Warning: You selected an empty row as header. Please select a row with column names."
+//             );
+//           }
+//         };
+//         updateDropdowns(0);
+//         // document.getElementById("saveGlColumnsBtn").onclick =
+//         //   async function () {
+//         //     const glCodeIdx = parseInt(
+//         //       document.getElementById("glCodeSelect").value
+//         //     );
+//         //     const fundIdx = parseInt(
+//         //       document.getElementById("fundSelect").value
+//         //     );
+//         //     const debitIdx = parseInt(
+//         //       document.getElementById("debitSelect").value
+//         //     );
+//         //     const descriptionIdx = parseInt(
+//         //       document.getElementById("descriptionSelect").value
+//         //     );
+//         //     if (new Set([glCodeIdx, fundIdx, debitIdx, descriptionIdx]).size !== 4) {
+//         //       showAlert("Please select different columns for each field.");
+//         //       return;
+//         //     }
+//         //     const headerRowIdx = parseInt(headerRowSelect.value);
+//         //     const formData = new FormData();
+//         //     formData.append(
+//         //       "files",
+//         //       isReupload && reuploadFile ? reuploadFile : file
+//         //     );
+//         //     formData.append("slot", 4);
+//         //     formData.append(
+//         //       "gl_columns",
+//         //       JSON.stringify([glCodeIdx, fundIdx, debitIdx, descriptionIdx])
+//         //     );
+//         //     formData.append("gl_header_row", headerRowIdx);
+//         //     formData.append(
+//         //       "meta_title",
+//         //       document.getElementById("metaTitle").value
+//         //     );
+//         //     formData.append(
+//         //       "meta_date",
+//         //       document.getElementById("metaDate").value
+//         //     );
+//         //     formData.append(
+//         //       "meta_uei",
+//         //       document.getElementById("metaUEI").value
+//         //     );
+//         //     try {
+//         //       const resp = await fetch(
+//         //         `/upload/${currentCardId}/${currentYear}`,
+//         //         {
+//         //           method: "POST",
+//         //           body: formData,
+//         //         }
+//         //       );
+//         //       if (resp.ok) {
+//         //         showAlert(isReupload ? "File re-uploaded!" : "GL file uploaded!");
+//         //         await showUploadPreviews(currentCardId, currentYear);
+//         //       } else {
+//         //         const data = await resp.json();
+//         //         showAlert("Error: " + (data.error || "Failed to upload."));
+//         //       }
+//         //     } catch (e) {
+//         //       showAlert("Failed to upload file.");
+//         //     }
+//         //     section.style.display = "none";
+//         //   };
+//       document.getElementById("saveGlColumnsBtn").onclick = async function () {
+//   const glCodeIdx = parseInt(document.getElementById("glCodeSelect").value);
+//   const fundIdx = parseInt(document.getElementById("fundSelect").value);
+//   const debitIdx = parseInt(document.getElementById("debitSelect").value);
+//   const descriptionIdx = parseInt(document.getElementById("descriptionSelect").value);
+ 
+//   if (new Set([glCodeIdx, fundIdx, debitIdx, descriptionIdx]).size !== 4) {
+//     showAlert("Please select different columns for each field.");
+//     return;
+//   }
+ 
+//   const headerRowIdx = parseInt(headerRowSelect.value);
+ 
+//   // Clone rows so we don�t overwrite preview data
+//   let updatedRows = allRows.map(r => [...r]);
+ 
+//   // ? Remove rows above header row
+//   updatedRows = updatedRows.slice(headerRowIdx);
+ 
+//   // ? Remove empty leading columns
+//   let emptyColsToRemove = 0;
+//   while (
+//     updatedRows.every(row => !row[emptyColsToRemove] || row[emptyColsToRemove].toString().trim() === "")
+//   ) {
+//     emptyColsToRemove++;
+//   }
+//   if (emptyColsToRemove > 0) {
+//     updatedRows = updatedRows.map(row => row.slice(emptyColsToRemove));
+//   }
+ 
+//   // Adjust indices because we cut rows/columns
+//   const adjustedGlCodeIdx = glCodeIdx - emptyColsToRemove;
+//   const adjustedFundIdx = fundIdx - emptyColsToRemove;
+//   const adjustedDebitIdx = debitIdx - emptyColsToRemove;
+//   const adjustedDescriptionIdx = descriptionIdx - emptyColsToRemove;
+ 
+//   // ? Rename selected header columns
+//   updatedRows[0][adjustedGlCodeIdx] = "GL_CODE";
+//   updatedRows[0][adjustedFundIdx] = "FUND_CODE";
+//   updatedRows[0][adjustedDebitIdx] = "AMOUNT";
+//   updatedRows[0][adjustedDescriptionIdx] = "GL_DESCRIPTION";
+ 
+//   // ? Convert to XLSX using SheetJS
+//   const wb = XLSX.utils.book_new();
+//   const ws = XLSX.utils.aoa_to_sheet(updatedRows);
+//   XLSX.utils.book_append_sheet(wb, ws, "Sheet1");
+//   const wbout = XLSX.write(wb, { bookType: "xlsx", type: "array" });
+ 
+//   const blob = new Blob([wbout], {
+//     type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+//   });
+ 
+//   const renamedFile = new File(
+//     [blob],
+//     file.name.replace(/\.[^.]+$/, "") + "_formatted.xlsx",
+//     { type: blob.type }
+//   );
+ 
+//   // Prepare FormData with XLSX file
+//   const formData = new FormData();
+//   formData.append("files", renamedFile);
+//   formData.append("slot", 4);
+//   formData.append("meta_title", document.getElementById("metaTitle").value);
+//   formData.append("meta_date", document.getElementById("metaDate").value);
+//   formData.append("meta_uei", document.getElementById("metaUEI").value);
+ 
+//   try {
+//     const resp = await fetch(`/upload/${currentCardId}/${currentYear}`, {
+//       method: "POST",
+//       body: formData,
+//     });
+//     if (resp.ok) {
+//       showAlert("GL file (cleaned & renamed headers) uploaded!");
+//       await showUploadPreviews(currentCardId, currentYear);
+//     } else {
+//       const data = await resp.json();
+//       showAlert("Error: " + (data.error || "Failed to upload."));
+//     }
+//   } catch (e) {
+//     showAlert("Failed to upload file.");
+//   }
+ 
+//   section.style.display = "none";
+// };
+ 
+//         }
+
+// function showGlColumnSection(columns, form, file, allRows) {
+//   const section = document.getElementById("glColumnSection");
+//   // Insert section after the GL input label (same pattern as SEFA)
+//   const glInputLabel = form.querySelector('label:has(input[name="file4"])');
+//   if (glInputLabel && glInputLabel.nextSibling !== section) {
+//     glInputLabel.parentNode.insertBefore(section, glInputLabel.nextSibling);
+//   }
+
+//   let html = "<h3>Select Header Row and Columns for GL (Required)</h3>";
+//   html += '<div><label for="glHeaderRow">Select Header Row:</label>';
+//   html += '<select id="glHeaderRow"></select></div>';
+//   html += '<div style="margin-top:1em">';
+//   html += '<label for="glCodeSelect">GL Code Column:</label> <select id="glCodeSelect"></select><br/>';
+//   html += '<label for="fundSelect">Fund Column:</label> <select id="fundSelect"></select><br/>';
+//   html += '<label for="debitSelect">Amount Column:</label> <select id="debitSelect"></select><br/>';
+//   html += '<label for="descriptionSelect">Description Column:</label> <select id="descriptionSelect"></select>';
+//   html += "</div>";
+//   html += '<button id="saveGlColumnsBtn" type="button" class="gl-save-btn">Save Selected Columns</button>';
+//   section.innerHTML = `<div class='gl-form-wrapper'>${html}</div>`;
+//   section.style.display = "block";
+
+//   // Populate header row dropdown (show first 100 rows to choose header)
+//   const headerRowSelect = document.getElementById("glHeaderRow");
+//   allRows.slice(0, 100).forEach((row, idx) => {
+//     const label = row.map((v, i) => (v || `Column ${i + 1}`)).join(" | ") || `[Row ${idx + 1}]`;
+//     headerRowSelect.innerHTML += `<option value="${idx}">${label}</option>`;
+//   });
+
+//   function updateDropdowns(headerRowIdx) {
+//     const row = allRows[headerRowIdx] || [];
+//     const selects = ["glCodeSelect", "fundSelect", "debitSelect", "descriptionSelect"];
+//     selects.forEach(selId => {
+//       const sel = document.getElementById(selId);
+//       sel.innerHTML = "";
+//       // determine number of cols using the longest of first 200 rows from preview
+//       const numCols = Math.max(...allRows.slice(0, 200).map(r => r.length || 0), row.length || 0);
+//       for (let i = 0; i < numCols; i++) {
+//         const colName = (row[i] && row[i].toString()) || `Column ${i + 1}`;
+//         sel.innerHTML += `<option value="${i}">${colName}</option>`;
+//       }
+//     });
+//   }
+
+//   // init dropdowns with header row 0
+//   updateDropdowns(0);
+//   headerRowSelect.onchange = () => {
+//     updateDropdowns(parseInt(headerRowSelect.value, 10));
+//     const row = allRows[parseInt(headerRowSelect.value, 10)] || [];
+//     if (row.every(cell => !cell || (typeof cell === "string" && cell.trim() === ""))) {
+//       showAlert("Warning: You selected an empty row as header. Please select a row with column names.");
+//     }
+//   };
+
+//   document.getElementById("saveGlColumnsBtn").onclick = async function () {
+//     const saveBtn = document.getElementById("saveGlColumnsBtn");
+//     saveBtn.disabled = true;
+
+//     try {
+//       const headerRowIdx = parseInt(headerRowSelect.value, 10);
+//       const glCodeIdx = parseInt(document.getElementById("glCodeSelect").value, 10);
+//       const fundIdx = parseInt(document.getElementById("fundSelect").value, 10);
+//       const debitIdx = parseInt(document.getElementById("debitSelect").value, 10);
+//       const descriptionIdx = parseInt(document.getElementById("descriptionSelect").value, 10);
+
+//       // validate distinct picks
+//       if (new Set([glCodeIdx, fundIdx, debitIdx, descriptionIdx]).size !== 4) {
+//         showAlert("Please select different columns for each field.");
+//         saveBtn.disabled = false;
+//         return;
+//       }
+
+//       // Step 1: slice off rows above header
+//       let updatedRows = allRows.slice(headerRowIdx);
+
+//       // Step 2: remove leading empty columns (trim columns that are empty in every remaining row)
+//       let numCols = updatedRows.reduce((max, r) => Math.max(max, r.length || 0), 0);
+//       let emptyColsToRemove = 0;
+//       while (
+//         emptyColsToRemove < numCols &&
+//         updatedRows.every(row => {
+//           const v = row[emptyColsToRemove];
+//           return v === undefined || v === null || (typeof v === "string" && v.trim() === "");
+//         })
+//       ) {
+//         emptyColsToRemove++;
+//       }
+//       if (emptyColsToRemove > 0) {
+//         updatedRows = updatedRows.map(row => (row.length ? row.slice(emptyColsToRemove) : row));
+//         numCols = Math.max(...updatedRows.map(r => r.length || 0), 0);
+//       }
+
+//       // Step 3: adjust indices because of removed columns
+//       const adjustedGlCodeIdx = glCodeIdx - emptyColsToRemove;
+//       const adjustedFundIdx = fundIdx - emptyColsToRemove;
+//       const adjustedDebitIdx = debitIdx - emptyColsToRemove;
+//       const adjustedDescriptionIdx = descriptionIdx - emptyColsToRemove;
+
+//       // validate adjusted indices
+//       const adjustedIndices = [adjustedGlCodeIdx, adjustedFundIdx, adjustedDebitIdx, adjustedDescriptionIdx];
+//       if (adjustedIndices.some(i => isNaN(i) || i < 0 || i >= numCols)) {
+//         showAlert("Selected columns are out of range after trimming empty leading columns. Please choose a different header row or columns.");
+//         saveBtn.disabled = false;
+//         return;
+//       }
+
+//       // Step 4: create final header row with renamed columns
+//       const finalHeader = ["GL_CODE", "FUND_CODE", "AMOUNT", "GL_DESCRIPTION"];
+//       const processedRows = [finalHeader];
+
+//       // Progress UI
+//       const progressEl = document.getElementById("glProgress");
+//       if (progressEl) {
+//         progressEl.style.display = "block";
+//         progressEl.style.width = "0%";
+//       }
+
+//       // Step 5: process rows in chunks (skip updatedRows[0] because it's header)
+//       const CHUNK_SIZE = 500;
+//       let start = 1;
+//       const totalDataRows = Math.max(0, updatedRows.length - 1);
+
+//       function processNextChunk() {
+//         const end = Math.min(start + CHUNK_SIZE, updatedRows.length);
+//         for (let i = start; i < end; i++) {
+//           const r = updatedRows[i] || [];
+//           processedRows.push([
+//             r[adjustedGlCodeIdx] ?? "",
+//             r[adjustedFundIdx] ?? "",
+//             r[adjustedDebitIdx] ?? "",
+//             r[adjustedDescriptionIdx] ?? ""
+//           ]);
+//         }
+
+//         // update progress
+//         if (progressEl) {
+//           const processedCount = processedRows.length - 1; // exclude header
+//           const pct = totalDataRows === 0 ? 100 : Math.round((processedCount / totalDataRows) * 100);
+//           progressEl.style.width = `${pct}%`;
+//         }
+
+//         start = end;
+//         if (start < updatedRows.length) {
+//           setTimeout(processNextChunk, 0); // yield for UI
+//         } else {
+//           finalizeAndUpload();
+//         }
+//       }
+
+//       // If no data rows, finalize immediately
+//       if (totalDataRows === 0) {
+//         // nothing to process, but still create empty file with header
+//         finalizeAndUpload();
+//       } else {
+//         processNextChunk();
+//       }
+
+//       // Step 6: build XLSX and upload
+//       async function finalizeAndUpload() {
+//         try {
+//           const wb = XLSX.utils.book_new();
+//           const ws = XLSX.utils.aoa_to_sheet(processedRows);
+//           XLSX.utils.book_append_sheet(wb, ws, "Sheet1");
+//           const wbout = XLSX.write(wb, { bookType: "xlsx", type: "array" });
+//           const blob = new Blob([wbout], {
+//             type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+//           });
+//           const renamedFile = new File(
+//             [blob],
+//             file.name.replace(/\.[^.]+$/, "") + "_formatted.xlsx",
+//             { type: blob.type }
+//           );
+
+//           // ensure we have card/year context
+//           if (!currentCardId || !currentYear) {
+//             showAlert("Missing card or year context. Please re-open the upload modal.");
+//             saveBtn.disabled = false;
+//             if (progressEl) progressEl.style.display = "none";
+//             return;
+//           }
+
+//           const formData = new FormData();
+//           formData.append("files", renamedFile);
+//           formData.append("slot", 4); // GL slot
+//           formData.append("meta_title", document.getElementById("metaTitle").value || "");
+//           formData.append("meta_date", document.getElementById("metaDate").value || "");
+//           formData.append("meta_uei", document.getElementById("metaUEI").value || "");
+
+//           const resp = await fetch(`/upload/${currentCardId}/${currentYear}`, {
+//             method: "POST",
+//             body: formData,
+//           });
+
+//           if (resp.ok) {
+//             showAlert("GL file processed & uploaded!");
+//             await showUploadPreviews(currentCardId, currentYear);
+//           } else {
+//             const data = await resp.json().catch(() => ({}));
+//             showAlert("Upload error: " + (data.error || "Failed to upload."));
+//           }
+//         } catch (err) {
+//           console.error(err);
+//           showAlert("Failed to finalize/upload GL file.");
+//         } finally {
+//           // cleanup UI
+//           saveBtn.disabled = false;
+//           if (progressEl) {
+//             setTimeout(() => { progressEl.style.display = "none"; progressEl.style.width = "0%"; }, 700);
+//           }
+//           section.style.display = "none";
+//         }
+//       }
+//     } catch (err) {
+//       console.error(err);
+//       showAlert("An error occurred while processing GL columns.");
+//       document.getElementById("saveGlColumnsBtn").disabled = false;
+//     }
+//   };
+// }
+
+function showGlColumnSection(columns, form, file, allRows) {
+  const section = document.getElementById("glColumnSection");
+  const glInputLabel = form.querySelector('label:has(input[name="file4"])');
+  if (glInputLabel && glInputLabel.nextSibling !== section) {
+    glInputLabel.parentNode.insertBefore(section, glInputLabel.nextSibling);
+  }
+
+  let html = "<h3>Select Header Row and Columns for GL (Required)</h3>";
+  html += '<div><label for="glHeaderRow">Select Header Row:</label>';
+  html += '<select id="glHeaderRow"></select></div>';
+  html += '<div style="margin-top:1em">';
+  html += '<label for="glCodeSelect">GL Code Column:</label> <select id="glCodeSelect"></select><br/>';
+  html += '<label for="fundSelect">Fund Column:</label> <select id="fundSelect"></select><br/>';
+  html += '<label for="debitSelect">Net Amount/ Debit Column:(If Net amount is not avilable then only use Debit)</label> <select id="debitSelect"></select><br/>';
+  html += '<label for="descriptionSelect">Description Column:</label> <select id="descriptionSelect"></select>';
+  html += "</div>";
+  html += '<button id="saveGlColumnsBtn" type="button" class="gl-save-btn">Save Selected Columns</button>';
+  section.innerHTML = `<div class='gl-form-wrapper'>${html}</div>`;
+  section.style.display = "block";
+
+  // Fill header row dropdown
+  const headerRowSelect = document.getElementById("glHeaderRow");
+  allRows.slice(0, 100).forEach((row, idx) => {
+    const label = row.map((v, i) => v || `Column ${i + 1}`).join(" | ") || `[Row ${idx + 1}]`;
+    headerRowSelect.innerHTML += `<option value="${idx}">${label}</option>`;
+  });
+
+  function updateDropdowns(headerRowIdx) {
+    const row = allRows[headerRowIdx] || [];
+    const selects = ["glCodeSelect", "fundSelect", "debitSelect", "descriptionSelect"];
+    selects.forEach(selId => {
+      const sel = document.getElementById(selId);
+      sel.innerHTML = "";
+      const numCols = Math.max(...allRows.slice(0, 200).map(r => r.length || 0), row.length || 0);
+      for (let i = 0; i < numCols; i++) {
+        const colName = row[i] || `Column ${i + 1}`;
+        sel.innerHTML += `<option value="${i}">${colName}</option>`;
+      }
+    });
+  }
+  updateDropdowns(0);
+  headerRowSelect.onchange = () => updateDropdowns(parseInt(headerRowSelect.value, 10));
+
+  document.getElementById("saveGlColumnsBtn").onclick = async function () {
+    const saveBtn = this;
+    saveBtn.disabled = true;
+
+    try {
+      const headerRowIdx = parseInt(headerRowSelect.value, 10);
+      const glCodeIdx = parseInt(document.getElementById("glCodeSelect").value, 10);
+      const fundIdx = parseInt(document.getElementById("fundSelect").value, 10);
+      const debitIdx = parseInt(document.getElementById("debitSelect").value, 10);
+      const descriptionIdx = parseInt(document.getElementById("descriptionSelect").value, 10);
+
+      if (new Set([glCodeIdx, fundIdx, debitIdx, descriptionIdx]).size !== 4) {
+        showAlert("Please select different columns for each field.");
+        saveBtn.disabled = false;
+        return;
+      }
+
+      // Slice rows above header
+      let updatedRows = allRows.slice(headerRowIdx);
+
+      // Remove leading empty cols
+      let numCols = updatedRows.reduce((max, r) => Math.max(max, r.length || 0), 0);
+      let emptyColsToRemove = 0;
+      while (
+        emptyColsToRemove < numCols &&
+        updatedRows.every(row => {
+          const v = row[emptyColsToRemove];
+          return v === undefined || v === null || (typeof v === "string" && v.trim() === "");
+        })
+      ) {
+        emptyColsToRemove++;
+      }
+      if (emptyColsToRemove > 0) {
+        updatedRows = updatedRows.map(row => row.slice(emptyColsToRemove));
+        numCols = Math.max(...updatedRows.map(r => r.length || 0), 0);
+      }
+
+      const adjGlIdx = glCodeIdx - emptyColsToRemove;
+      const adjFundIdx = fundIdx - emptyColsToRemove;
+      const adjDebitIdx = debitIdx - emptyColsToRemove;
+      const adjDescIdx = descriptionIdx - emptyColsToRemove;
+
+      // Build header
+      let processedRows = [];
+      if (numCols > 20) {
+        // Keep only 4 selected cols
+        processedRows = [["GL_CODE", "FUND_CODE", "AMOUNT", "GL_DESCRIPTION"]];
+      } else {
+        // Keep all columns
+        const header = [...updatedRows[0]];
+        header[adjGlIdx] = "GL_CODE";
+        header[adjFundIdx] = "FUND_CODE";
+        header[adjDebitIdx] = "AMOUNT";
+        header[adjDescIdx] = "GL_DESCRIPTION";
+        processedRows = [header];
+      }
+
+      // Progress bar
+      const progressEl = document.getElementById("glProgress");
+      if (progressEl) {
+        progressEl.style.display = "block";
+        progressEl.style.width = "0%";
+      }
+
+      const CHUNK_SIZE = 500;
+      let start = 1;
+      const totalDataRows = Math.max(0, updatedRows.length - 1);
+
+      function processNextChunk() {
+        const end = Math.min(start + CHUNK_SIZE, updatedRows.length);
+        for (let i = start; i < end; i++) {
+          const r = updatedRows[i] || [];
+          if (numCols > 20) {
+            processedRows.push([
+              r[adjGlIdx] ?? "",
+              r[adjFundIdx] ?? "",
+              r[adjDebitIdx] ?? "",
+              r[adjDescIdx] ?? ""
+            ]);
+          } else {
+            const rowCopy = [...r];
+            rowCopy[adjGlIdx] = rowCopy[adjGlIdx] ?? "";
+            rowCopy[adjFundIdx] = rowCopy[adjFundIdx] ?? "";
+            rowCopy[adjDebitIdx] = rowCopy[adjDebitIdx] ?? "";
+            rowCopy[adjDescIdx] = rowCopy[adjDescIdx] ?? "";
+            processedRows.push(rowCopy);
+          }
+        }
+
+        if (progressEl) {
+          const processedCount = processedRows.length - 1;
+          const pct = totalDataRows === 0 ? 100 : Math.round((processedCount / totalDataRows) * 100);
+          progressEl.style.width = `${pct}%`;
+        }
+
+        start = end;
+        if (start < updatedRows.length) {
+          setTimeout(processNextChunk, 0);
+        } else {
+          finalizeAndUpload();
+        }
+      }
+
+      async function finalizeAndUpload() {
+        try {
+          const wb = XLSX.utils.book_new();
+          const ws = XLSX.utils.aoa_to_sheet(processedRows);
+          XLSX.utils.book_append_sheet(wb, ws, "Sheet1");
+          const wbout = XLSX.write(wb, { bookType: "xlsx", type: "array" });
+
+          const blob = new Blob([wbout], {
+            type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          });
+          const renamedFile = new File(
+            [blob],
+            file.name.replace(/\.[^.]+$/, "") + "_formatted.xlsx",
+            { type: blob.type }
+          );
+
+          const formData = new FormData();
+          formData.append("files", renamedFile);
+          formData.append("slot", 4);
+          formData.append("meta_title", document.getElementById("metaTitle").value || "");
+          formData.append("meta_date", document.getElementById("metaDate").value || "");
+          formData.append("meta_uei", document.getElementById("metaUEI").value || "");
+
+          const resp = await fetch(`/upload/${currentCardId}/${currentYear}`, {
+            method: "POST",
+            body: formData,
+          });
+
+          if (resp.ok) {
+            showAlert("GL file processed & uploaded!");
+            await showUploadPreviews(currentCardId, currentYear);
+          } else {
+            const data = await resp.json().catch(() => ({}));
+            showAlert("Upload error: " + (data.error || "Failed to upload."));
+          }
+        } catch (err) {
+          console.error(err);
+          showAlert("Failed to finalize/upload GL file.");
+        } finally {
+          saveBtn.disabled = false;
+          if (progressEl) {
+            setTimeout(() => { progressEl.style.display = "none"; progressEl.style.width = "0%"; }, 700);
+          }
+          section.style.display = "none";
+        }
+      }
+
+      if (totalDataRows === 0) {
+        finalizeAndUpload();
+      } else {
+        processNextChunk();
+      }
+    } catch (err) {
+      console.error(err);
+      showAlert("An error occurred while processing GL columns.");
+      document.getElementById("saveGlColumnsBtn").disabled = false;
+    }
+  };
+}
+
+function uploadFileWithProgress({
+        file,
+        slot,
+        pdfSlot,
+        isSefa,
+        sefaColumns,
+        sefaHeaderRow,
+        progressId,
+        onSuccess,
+        onError,
+      }) {
+        const formData = new FormData();
+        if (isSefa) {
+          formData.append("files", file);
+          formData.append("slot", 1);
+          formData.append("sefa_columns", JSON.stringify(sefaColumns));
+          formData.append("sefa_header_row", sefaHeaderRow);
+        } else if (pdfSlot) {
+          formData.append("pdfs", file);
+          formData.append("pdf_slot", pdfSlot);
+        } else {
+          formData.append("files", file);
+          formData.append("slot", slot);
+        }
+        formData.append(
+          "meta_title",
+          document.getElementById("metaTitle").value
+        );
+        formData.append("meta_date", document.getElementById("metaDate").value);
+        formData.append("meta_uei", document.getElementById("metaUEI").value);
+        const xhr = new XMLHttpRequest();
+        xhr.open("POST", `/upload/${currentCardId}/${currentYear}`);
+        xhr.upload.onprogress = function (e) {
+          const bar = document.getElementById(progressId);
+          if (e.lengthComputable) {
+            bar.style.display = "block";
+            bar.style.width = (e.loaded / e.total) * 100 + "%";
+          }
+        };
+        xhr.onload = function () {
+          const bar = document.getElementById(progressId);
+          bar.style.display = "none";
+          bar.style.width = "0%";
+          if (xhr.status === 200) {
+            onSuccess && onSuccess();
+          } else {
+            onError && onError(xhr.responseText);
+          }
+        };
+        xhr.onerror = function () {
+          const bar = document.getElementById(progressId);
+          bar.style.display = "none";
+          bar.style.width = "0%";
+          onError && onError("Upload failed");
+        };
+        xhr.send(formData);
+      }
+
+      const sefaInput = document.querySelector('input[name="file1"]');
+      sefaInput.addEventListener("change", function () {
+        if (sefaInput.files.length > 0) {
+          const file = sefaInput.files[0];
+          const reader = new FileReader();
+          reader.onload = async function (e) {
+            try {
+              const data = new Uint8Array(e.target.result);
+              const workbook = XLSX.read(data, { type: "array" });
+              const sheetName = workbook.SheetNames[0];
+              const worksheet = workbook.Sheets[sheetName];
+              const json = XLSX.utils.sheet_to_json(worksheet, { header: 1 });
+              showSefaColumnSection(
+                json[0],
+                document.getElementById("multiFileUploadForm"),
+                file,
+                json
+              );
+            } catch (err) {
+              showAlert("Failed to read SEFA file.");
+            }
+          };
+          reader.readAsArrayBuffer(file);
+        }
+      });
+
+      ["file2", "file3", "file4"].forEach(function (name, idx) {
+        const input = document.querySelector(`input[name="${name}"]`);
+        const progressIds = ["tbProgress", "pytbProgress", "glProgress"];
+        input.addEventListener("change", function () {
+          if (input.files.length > 0) {
+            uploadFileWithProgress({
+              file: input.files[0],
+              slot: input.getAttribute("data-slot"),
+              progressId: progressIds[idx],
+              onSuccess: async () => {
+                await showUploadPreviews(currentCardId, currentYear);
+              },
+              onError: (msg) => {
+                console.log("Upload error:", msg);
+
+                // alert("Failed to upload: " + msg);
+              },
+            });
+          }
+        });
+      });
+
+      ["file5", "file6"].forEach(function (name, idx) {
+        const input = document.querySelector(`input[name="${name}"]`);
+        const progressIds = ["file5Progress", "file6Progress"];
+        input.addEventListener("change", function () {
+          if (input.files.length > 0) {
+            uploadFileWithProgress({
+              file: input.files[0],
+              pdfSlot: input.getAttribute("data-slot"),
+              progressId: progressIds[idx],
+              onSuccess: async () => {
+                await showPdfPreviews(currentCardId, currentYear);
+              },
+              onError: (msg) => {
+                showAlert("Failed to upload PDF: " + msg);
+              },
+            });
+          }
+        });
+      });
+      // // GL
+      // const glInput = document.querySelector('input[name="file4"]');
+      // glInput.addEventListener("change", function () {
+      //   if (glInput.files.length > 0) {
+      //     const file = glInput.files[0];
+      //     const reader = new FileReader();
+      //     reader.onload = async function (e) {
+      //       try {
+      //         const data = new Uint8Array(e.target.result);
+      //         const workbook = XLSX.read(data, { type: "array" });
+      //         const sheetName = workbook.SheetNames[0];
+      //         const worksheet = workbook.Sheets[sheetName];
+      //         // Only fetch first 100 rows for column selection
+      //         let json = XLSX.utils.sheet_to_json(worksheet, { header: 1 });
+      //         // if (json.length > 100) json = json.slice(0, 100);
+      //         showGlColumnSection(
+      //           json[0],
+      //           document.getElementById("multiFileUploadForm"),
+      //           file,
+      //           json
+      //         );
+      //       } catch (err) {
+      //         showAlert("Failed to read GL file.");
+      //       }
+      //     };
+      //     reader.readAsArrayBuffer(file);
+      //   }
+      // });
+
+      const glInput = document.querySelector('input[name="file4"]');
+glInput.addEventListener("change", function () {
+  if (glInput.files.length > 0) {
+    const file = glInput.files[0];
+    const reader = new FileReader();
+    reader.onload = async function (e) {
+      try {
+        const data = new Uint8Array(e.target.result);
+        const workbook = XLSX.read(data, { type: "array" });
+        const sheetName = workbook.SheetNames[0];
+        const worksheet = workbook.Sheets[sheetName];
+        const json = XLSX.utils.sheet_to_json(worksheet, { header: 1 });
+
+        // Pass header row for selection UI
+        showGlColumnSection(
+          json[0],
+          document.getElementById("multiFileUploadForm"),
+          file,
+          json
+        );
+
+        // Save to global for later processing
+        window.glFileData = { json, file };
+
+      } catch (err) {
+        showAlert("Failed to read GL file.");
+      }
+    };
+    reader.readAsArrayBuffer(file);
+  }
+});
+
+      window.onload = renderCards;
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script>
+      function openModal() {
+        document.getElementById("addCardModal").style.display = "flex";
+        document.getElementById("cardName").value = "";
+        document.getElementById("tenantName").value = "";
+        // document.getElementById("cardDate").value = "";
+      }
+      function closeModal() {
+        document.getElementById("addCardModal").style.display = "none";
+      }
+      async function addCard() {
+        const name = document.getElementById("cardName").value.trim();
+        const tenantName = document.getElementById("tenantName").value.trim();
+        const date = new Date().toISOString().split('T')[0];
+ 
+        if (!name || !date) {
+          showAlert("Please enter both name and date.");
+        return;
+        }
+        // Check for unique name (case-insensitive)
+        await fetchCards();
+        const nameLower = name.toLowerCase();
+        if (cards.some((card) => card.name.toLowerCase() === nameLower)) {
+          showAlert(
+          "A card with this name already exists. Please choose a unique name."
+        );
+        return;
+        }
+        // Generate a unique id: lowercase, replace non-alphanumeric with _, append date (no dashes)
+        const cleanName = name
+          .trim()
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "_");
+        const id = `${cleanName}_${date.replace(/-/g, "")}`;
+        const resp = await fetch("/cards", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id, name, date, tenant: tenantName }),
+        });
+        if (resp.ok) {
+          closeModal();
+          await renderCards();
+        } else {
+          const data = await resp.json();
+          showAlert("Error: " + (data.error || "Failed to add card."));
+        }
+      }
+    </script>
+    <script>
+      async function processFiles() {
+        // Check required text/date inputs
+        let missingInputs = [];
+        [
+          { id: "metaTitle", label: "Title" },
+          { id: "metaUEI", label: "UEI" },
+          { id: "metaDate", label: "Date" },
+        ].forEach(({ id, label }) => {
+          const el = document.getElementById(id);
+          if (!el || !el.value.trim()) missingInputs.push(label);
+        });
+        // Fetch backend files for this card/year
+        const required = [
+          { name: "SEFA", file: "SEFA_1.pkl" },
+          { name: "TB", file: "TB_2.pkl" },
+          { name: "PYTB", file: "PYTB_3.pkl" },
+          { name: "GL", file: "GL_4.pkl" },
+          { name: "PY Report", file: "py_report_5.txt" },
+          {
+            name: "2 Year Previous Report",
+            file: "2_Year_Previous_Report.txt",
+          },
+        ];
+        const resp = await fetch(`/files/${currentCardId}/${currentYear}`);
+        const data = await resp.json();
+        const files = data.files || [];
+        // For PDFs, check .txt files
+        const pdfResp = await fetch(
+          `/pdf_preview/${currentCardId}/${currentYear}`
+        );
+        const pdfData = await pdfResp.json();
+        const pdfFiles = pdfData.previews
+          .map((p) =>
+            p.name && p.text ? p.name.replace(".pdf", ".txt") : null
+          )
+          .filter(Boolean);
+        // Only require file if not present on backend
+        required.forEach(({ name, file }) => {
+          let backendPresent = false;
+          if (file.endsWith(".txt")) {
+            backendPresent = pdfFiles.includes(file);
+          } else {
+            backendPresent = files.includes(file);
+          }
+          if (!backendPresent) missingInputs.push(name);
+        });
+        const statusDiv = document.getElementById("processStatus");
+        if (missingInputs.length === 0) {
+          statusDiv.innerHTML =
+            '<span style="color:green;font-weight:bold">Success: All files and inputs present!</span>';
+        } else {
+          statusDiv.innerHTML =
+            '<span style="color:red;font-weight:bold">Missing: ' +
+            missingInputs.join(", ") +
+            "</span>";
+        }
+        // After showing success, trigger data processing via WebSocket
+        if (missingInputs.length === 0) {
+          // Gather all required files and metadata
+          const meta = {
+            title: document.getElementById("metaTitle").value.trim(),
+            date: document.getElementById("metaDate").value.trim(),
+            uei: document.getElementById("metaUEI").value.trim(),
+            cardId: currentCardId,
+            year: currentYear,
+          };
+          // Fetch all files as blobs (from backend)
+          const fileNames = [
+            { slot: 1, name: "SEFA_1.pkl" },
+            { slot: 2, name: "TB_2.pkl" },
+            { slot: 3, name: "PYTB_3.pkl" },
+            { slot: 4, name: "GL_4.pkl" },
+          ];
+          const filesData = [];
+          for (const f of fileNames) {
+            const resp = await fetch(
+              `/uploaded_data/${currentCardId}/${currentYear}/${f.name}`
+            );
+            if (resp.ok) {
+              const blob = await resp.blob();
+              filesData.push({ slot: f.slot, name: f.name, blob });
+            }
+          }
+          // Prepare message for WebSocket
+          const ws = new WebSocket("ws://10.10.200.22:8765");
+          ws.binaryType = "arraybuffer";
+          ws.onopen = function () {
+            ws.send(
+              JSON.stringify({
+                meta,
+                files: filesData.map((f) => ({ slot: f.slot, name: f.name })),
+              })
+            );
+            // Send each file as binary (with slot and name as JSON first)
+            for (const f of filesData) {
+              ws.send(JSON.stringify({ slot: f.slot, name: f.name }));
+              ws.send(f.blob); // Send as Blob
+            }
+          };
+          ws.onmessage = function (event) {
+            // Assume result is JSON string
+            let result;
+            try {
+              result = JSON.parse(event.data);
+              console.log(result);
+              // setTimeout(() => {
+              //   document.getElementById('showResultBtn').style.display = '';
+              // }, 10000);
+            } catch (e) {
+              result = { error: "Invalid result from processor." };
+            }
+            const resultSection = document.getElementById("resultSection");
+            const resultContent = document.getElementById("resultContent");
+            resultSection.style.display = "block";
+            if (result.error) {
+              resultContent.innerHTML = `<span style='color:red'>Error: ${result.error}</span>`;
+            } else {
+              showResultPreviews(currentCardId, currentYear);
+            }
+            ws.close();
+          };
+          ws.onerror = function () {
+            const resultSection = document.getElementById("resultSection");
+            const resultContent = document.getElementById("resultContent");
+            resultSection.style.display = "block";
+            resultContent.innerHTML = `<span style='color:red'>WebSocket connection failed.</span>`;
+          };
+        }
+      }
+    </script>
+    <script>
+      document.getElementById("saveMetaBtn").onclick = async function () {
+        const title = document.getElementById("metaTitle").value;
+        const date = document.getElementById("metaDate").value;
+        const uei = document.getElementById("metaUEI").value;
+        if (!title || !date || !uei) {
+          // document.getElementById("metaStatus").innerText =
+          //   "All fields are required.";
+          showAlert("All fields are required.");
+          return;
+        }
+        const formData = new FormData();
+        formData.append("meta_title", title);
+        formData.append("meta_date", date);
+        formData.append("meta_uei", uei);
+        try {
+          const resp = await fetch(`/meta/${currentCardId}/${currentYear}`, {
+            method: "POST",
+            body: formData,
+          });
+          if (resp.ok) {
+            document.getElementById("metaStatus").innerText = "Metadata saved!";
+            await showMetaDisplay(currentCardId, currentYear);
+          } else {
+            const data = await resp.json();
+            document.getElementById("metaStatus").innerText =
+              "Error: " + (data.error || "Failed to save metadata.");
+          }
+        } catch (e) {
+          document.getElementById("metaStatus").innerText =
+            "Failed to save metadata.";
+        }
+      };
+
+      async function showMetaDisplay(cardId, year) {
+        const metaDiv = document.getElementById("metaDisplay");
+        try {
+          const resp = await fetch(`/meta/${cardId}/${year}`);
+          // Get the card name to use as placeholder if needed
+          const card = cards.find((c) => c.id === cardId);
+          const cardName = card ? card.name : "";
+          
+          if (resp.ok) {
+            const data = await resp.json();
+            // Populate input fields with metadata
+            if (data && (data.title || data.date || data.uei)) {
+              document.getElementById("metaTitle").value = data.title || "";
+              document.getElementById("metaDate").value = data.date || year;
+              document.getElementById("metaUEI").value = data.uei || "";
+            } else {
+              // Use card name as placeholder if client name is not saved
+              document.getElementById("metaTitle").value = "";
+              document.getElementById("metaTitle").value = cardName;
+              // Automatically select the year that matches the card year
+              document.getElementById("metaDate").value = year;
+              document.getElementById("metaUEI").value = "";
+            }
+            // Optionally hide the separate display div
+            metaDiv.innerHTML = "";
+            metaDiv.style.display = "none";
+          } else {
+            // Use card name as placeholder if client name is not saved
+            document.getElementById("metaTitle").value = "";
+            document.getElementById("metaTitle").value = cardName;
+            // Automatically select the year that matches the card year
+            document.getElementById("metaDate").value = year;
+            document.getElementById("metaUEI").value = "";
+            metaDiv.innerHTML = "";
+            metaDiv.style.display = "none";
+          }
+        } catch (e) {
+          // Get the card name to use as placeholder
+          const card = cards.find((c) => c.id === cardId);
+          const cardName = card ? card.name : "";
+          
+          document.getElementById("metaTitle").value = "";
+          document.getElementById("metaTitle").value = cardName;
+          // Automatically select the year that matches the card year
+          document.getElementById("metaDate").value = year;
+          document.getElementById("metaUEI").value = "";
+          metaDiv.innerHTML = "";
+          metaDiv.style.display = "none";
+        }
+      }
+      // Patch openFileModal to show metadata
+      const origOpenFileModal = openFileModal;
+      openFileModal = async function (cardId, year) {
+        await origOpenFileModal(cardId, year);
+        await showMetaDisplay(cardId, year);
+      };
+    </script>
+    <script>
+      function expandDfModal(cardId, year, slot) {
+        const modal = document.getElementById("dfModal");
+        const content = document.getElementById("dfModalContent");
+        content.innerHTML =
+          '<div style="padding:2em;text-align:center;"><div class="loader"></div><p>Loading data...</p></div>';
+        modal.style.display = "flex";
+        
+        // Get file type based on slot
+        let fileType = "";
+        switch(slot) {
+          case 1: fileType = "SEFA"; break;
+          case 2: fileType = "Trial Balance"; break;
+          case 3: fileType = "Prior Year Trial Balance"; break;
+          case 4: fileType = "General Ledger"; break;
+          default: fileType = "Data";
+        }
+        
+        fetch(`/full_df/${cardId}/${year}/${slot}`)
+          .then(async (resp) => {
+            if (resp.ok) {
+              const data = await resp.json();
+              if (data && data.html) {
+                // Add a title and wrap the table in a container
+                content.innerHTML = `
+                  <h2 style="margin-top:0;color:#18264e;font-size:1.5rem;margin-bottom:1rem;">${fileType} - Full Data View</h2>
+                  <div class="table-container">
+                    ${data.html}
+                  </div>
+                  <div style="margin-top:1rem;text-align:right;">
+                    <button class="btn-add-client" onclick="document.getElementById('dfModal').style.display='none'" style="min-width:120px;margin:0;">Close</button>
+                  </div>
+                `;
+              } else {
+                content.innerHTML =
+                  '<div style="color:red;padding:1em;">Failed to load full DataFrame.</div>';
+              }
+            } else {
+              content.innerHTML =
+                '<div style="color:red;padding:1em;">Failed to load full DataFrame.</div>';
+            }
+          })
+          .catch(() => {
+            content.innerHTML =
+              '<div style="color:red;padding:1em;">Failed to load full DataFrame.</div>';
+          });
+      }
+      document.getElementById("dfModalClose").onclick = function () {
+        document.getElementById("dfModal").style.display = "none";
+      };
+      document.getElementById("dfModal").onclick = function (e) {
+        if (e.target === this) this.style.display = "none";
+      };
+    </script>
+    <script>
+      async function showResultPreviews(cardId, year) {
+        const resultContent = document.getElementById("resultContent");
+        resultContent.innerHTML = "";
+        const resp = await fetch(`/result_preview/${cardId}/${year}`);
+        if (resp.ok) {
+          const data = await resp.json();
+          if (
+            data.previews &&
+            data.previews.length > 0 &&
+            data.previews.some((p) => p.name)
+          ) {
+            data.previews.forEach((preview) => {
+              if (preview.name) {
+                // Add download button for each DataFrame
+                const safeName = encodeURIComponent(
+                  preview.name.replace(/\s+/g, "_")
+                );
+                resultContent.innerHTML += `<div class='df-preview-container'><div style='display:flex;justify-content:space-between;align-items:center;'><strong>${preview.name}</strong><button class='download-excel-btn' onclick="downloadResultExcel('${cardId}','${year}','${safeName}')">Download Excel</button></div>${preview.html}</div>`;
+              }
+            });
+          } else {
+            resultContent.innerHTML =
+              '<span style="color:gray">No result files found.</span>';
+          }
+        } else {
+          resultContent.innerHTML =
+            '<span style="color:red">Failed to load result previews.</span>';
+        }
+      }
+      // Download Excel function
+      async function downloadResultExcel(cardId, year, name) {
+        try {
+          const resp = await fetch(
+            `/result_excel/${cardId}/${year}/${name}`
+          );
+          if (!resp.ok) throw new Error("Failed to download file");
+          const blob = await resp.blob();
+          const url = window.URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = decodeURIComponent(name) + ".xlsx";
+          document.body.appendChild(a);
+          a.click();
+          setTimeout(() => {
+            window.URL.revokeObjectURL(url);
+            document.body.removeChild(a);
+          }, 100);
+        } catch (e) {
+          showAlert("Download failed.");
+        }
+      }
+    </script>
+    <script>
+      function triggerReupload(slot) {
+        console.log("Reuploading slot:", slot);
+        const fileInput = document.querySelector(`input[name='file${slot}']`);
+        const fileLabel = fileInput ? fileInput.closest("label") : null;
+        if (fileInput && fileLabel) {
+          console.log("File input found");
+          fileLabel.style.display = "";
+          fileInput.click();
+          setTimeout(() => {
+            fileLabel.style.display = "none";
+          }, 500);
+        }
+      }
+    </script>
+    <script>
+      // Populate year dropdown for metaDate
+      function populateMetaYearSelect() {
+        const yearSelect = document.getElementById("metaDate");
+        if (!yearSelect) return;
+        const currentYear = new Date().getFullYear();
+        yearSelect.innerHTML = "";
+        for (let y = currentYear + 1; y >= 2000; y--) {
+          yearSelect.innerHTML += `<option value="${y}">${y}</option>`;
+        }
+      }
+      document.addEventListener("DOMContentLoaded", populateMetaYearSelect);
+    </script>
+    <script>
+      // Add this function for PDF re-upload
+      function triggerPdfReupload(slot) {
+        const fileInput = document.querySelector(`input[name='pdf${slot}']`);
+        const fileLabel = fileInput
+          ? fileInput.closest(".choose-file-label")
+          : null;
+        if (fileInput && fileLabel) {
+          fileLabel.style.display = "";
+          fileInput.click();
+          setTimeout(() => {
+            fileLabel.style.display = "none";
+          }, 500);
+        }
+      }
+    </script>
+    <script>
+      // Simplified navigation logic
+      function showUploadTab() {
+        document.getElementById("tabContentUpload").style.display = "";
+        document.getElementById("tabContentResult").style.display = "none";
+      }
+      function showResultSection() {
+        document.getElementById("tabContentUpload").style.display = "none";
+        document.getElementById("tabContentResult").style.display = "";
+        // Load result preview
+        showResultPreviews(currentCardId, currentYear);
+      }
+      // Patch processFiles to show Show Result button after processing
+      const origProcessFiles = processFiles;
+      processFiles = async function () {
+        await origProcessFiles();
+        // If processing is successful, show the Show Result button
+        const statusDiv = document.getElementById("processStatus");
+        if (statusDiv.innerText.includes("Success")) {
+          document.getElementById("showResultBtn").style.display = "";
+        }
+      };
+      // When opening file modal, reset navigation UI
+      const origOpenFileModal2 = openFileModal;
+      openFileModal = async function (cardId, year) {
+        await origOpenFileModal2(cardId, year);
+        document.getElementById("showResultBtn").style.display = "none";
+        // Check if result files exist
+        const resp = await fetch(`/result_preview/${cardId}/${year}`);
+        console.log(resp);
+        if (resp.ok) {
+          const data = await resp.json();
+          console.log(data);
+          if (
+            data.previews &&
+            data.previews.length > 0 &&
+            data.previews.some((p) => p.name)
+          ) {
+            document.getElementById("showResultBtn").style.display = "";
+          }
+        }
+      };
+    </script>
+
+    <script>
+      async function deleteCard(cardId) {
+        if (
+          !confirm(
+            "Are you sure you want to delete this client and all its data?"
+          )
+        )
+          return;
+
+        try {
+          const resp = await fetch(`/delete_card/${cardId}`, {
+            method: "DELETE",
+          });
+          if (resp.ok) {
+            await renderCards(); // Refresh the card list
+          } else {
+            showAlert("Failed to delete card.");
+          }
+        } catch (e) {
+          showAlert("Error deleting card.");
+        }
+      }
+    </script>
+
+    <script>
+      async function deleteYear(cardId, year) {
+        if (!confirm(`Delete year ${year} and all related data?`)) return;
+
+        try {
+          const resp = await fetch(`/delete_year/${cardId}/${year}`, {
+            method: "DELETE",
+          });
+          if (resp.ok) {
+            await fetchCards();
+            renderYearCards();
+          } else {
+            showAlert("Failed to delete year.");
+          }
+        } catch (e) {
+          showAlert("Error deleting year.");
+        }
+      }
+      // Custom alert function that disappears after 2 seconds
+      function showAlert(message) {
+        // Remove any existing alerts
+        const existingAlerts = document.querySelectorAll('.custom-alert');
+        existingAlerts.forEach(alert => {
+          document.body.removeChild(alert);
+        });
+        
+        // Create new alert element
+        const alertElement = document.createElement('div');
+        alertElement.className = 'custom-alert';
+        alertElement.textContent = message;
+        
+        // Add to body
+        document.body.appendChild(alertElement);
+        
+        // Set timeout to fade out and remove
+        setTimeout(() => {
+          alertElement.style.opacity = '0';
+          setTimeout(() => {
+            if (alertElement.parentNode) {
+              document.body.removeChild(alertElement);
+            }
+          }, 300); // Wait for fade out animation
+        }, 5000); // Disappear after 2 seconds
+      }
+    </script>
+
+    <!-- Add after the Add Card modal -->
+    <div class="modal" id="addYearModal" style="display: none">
+      <div
+        class="modal-content"
+        style="
+          min-width: 340px;
+          max-width: 95vw;
+          border-radius: 16px;
+          box-shadow: 0 8px 32px rgba(0, 188, 212, 0.13);
+          border: 1.5px solid #e3e8f0;
+          padding: 2.7rem 2.2rem;
+        "
+      >
+        <span class="close-modal" onclick="closeAddYearModal()">&times;</span>
+        <h2
+          style="
+            margin-top: 0;
+            color: #1976d2;
+            letter-spacing: 1px;
+            font-size: 2rem;
+            font-weight: 700;
+          "
+        >
+          Add Audit Year
+        </h2>
+        <input
+          type="text"
+          id="addYearInput"
+          placeholder="Enter new audit year"
+          style="
+            width: 100%;
+            box-sizing: border-box;
+            padding: 0.7em 1em;
+            border: 1.5px solid #c5cae9;
+            border-radius: 8px;
+            margin-bottom: 1.2em;
+            font-size: 1.05rem;
+            background: #f8fafc;
+            transition: border 0.2s, box-shadow 0.2s;
+            box-shadow: 0 1px 4px rgba(57, 73, 171, 0.04);
+          "
+        />
+        <div style="margin-top: 0.5em; display: flex; gap: 1em">
+          <button
+            onclick="submitAddYear()"
+            class="add-year-btn"
+            style="min-width: 120px; margin: 0"
+          >
+            OK
+          </button>
+          <button
+            onclick="closeAddYearModal()"
+            class="add-year-btn"
+            style="
+              background: linear-gradient(90deg, #6c757d 0%, #00bcd4 100%);
+              min-width: 120px;
+              margin: 0;
+            "
+          >
+            Cancel
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

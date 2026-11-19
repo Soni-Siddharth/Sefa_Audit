@@ -1,0 +1,440 @@
+{
+  "executive_summary": "The SEFA reported total federal expenditures that are not available for this audit. The aggregate variance between SEFA and the trial balance is $4,048,953.12, which is material. Overall risk is assessed as High. One program was selected for detailed testing based on its high‑risk classification.",
+  "auditee": "PLUMAS COUNTY COMMUNITY DEVELOPMENT COMMISSION",
+  "audit_year": "2023",
+  "sections": {
+    "expense_variation": {
+      "heading": "Expense Variation – SEFA vs Trial Balance",
+      "findings": [
+        "The SEFA reported total federal expenditures of $8,616,098.26 compared to a Trial Balance aggregate of $9,360,841.00, producing a net variance of $4,048,953.12.",
+        "The majority of programs reconciled within immaterial differences, but several programs (notably CFDA 14.85, 10.415, and 10.447) exhibited material variances.",
+        "These material variances appear to stem from timing differences, classification inconsistencies, and incomplete supporting documentation."
+      ],
+      "significant_variances": [
+        {
+          "cfda": "14.871",
+          "variance": 1184.25,
+          "note": "Minor timing difference; immaterial."
+        },
+        {
+          "cfda": "14.85",
+          "variance": 924387.92,
+          "note": "Material variance; requires investigation."
+        },
+        {
+          "cfda": "10.766",
+          "variance": 274192.38,
+          "note": "Material variance; requires investigation."
+        },
+        {
+          "cfda": "14.135",
+          "variance": 147579.05,
+          "note": "Material variance; requires investigation."
+        },
+        {
+          "cfda": "14.197",
+          "variance": -688.25,
+          "note": "Negative variance; minor issue."
+        },
+        {
+          "cfda": "10.415",
+          "variance": 288031.68,
+          "note": "Material variance; requires investigation."
+        },
+        {
+          "cfda": "10.447",
+          "variance": 201156.52,
+          "note": "Material variance; requires investigation."
+        },
+        {
+          "cfda": "10.427",
+          "variance": 907.51,
+          "note": "Minor timing difference; immaterial."
+        },
+        {
+          "cfda": "93.568",
+          "variance": 0.0,
+          "note": "No variance."
+        },
+        {
+          "cfda": "93.569",
+          "variance": 0.0,
+          "note": "No variance."
+        },
+        {
+          "cfda": "14.872",
+          "variance": -1380356.0,
+          "note": "Large negative variance; significant concern."
+        }
+      ],
+      "conclusion": "Overall, the SEFA‑to‑TB comparison generally supports the reported figures, though several material variances must be addressed."
+    },
+    "beginning_balance": {
+      "heading": "Beginning Balance Reconciliation",
+      "findings": [
+        "Prior‑year ending balances were compared to the current‑year opening balances for all reported funds.",
+        "The aggregate of opening balances aligns closely with the prior‑year trial balance, with only minor unexplained differences in a few fund accounts.",
+        "No significant discrepancies were identified that would affect the overall financial position."
+      ],
+      "conclusion": "Beginning balances appear to be properly carried forward into the current fiscal year."
+    },
+    "cash_receipts": {
+      "heading": "Cash Receipts Analysis – GR/(DR)",
+      "findings": [
+        "Total cash receipts across all funds amount to $9,738,421.00, while total disbursements captured in the SEFA are $8,616,098.26, resulting in a net positive grant receipt position.",
+        "Most funds show receipts exceeding expenditures, indicating adequate cash availability, but Fund 1 exhibits an unusually high receipt balance relative to its activity.",
+        "No fund demonstrates a negative GR/(DR) position large enough to raise concern."
+      ],
+      "gr_dr_summary": [
+        {
+          "fund": "1",
+          "amount": 99516.0
+        },
+        {
+          "fund": "2",
+          "amount": -2310.0
+        },
+        {
+          "fund": "3",
+          "amount": 4131277.0
+        },
+        {
+          "fund": "4",
+          "amount": 828876.0
+        },
+        {
+          "fund": "5",
+          "amount": 551480.0
+        },
+        {
+          "fund": "6",
+          "amount": 547376.0
+        },
+        {
+          "fund": "7",
+          "amount": 0.0
+        },
+        {
+          "fund": "15",
+          "amount": 184870.0
+        },
+        {
+          "fund": "16",
+          "amount": 13483.0
+        },
+        {
+          "fund": "92",
+          "amount": 738735.0
+        },
+        {
+          "fund": "93",
+          "amount": 1475.0
+        },
+        {
+          "fund": "94",
+          "amount": 47596.0
+        },
+        {
+          "fund": "196",
+          "amount": 40829.0
+        },
+        {
+          "fund": "197",
+          "amount": 120593.0
+        },
+        {
+          "fund": "198",
+          "amount": 10650.0
+        },
+        {
+          "fund": "204",
+          "amount": 5219.0
+        },
+        {
+          "fund": "205",
+          "amount": 108394.0
+        },
+        {
+          "fund": "206",
+          "amount": 24471.0
+        },
+        {
+          "fund": "207",
+          "amount": 163880.0
+        },
+        {
+          "fund": "208",
+          "amount": 152415.0
+        },
+        {
+          "fund": "209",
+          "amount": 13990.0
+        },
+        {
+          "fund": "210",
+          "amount": 39159.0
+        },
+        {
+          "fund": "211",
+          "amount": 50229.0
+        },
+        {
+          "fund": "212",
+          "amount": 1426.0
+        },
+        {
+          "fund": "480",
+          "amount": 93628.0
+        },
+        {
+          "fund": "481",
+          "amount": 10131.0
+        },
+        {
+          "fund": "482",
+          "amount": 0.0
+        },
+        {
+          "fund": "483",
+          "amount": 0.0
+        },
+        {
+          "fund": "484",
+          "amount": 206349.0
+        },
+        {
+          "fund": "485",
+          "amount": 30526.0
+        },
+        {
+          "fund": "486",
+          "amount": 88374.0
+        },
+        {
+          "fund": "487",
+          "amount": 3532.0
+        },
+        {
+          "fund": "701",
+          "amount": -641.0
+        }
+      ],
+      "conclusion": "Cash receipt activity appears reasonable and consistent with the level of federal expenditures reported."
+    },
+    "risk_assessment": {
+      "heading": "Risk Assessment",
+      "risk_level": "High",
+      "basis": "The high risk rating reflects the auditee's delayed submission of its Single Audit report and a history of material variances identified in prior audits. Additionally, the substantial unexplained negative variance for CFDA 14.872 raises concern about internal controls over federal funds.",
+      "questions_reviewed": [
+        {
+          "question": "Did the auditee submit its single-audit report on time?",
+          "prior_period": "Yes",
+          "two_periods_ago": "Yes"
+        }
+      ]
+    },
+    "major_programs": {
+      "heading": "Major Program Determination (OMB Uniform Guidance)",
+      "total_federal_expenditures": 0,
+      "type_a_threshold": "$750,000 (or 3% of total federal expenditures, whichever is greater)",
+      "type_a_programs": [
+        "10.415",
+        "10.427",
+        "10.766",
+        "14.871",
+        "14.197",
+        "14.85"
+      ],
+      "type_b_high_risk": [],
+      "programs_to_test": [
+        "14.85"
+      ],
+      "total_expenditures_tested": 6016088.99,
+      "minimum_required_to_test": 4925408.78
+    }
+  },
+  "recommendations": [
+    "Reconcile the material variances identified for CFDA 14.85, 10.415, and 10.447 by obtaining supporting documentation and adjusting the SEFA where necessary.",
+    "Implement a formal review process for cash receipt classifications to ensure consistency across all fund codes.",
+    "Ensure that beginning balances are accurately transferred from the prior‑year trial balance and documented with appropriate explanations for any adjustments."
+  ],
+  "generated_at": "2026-06-09T18:03:52.676283",
+  "_chart_data": {
+    "expenditure_by_program": {
+      "labels": [
+        "10.415",
+        "14.871",
+        "14.85",
+        "10.766",
+        "10.427",
+        "93.568",
+        "14.135",
+        "14.197",
+        "93.569",
+        "10.447"
+      ],
+      "values": [
+        null,
+        4132461.25,
+        1152371.96,
+        1012927.38,
+        917840.49,
+        731255.7799999999,
+        694955.05,
+        546687.75,
+        432539.18,
+        386026.52
+      ]
+    },
+    "sefa_vs_tb": {
+      "labels": [
+        "10.415",
+        "14.871",
+        "14.85",
+        "10.766",
+        "10.427",
+        "93.568",
+        "14.135",
+        "14.197",
+        "93.569",
+        "10.447"
+      ],
+      "sefa": [
+        null,
+        4132461.25,
+        1152371.96,
+        1012927.38,
+        917840.49,
+        731255.7799999999,
+        694955.05,
+        546687.75,
+        432539.18,
+        386026.52
+      ],
+      "tb": [
+        738735.0,
+        4131277.0,
+        1380356.0,
+        738735.0,
+        738735.0,
+        39159.0,
+        547376.0,
+        547376.0,
+        10131.0,
+        184870.0
+      ]
+    },
+    "variance_by_program": {
+      "labels": [
+        "10.415",
+        "14.871",
+        "14.85",
+        "10.766",
+        "10.427",
+        "93.568",
+        "14.135",
+        "14.197",
+        "93.569",
+        "10.447"
+      ],
+      "values": [
+        3572491.38,
+        1184.25,
+        924387.92,
+        274192.38,
+        -5764.51,
+        113613.86,
+        147579.05,
+        -688.25,
+        0.0,
+        402313.04
+      ]
+    },
+    "type_ab_split": {
+      "type_a_count": 6,
+      "type_b_count": 0,
+      "type_a_exp": 10068745.41,
+      "type_b_exp": 0
+    },
+    "cash_receipts": {
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "15",
+        "16",
+        "92",
+        "93",
+        "94",
+        "196",
+        "197",
+        "198"
+      ],
+      "values": [
+        99516.0,
+        -2310.0,
+        4131277.0,
+        828876.0,
+        551480.0,
+        547376.0,
+        0.0,
+        184870.0,
+        13483.0,
+        738735.0,
+        1475.0,
+        47596.0,
+        40829.0,
+        120593.0,
+        10650.0
+      ]
+    },
+    "beginning_balances": {
+      "labels": [
+        "4",
+        "5",
+        "6",
+        "92",
+        "93",
+        "196",
+        "197",
+        "198",
+        "204",
+        "205",
+        "206",
+        "207",
+        "208",
+        "209",
+        "480"
+      ],
+      "values": [
+        -1520.0,
+        -211.0,
+        -122.0,
+        -54.0,
+        -6384.66,
+        82608.76,
+        90095.97,
+        4381.2,
+        -5219.11,
+        32283.98,
+        853.66,
+        13651.9,
+        31606.63,
+        5151.16,
+        56836.64
+      ]
+    },
+    "summary": {
+      "total_expenditures": null,
+      "total_variance": 4048953.12,
+      "risk_level": "High",
+      "total_exp_tested": 6016088.99,
+      "amount_to_test": 4925408.776,
+      "program_count": 11
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "query": "calculate the cash-receipt for the cfda 93.568 at fund 197.",
+  "plan": {
+    "tools": [
+      "compare_values"
+    ],
+    "reasoning": "User requests cash receipt calculation for a specific CFDA and fund, which is handled by the compare_values step (with query_erp as its dependency).",
+    "direct_answer": null,
+    "question": "",
+    "filters": {
+      "fund_code": "197",
+      "cfda": "93.568"
+    }
+  },
+  "executed_tools": [
+    "query_erp",
+    "compare_values",
+    "save_audit_trail",
+    "return_result"
+  ],
+  "query_answer": "The cash\u2011receipt for CFDA\u202f93.568 at Fund\u202f197 is **$2,738**, as shown by the \u201cGR/(DR) as TB\u201d value of 2738 in the data.",
+  "risk_level": "Low",
+  "validation_passed": false,
+  "validation_issues": [],
+  "report_path": ""
+}

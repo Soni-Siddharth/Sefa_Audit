@@ -1,0 +1,19 @@
+{
+  "_": {
+    "auditee_name": "",
+    "last_run": "2026-06-09T14:48:10",
+    "validation_passed": false,
+    "risk_level": "Low",
+    "report_path": "D:\\CODE\\Sefa-Audit_new\\results\\audit__sefa_analysis.xlsx",
+    "steps": {
+      "load_documents": "completed",
+      "extract_tables": "completed",
+      "validate_totals": "skipped",
+      "query_erp": "skipped",
+      "compare_values": "completed",
+      "generate_report": "completed",
+      "save_audit_trail": "completed",
+      "return_result": "completed"
+    }
+  }
+}

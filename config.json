@@ -1,0 +1,14 @@
+{
+  "_comment": "Agent harness configuration. Edit per client / audit period.",
+
+  "data_dir": "uploaded_data",
+  "output_dir": "results",
+
+  "llm_model": "ollama",
+
+  "batch_size": 20,
+
+  "cash_keywords_file": "cash_recipts_key_words.csv",
+
+  "schedule": "manual"
+}

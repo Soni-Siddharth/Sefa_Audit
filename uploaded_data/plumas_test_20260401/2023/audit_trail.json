@@ -1,0 +1,86 @@
+{
+  "card_id": "plumas_test_20260401",
+  "year": "2023",
+  "auditee_name": "PLUMAS COUNTY COMMUNITY DEVELOPMENT COMMISSION",
+  "compliance_year": "2023",
+  "risk_level": "High",
+  "validation_passed": false,
+  "validation_issues": [],
+  "cash_receipt_time_seconds": 0.0,
+  "steps": {
+    "load_documents": {
+      "status": "completed",
+      "started_at": "",
+      "finished_at": "2026-06-12T14:13:40",
+      "summary": "Pre-loaded from server pkl files",
+      "error": ""
+    },
+    "extract_tables": {
+      "status": "completed",
+      "started_at": "",
+      "finished_at": "2026-06-12T14:13:40",
+      "summary": "SEFA=62, TB=1017, GL=28016",
+      "error": ""
+    },
+    "validate_totals": {
+      "status": "pending",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    },
+    "query_erp": {
+      "status": "pending",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    },
+    "compare_values": {
+      "status": "pending",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    },
+    "generate_report": {
+      "status": "pending",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    },
+    "query_previous_results": {
+      "status": "pending",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    },
+    "assess_major_programs": {
+      "status": "completed",
+      "started_at": "2026-06-12T14:13:43",
+      "finished_at": "2026-06-12T14:13:43",
+      "summary": "Parsed D:\\CODE\\Sefa-Audit_new\\uploaded_data\\plumas_test_20260401\\2023\\result\\MAJOR_PROGRAMS.xlsx: risk_level=High, 10 program(s).",
+      "error": ""
+    },
+    "save_audit_trail": {
+      "status": "running",
+      "started_at": "2026-06-12T14:13:46",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    },
+    "return_result": {
+      "status": "pending",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    }
+  },
+  "llm_analysis": {
+    "query_answer": "The CFDA program\u202f93.568 is classified as a **Type\u202fB** program (see the entry for cfda\u202f93.568, which lists `\"type\": \"B\"`). This classification is provided directly in the audit data."
+  },
+  "report_path": ""
+}

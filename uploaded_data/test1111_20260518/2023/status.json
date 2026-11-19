@@ -1,0 +1,12 @@
+{
+    "Step-1: Load Documents": "Completed",
+    "Step-2: Extract Tables": "Completed",
+    "Step-3: Validate Totals": "Skipped",
+    "Step-4: Query ERP": "Completed",
+    "Step-5: Compare Values": "Completed",
+    "Step-6: Generate Report": "Skipped",
+    "Step-Q: Query Previous Results": "Skipped",
+    "Step-R: Risk & Major Programs": "Skipped",
+    "Step-7: Save Audit Trail": "Completed",
+    "Step-8: Return Result": "Completed"
+}

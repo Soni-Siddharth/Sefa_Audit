@@ -1,0 +1,6502 @@
+[
+    {
+        "STRING":"0-010-2998-000",
+        "FUND_CODE":"0-010",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":3156488.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-010-2999-000",
+        "FUND_CODE":"0-010",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-3156488.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-020-2998-000",
+        "FUND_CODE":"0-020",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":3331005.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-020-2999-000",
+        "FUND_CODE":"0-020",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-3331005.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-030-2998-000",
+        "FUND_CODE":"0-030",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":3350380.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-030-2999-000",
+        "FUND_CODE":"0-030",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-3350380.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-040-2998-000",
+        "FUND_CODE":"0-040",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":3465996.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-040-2999-000",
+        "FUND_CODE":"0-040",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-3465996.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-050-2998-000",
+        "FUND_CODE":"0-050",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":3563629.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-050-2999-000",
+        "FUND_CODE":"0-050",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-3563629.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-060-2998-000",
+        "FUND_CODE":"0-060",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":3625530.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-060-2999-000",
+        "FUND_CODE":"0-060",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-3625530.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-070-2998-000",
+        "FUND_CODE":"0-070",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":3362086.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-070-2999-000",
+        "FUND_CODE":"0-070",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-3362086.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-080-2998-000",
+        "FUND_CODE":"0-080",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":3444635.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-080-2999-000",
+        "FUND_CODE":"0-080",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-3444635.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-090-2998-000",
+        "FUND_CODE":"0-090",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced Contra",
+        "Balance":3513772.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-090-2999-000",
+        "FUND_CODE":"0-090",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advance",
+        "Balance":-3513772.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-100-2998-000",
+        "FUND_CODE":"0-100",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advance",
+        "Balance":2988031.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-100-2999-000",
+        "FUND_CODE":"0-100",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funda Advance",
+        "Balance":-2988031.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-110-2998-000",
+        "FUND_CODE":"0-110",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advance",
+        "Balance":2959913.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-110-2999-000",
+        "FUND_CODE":"0-110",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advance",
+        "Balance":-2959913.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-120-2998-000",
+        "FUND_CODE":"0-120",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advance Year 12",
+        "Balance":3052311.3399999999,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-120-2999-000",
+        "FUND_CODE":"0-120",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advance Year 12",
+        "Balance":-3052311.3399999999,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-130-2998-000",
+        "FUND_CODE":"0-130",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funda Advance Year 13",
+        "Balance":3231858.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-130-2999-000",
+        "FUND_CODE":"0-130",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advance Year 13",
+        "Balance":-3231858.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-140-2998-000",
+        "FUND_CODE":"0-140",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advance",
+        "Balance":1050272.8899999999,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-140-2999-000",
+        "FUND_CODE":"0-140",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advance",
+        "Balance":-1050272.8899999999,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-710-2998-000",
+        "FUND_CODE":"0-710",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":1117005.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-710-2999-000",
+        "FUND_CODE":"0-710",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-1117005.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-720-2998-000",
+        "FUND_CODE":"0-720",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":1235799.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-720-2999-000",
+        "FUND_CODE":"0-720",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-1235799.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-730-2998-000",
+        "FUND_CODE":"0-730",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":303650.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-730-2999-000",
+        "FUND_CODE":"0-730",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-303650.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-740-2998-000",
+        "FUND_CODE":"0-740",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":1258665.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-740-2999-000",
+        "FUND_CODE":"0-740",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-1258665.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-750-2998-000",
+        "FUND_CODE":"0-750",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":1174556.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-750-2999-000",
+        "FUND_CODE":"0-750",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-1174556.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-760-2998-000",
+        "FUND_CODE":"0-760",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":1050500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-760-2999-000",
+        "FUND_CODE":"0-760",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-1050500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-770-2998-000",
+        "FUND_CODE":"0-770",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":1049496.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-770-2999-000",
+        "FUND_CODE":"0-770",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-1049496.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-790-2998-000",
+        "FUND_CODE":"0-790",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":26080.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-790-2999-000",
+        "FUND_CODE":"0-790",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-26080.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-910-2998-000",
+        "FUND_CODE":"0-910",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":1779600.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-910-2999-000",
+        "FUND_CODE":"0-910",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-1779600.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-920-2998-000",
+        "FUND_CODE":"0-920",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":1751900.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-920-2999-000",
+        "FUND_CODE":"0-920",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-1751900.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-930-2998-000",
+        "FUND_CODE":"0-930",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":1350000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-930-2999-000",
+        "FUND_CODE":"0-930",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-1350000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-940-2998-000",
+        "FUND_CODE":"0-940",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":795638.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-940-2999-000",
+        "FUND_CODE":"0-940",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-795638.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-950-2998-000",
+        "FUND_CODE":"0-950",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":286420.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-950-2999-000",
+        "FUND_CODE":"0-950",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-286420.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-960-2998-000",
+        "FUND_CODE":"0-960",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":560410.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-960-2999-000",
+        "FUND_CODE":"0-960",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-560410.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-970-2998-000",
+        "FUND_CODE":"0-970",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":3500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-970-2999-000",
+        "FUND_CODE":"0-970",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-3500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-980-2998-000",
+        "FUND_CODE":"0-980",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":12670.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-980-2999-000",
+        "FUND_CODE":"0-980",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-12670.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-990-2998-000",
+        "FUND_CODE":"0-990",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":550000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-990-2999-000",
+        "FUND_CODE":"0-990",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-550000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-S11-2998-000",
+        "FUND_CODE":"0-S11",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advance - Recovery Act",
+        "Balance":1270183.6599999999,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-S11-2999-000",
+        "FUND_CODE":"0-S11",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advance - Recovery Act",
+        "Balance":-1270183.6599999999,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-090-2998-010",
+        "FUND_CODE":"2-090",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":24000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-090-2998-020",
+        "FUND_CODE":"2-090",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":24000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-090-2999-010",
+        "FUND_CODE":"2-090",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-24000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-090-2999-020",
+        "FUND_CODE":"2-090",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-24000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-110-2998-010",
+        "FUND_CODE":"2-110",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":22500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-110-2998-020",
+        "FUND_CODE":"2-110",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":22500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-110-2999-010",
+        "FUND_CODE":"2-110",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-22500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-110-2999-020",
+        "FUND_CODE":"2-110",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-22500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-120-2998-010",
+        "FUND_CODE":"2-120",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":33000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-120-2998-020",
+        "FUND_CODE":"2-120",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":33000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-120-2999-010",
+        "FUND_CODE":"2-120",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-33000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-120-2999-020",
+        "FUND_CODE":"2-120",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-33000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-160-2998-010",
+        "FUND_CODE":"2-160",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":33000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-160-2998-020",
+        "FUND_CODE":"2-160",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":33000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-160-2999-010",
+        "FUND_CODE":"2-160",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-33000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-160-2999-020",
+        "FUND_CODE":"2-160",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-33000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-180-2998-010",
+        "FUND_CODE":"2-180",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":30000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-180-2998-020",
+        "FUND_CODE":"2-180",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":30000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-180-2999-010",
+        "FUND_CODE":"2-180",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-30000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-180-2999-020",
+        "FUND_CODE":"2-180",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-30000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-190-2998-010",
+        "FUND_CODE":"2-190",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":40500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-190-2998-020",
+        "FUND_CODE":"2-190",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":40500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-190-2999-010",
+        "FUND_CODE":"2-190",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-40500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-190-2999-020",
+        "FUND_CODE":"2-190",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-40500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-050-2998-010",
+        "FUND_CODE":"3-050",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":22500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-050-2998-020",
+        "FUND_CODE":"3-050",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":22500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-050-2999-010",
+        "FUND_CODE":"3-050",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-22500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-050-2999-020",
+        "FUND_CODE":"3-050",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":-22500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-060-2998-010",
+        "FUND_CODE":"3-060",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":37500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-060-2998-020",
+        "FUND_CODE":"3-060",
+        "GL_CODE":2998,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":37500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-060-2999-010",
+        "FUND_CODE":"3-060",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-37500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-060-2999-020",
+        "FUND_CODE":"3-060",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution Contra",
+        "Balance":-37500.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"5-210-2998-000",
+        "FUND_CODE":"5-210",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":361194.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"5-210-2999-000",
+        "FUND_CODE":"5-210",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-361194.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"5-400-2998-000",
+        "FUND_CODE":"5-400",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":502737.09,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"5-400-2999-000",
+        "FUND_CODE":"5-400",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advanced",
+        "Balance":-502737.09,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"5-970-2998-010",
+        "FUND_CODE":"5-970",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advanced-Contra",
+        "Balance":675.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"5-970-2999-010",
+        "FUND_CODE":"5-970",
+        "GL_CODE":2999,
+        "DESCRIPTION":"MSH Contribution",
+        "Balance":-675.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"9-100-2998-000",
+        "FUND_CODE":"9-100",
+        "GL_CODE":2998,
+        "DESCRIPTION":"Funds Advance-FHLB Rehab",
+        "Balance":50000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"9-100-2999-000",
+        "FUND_CODE":"9-100",
+        "GL_CODE":2999,
+        "DESCRIPTION":"Funds Advance-FHLB Rehab",
+        "Balance":-50000.0,
+        "Map_No":"YYYY",
+        "Map Description":"Surplus",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-000-1111-010",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1111,
+        "DESCRIPTION":"General Fund Dev & Oper",
+        "Balance":-42879.07,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1111-100",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1111,
+        "DESCRIPTION":"Cash - Rental Payments",
+        "Balance":450938.79,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1111-555",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1111,
+        "DESCRIPTION":"Non-Program Checking",
+        "Balance":59107.41,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-ERA-1111-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":1111,
+        "DESCRIPTION":"Emergency Rental Assistance",
+        "Balance":0.0,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-HAF-1111-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":1111,
+        "DESCRIPTION":"HOMEOWNERS ASSISTANCE FUND",
+        "Balance":2135722.5499999998,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"5-209-1111-010",
+        "FUND_CODE":"5-209",
+        "GL_CODE":1111,
+        "DESCRIPTION":"HIP 2009 Cash Account",
+        "Balance":808396.39,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"5-500-1111-010",
+        "FUND_CODE":"5-500",
+        "GL_CODE":1111,
+        "DESCRIPTION":"Cash-Long Hollow Project",
+        "Balance":915.85,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"5-500-1111-100",
+        "FUND_CODE":"5-500",
+        "GL_CODE":1111,
+        "DESCRIPTION":"Credit Card Rent Payments",
+        "Balance":1664.45,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"7-000-1111-010",
+        "FUND_CODE":"7-000",
+        "GL_CODE":1111,
+        "DESCRIPTION":"Cash Long Hollow Project",
+        "Balance":2563.69,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"7-000-1162-010",
+        "FUND_CODE":"7-000",
+        "GL_CODE":1162,
+        "DESCRIPTION":"LH Security Deposit Acct",
+        "Balance":1588.5,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"7-100-1111-010",
+        "FUND_CODE":"7-100",
+        "GL_CODE":1111,
+        "DESCRIPTION":"Cash Long Hollow Homeownership",
+        "Balance":282567.43,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"9-000-1111-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":1111,
+        "DESCRIPTION":"IHS Rental Cash Account",
+        "Balance":237816.86,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"9-000-1111-010",
+        "FUND_CODE":"9-000",
+        "GL_CODE":1111,
+        "DESCRIPTION":"IHS Operating Cash Account",
+        "Balance":252616.99,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"9-100-1111-010",
+        "FUND_CODE":"9-100",
+        "GL_CODE":1111,
+        "DESCRIPTION":"FHLB REHAB CASH",
+        "Balance":1811.35,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"9-200-1111-010",
+        "FUND_CODE":"9-200",
+        "GL_CODE":1111,
+        "DESCRIPTION":"FHLB New Construction Cash",
+        "Balance":567.34,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"9-800-1111-000",
+        "FUND_CODE":"9-800",
+        "GL_CODE":1111,
+        "DESCRIPTION":"HEALTHY HOMES GRANT",
+        "Balance":311.51,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"R-DEV-1111-010",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":1111,
+        "DESCRIPTION":"RD - Operating\/Maintenance",
+        "Balance":5753.29,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"R-DEV-1162-010",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":1162,
+        "DESCRIPTION":"RD - Security Deposits Cash Account",
+        "Balance":8972.26,
+        "Map_No":12110,
+        "Map Description":"Cash and cash equivalents",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"1-000-1122-010",
+        "FUND_CODE":"1-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"A\/R Occupied Tenant - LR",
+        "Balance":319065.66,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"1-000-1122-020",
+        "FUND_CODE":"1-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"A\/R Vacated Tenant - LR",
+        "Balance":922858.1800000001,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"1-000-1122-100",
+        "FUND_CODE":"1-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"Allowance for Bad Debt-LR",
+        "Balance":-1293508.47,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"1-000-1122-300",
+        "FUND_CODE":"1-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"LR A\/R - Payback Agreement",
+        "Balance":900.0,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"2-000-1122-010",
+        "FUND_CODE":"2-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"A\/R Occupied Tenant",
+        "Balance":9193.35,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"2-000-1122-020",
+        "FUND_CODE":"2-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"A\/R Vacated Tenant-NMH",
+        "Balance":217310.04,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"2-000-1122-100",
+        "FUND_CODE":"2-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"Allowance for Bad Debt-NMH",
+        "Balance":-204554.84,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"3-000-1122-020",
+        "FUND_CODE":"3-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"A\/R Vacated Tenant-OMH",
+        "Balance":783.36,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"6-000-1122-020",
+        "FUND_CODE":"6-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"A\/R Vacated Tenant - Lake Traverse",
+        "Balance":4100.95,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"6-000-1122-100",
+        "FUND_CODE":"6-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"Allowance for Bad Debt-Lake Traverse",
+        "Balance":-3690.86,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"7-000-1122-010",
+        "FUND_CODE":"7-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"A\/R Occupied Tenant - LH",
+        "Balance":9957.59,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"7-000-1122-020",
+        "FUND_CODE":"7-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"A\/R Vacated Tenant - LH",
+        "Balance":32536.36,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"7-100-1122-010",
+        "FUND_CODE":"7-100",
+        "GL_CODE":1122,
+        "DESCRIPTION":"LH Homeownership A\/R Occupied",
+        "Balance":12092.28,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"7-100-1122-020",
+        "FUND_CODE":"7-100",
+        "GL_CODE":1122,
+        "DESCRIPTION":"LH Homeownership - A\/R Vacated",
+        "Balance":7475.5,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"9-000-1122-010",
+        "FUND_CODE":"9-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"NP - A\/R Occupied Tenant",
+        "Balance":28436.17,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"9-000-1122-020",
+        "FUND_CODE":"9-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"NP - A\/R Vacated Tenant",
+        "Balance":211888.32,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"9-000-1122-100",
+        "FUND_CODE":"9-000",
+        "GL_CODE":1122,
+        "DESCRIPTION":"NP - Allowance for Bad Debt",
+        "Balance":-210840.71,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"R-DEV-1122-010",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":1122,
+        "DESCRIPTION":"RD - A\/R Occupied Tenant",
+        "Balance":44796.26,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"R-DEV-1122-020",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":1122,
+        "DESCRIPTION":"RD - A\/R Vacated Tenant",
+        "Balance":594564.36,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"R-DEV-1122-100",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":1122,
+        "DESCRIPTION":"RD - Allowance for Bad Debt",
+        "Balance":-172322.82,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"T-CRT-1122-010",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":1122,
+        "DESCRIPTION":"NP - A\/R Occupied Tenant",
+        "Balance":92269.44,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"T-CRT-1122-020",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":1122,
+        "DESCRIPTION":"NP - A\/R VACATED TENANT",
+        "Balance":9276.83,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"T-CRT-1122-100",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":1122,
+        "DESCRIPTION":"TCRT - Allowance for Bad Debt",
+        "Balance":-69964.9,
+        "Map_No":12780,
+        "Map Description":"Tenant receivables",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1211-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1211,
+        "DESCRIPTION":"Prepaid Insurance",
+        "Balance":224990.33,
+        "Map_No":12860,
+        "Map Description":"Prepaid Insurance",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1211-020",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1211,
+        "DESCRIPTION":"Workmans Comp - Prepaid Insurance",
+        "Balance":0.0,
+        "Map_No":12860,
+        "Map Description":"Prepaid Insurance",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1211-030",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1211,
+        "DESCRIPTION":"Amerind IHS - Prepaid Insurance",
+        "Balance":24983.0,
+        "Map_No":12860,
+        "Map Description":"Prepaid Insurance",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1211-040",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1211,
+        "DESCRIPTION":"Amerind R-DEV - Prepaid Insurance",
+        "Balance":0.0,
+        "Map_No":12860,
+        "Map Description":"Prepaid Insurance",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"1-000-9980-030",
+        "FUND_CODE":"1-000",
+        "GL_CODE":9980,
+        "DESCRIPTION":"Refunds to Tenants",
+        "Balance":1874.75,
+        "Map_No":12870,
+        "Map Description":"Other assets",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"9-000-9980-030",
+        "FUND_CODE":"9-000",
+        "GL_CODE":9980,
+        "DESCRIPTION":"NP - Refunds to Tenants",
+        "Balance":300.0,
+        "Map_No":12870,
+        "Map Description":"Other assets",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"R-DEV-2129-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":2129,
+        "DESCRIPTION":"RD - USDA Loan Interest Payable",
+        "Balance":0.0,
+        "Map_No":12870,
+        "Map Description":"Other assets",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"7-000-1162-030",
+        "FUND_CODE":"7-000",
+        "GL_CODE":1162,
+        "DESCRIPTION":"Reserve Account LH",
+        "Balance":65535.0,
+        "Map_No":13130,
+        "Map Description":"Reserve",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"8-500-1111-000",
+        "FUND_CODE":"8-500",
+        "GL_CODE":1111,
+        "DESCRIPTION":"SWHA Res Acct. 5-year- -Cash- -",
+        "Balance":27191.37,
+        "Map_No":13130,
+        "Map Description":"Reserve",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"R-DEV-1162-030",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":1162,
+        "DESCRIPTION":"RD - Reserve Account",
+        "Balance":333104.48,
+        "Map_No":13130,
+        "Map Description":"Reserve",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1400-200",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1400,
+        "DESCRIPTION":"Work In Progress",
+        "Balance":818601.1899999999,
+        "Map_No":15120,
+        "Map Description":"Construction in progress",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1400-120",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1400,
+        "DESCRIPTION":"Fixed Assets-Housing Units",
+        "Balance":27272238.129999999,
+        "Map_No":15140,
+        "Map Description":"Capital assets, net of depreciation",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1400-140",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1400,
+        "DESCRIPTION":"Fixed Assets-Vehicles, Trailers",
+        "Balance":563765.0,
+        "Map_No":15140,
+        "Map Description":"Capital assets, net of depreciation",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1400-150",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1400,
+        "DESCRIPTION":"Fixed Assets-Machinery & Equipment",
+        "Balance":1845555.0800000001,
+        "Map_No":15140,
+        "Map Description":"Capital assets, net of depreciation",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1400-180",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1400,
+        "DESCRIPTION":"Fixed Assets-Renovations",
+        "Balance":30205576.5700000003,
+        "Map_No":15140,
+        "Map Description":"Capital assets, net of depreciation",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1400-320",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1400,
+        "DESCRIPTION":"Accumulated Depreciation-Housing Units",
+        "Balance":-18084134.5199999996,
+        "Map_No":15140,
+        "Map Description":"Capital assets, net of depreciation",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1400-340",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1400,
+        "DESCRIPTION":"Accumulated Depreciation-Vehicles,Trailers",
+        "Balance":-322144.1,
+        "Map_No":15140,
+        "Map Description":"Capital assets, net of depreciation",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1400-350",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1400,
+        "DESCRIPTION":"Accumulated Depreciation-Machinery,Equipment",
+        "Balance":-1845555.0800000001,
+        "Map_No":15140,
+        "Map Description":"Capital assets, net of depreciation",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1400-380",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1400,
+        "DESCRIPTION":"Accumulated Depreciation-Renovations",
+        "Balance":-28286446.6400000006,
+        "Map_No":15140,
+        "Map Description":"Capital assets, net of depreciation",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-ERA-1400-140",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":1400,
+        "DESCRIPTION":"FIXED ASSETS - ERA VEHICLES",
+        "Balance":11000.0,
+        "Map_No":15140,
+        "Map Description":"Capital assets, net of depreciation",
+        "TYPE":"Assets"
+    },
+    {
+        "STRING":"0-000-1212-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":1212,
+        "DESCRIPTION":"Insurance Deposits",
+        "Balance":0.0,
+        "Map_No":22210,
+        "Map Description":"Accounts payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2111-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2111,
+        "DESCRIPTION":"Vendors & Contractor - Accounts Payable",
+        "Balance":-12366.07,
+        "Map_No":22210,
+        "Map Description":"Accounts payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2111-040",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2111,
+        "DESCRIPTION":"I29 Accounts Payable",
+        "Balance":-2526.04,
+        "Map_No":22210,
+        "Map Description":"Accounts payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2117-010",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2117,
+        "DESCRIPTION":"Payroll Deductions-FICA",
+        "Balance":359.26,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2117-020",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2117,
+        "DESCRIPTION":"Payroll Deductions-Withholding",
+        "Balance":176.49,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2117-040",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2117,
+        "DESCRIPTION":"Payroll Deductions-Other",
+        "Balance":214.86,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2117-060",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2117,
+        "DESCRIPTION":"State Unemployment and Workmans Comp",
+        "Balance":5266.05,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2117-070",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2117,
+        "DESCRIPTION":"Retirement",
+        "Balance":72.31,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2117-075",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2117,
+        "DESCRIPTION":"EYE MED",
+        "Balance":-3881.64,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2117-080",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2117,
+        "DESCRIPTION":"Principal Life Insurance",
+        "Balance":719.6,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2117-085",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2117,
+        "DESCRIPTION":"DELTA DENTAL",
+        "Balance":-536.45,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2117-090",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2117,
+        "DESCRIPTION":"Sanford Health",
+        "Balance":86854.34,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2135-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2135,
+        "DESCRIPTION":"Accrued Salaries",
+        "Balance":-81663.86,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2135-100",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2135,
+        "DESCRIPTION":"Accured Salaries-Tax Portion",
+        "Balance":-47821.42,
+        "Map_No":22311,
+        "Map Description":"Accrued Payroll",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-130-1125-000",
+        "FUND_CODE":"0-130",
+        "GL_CODE":1125,
+        "DESCRIPTION":"Grants Receivable Year 13",
+        "Balance":-2372024.0899999999,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"1-000-2240-000",
+        "FUND_CODE":"1-000",
+        "GL_CODE":2240,
+        "DESCRIPTION":"Prepaid Tenants - LR",
+        "Balance":-69026.19,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"1-000-2245-000",
+        "FUND_CODE":"1-000",
+        "GL_CODE":2245,
+        "DESCRIPTION":"Prepaid Tenants-Vacated-LR",
+        "Balance":-37702.42,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"2-000-2245-000",
+        "FUND_CODE":"2-000",
+        "GL_CODE":2245,
+        "DESCRIPTION":"Prepaid Tenants-Vacated-NMH",
+        "Balance":-4692.76,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"6-000-2245-000",
+        "FUND_CODE":"6-000",
+        "GL_CODE":2245,
+        "DESCRIPTION":"Prepaid Tenants-Vacated Lake Traverse",
+        "Balance":-339.21,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"7-000-2240-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":2240,
+        "DESCRIPTION":"Prepaid Tenants A\/R - LH",
+        "Balance":0.0,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"7-000-2245-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":2245,
+        "DESCRIPTION":"Prepaid Tenants Vacated - LH",
+        "Balance":-3572.25,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"7-100-2240-000",
+        "FUND_CODE":"7-100",
+        "GL_CODE":2240,
+        "DESCRIPTION":"Prepaid Tenants A\/R - LH Homeownership",
+        "Balance":-3876.51,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"9-000-1125-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":1125,
+        "DESCRIPTION":"IHS Qtrs Mgmt Grant Receivable",
+        "Balance":0.0,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"9-000-2240-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":2240,
+        "DESCRIPTION":"NP - Prepaid Tenants",
+        "Balance":-22211.79,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"9-000-2245-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":2245,
+        "DESCRIPTION":"NP - Prepaid Tenants-Vacated",
+        "Balance":-28175.94,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"R-DEV-2240-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":2240,
+        "DESCRIPTION":"RD - Prepaid Tenants",
+        "Balance":-14746.78,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"R-DEV-2245-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":2245,
+        "DESCRIPTION":"RD - Prepaid Tenants Vacated",
+        "Balance":-35003.43,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"T-CRT-2240-000",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":2240,
+        "DESCRIPTION":"NP - Prepaid Tenants A\/R",
+        "Balance":-896.7,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"T-CRT-2245-000",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":2245,
+        "DESCRIPTION":"NP- Prepaid Tenants Vacated",
+        "Balance":-400.0,
+        "Map_No":22650,
+        "Map Description":"Unearned revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2129-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2129,
+        "DESCRIPTION":"Interest Payable",
+        "Balance":0.0,
+        "Map_No":22654,
+        "Map Description":"Accrued Interest",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2130-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2130,
+        "DESCRIPTION":"Accrued interest on loan",
+        "Balance":0.0,
+        "Map_No":22654,
+        "Map Description":"Accrued Interest",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-001",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30713978",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-002",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30713986",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-003",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30713994",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-004",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714000",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-005",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714018",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-006",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714026",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-007",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714034",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-008",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714042",
+        "Balance":-59752.68,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-009",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714059",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-011",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714067",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-012",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714075",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-013",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714083",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-014",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714091",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-015",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714109",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-016",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714117",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-017",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714125",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-018",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714133",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-019",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714141",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-020",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714158",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-021",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 30714166",
+        "Balance":-60013.01,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-022",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 34465989",
+        "Balance":-134197.12,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-023",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 34465997",
+        "Balance":-134179.21,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-024",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 34466037",
+        "Balance":-134180.12,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-025",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 34466003",
+        "Balance":-134180.12,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-026",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 34466011",
+        "Balance":-134180.12,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-027",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 34466029",
+        "Balance":-134180.12,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-028",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0036038602",
+        "Balance":-135750.5,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-029",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0036038693",
+        "Balance":-135751.56,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-030",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 0036038685",
+        "Balance":-135751.56,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-031",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0036038677",
+        "Balance":-135751.56,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-032",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0036038669",
+        "Balance":-135751.56,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-033",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0036038651",
+        "Balance":-135212.54,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-034",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0036038644",
+        "Balance":-135746.68,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-035",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0036038636",
+        "Balance":-135755.38,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-036",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0036038628",
+        "Balance":-136019.92,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-037",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0036038610",
+        "Balance":-163932.5,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-038",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0034577429",
+        "Balance":-135577.08,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-039",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0034577437",
+        "Balance":-134992.16,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-040",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0034577445",
+        "Balance":-135046.09,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-041",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 0034577452",
+        "Balance":-135046.09,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-042",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 1002209453",
+        "Balance":-156493.95,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-043",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 1002209454",
+        "Balance":-156199.19,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-044",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 1002209455",
+        "Balance":-153426.65,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-045",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 1002164749",
+        "Balance":-128885.98,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-046",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 1002164748",
+        "Balance":-128591.22,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-047",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 1002326717",
+        "Balance":-149573.34,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-048",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 1002326713",
+        "Balance":-149855.73,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-049",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - 1002326715",
+        "Balance":-149290.95,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-050",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - #1002326716",
+        "Balance":-149573.34,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-051",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - #1002326714",
+        "Balance":-149573.34,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-052",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - #1002321485",
+        "Balance":4376.38,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-053",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - #1002321486",
+        "Balance":6184.17,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-054",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - #1002321487",
+        "Balance":1592.32,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-055",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"HUD 184 - #1002362338",
+        "Balance":1162.99,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2119-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2119,
+        "DESCRIPTION":"A\/P Other",
+        "Balance":-573962.23,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"4-000-2118-000",
+        "FUND_CODE":"4-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"Loan (USDA Principle-Long Term Portion) 6 Plex",
+        "Balance":-653552.42,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"5-600-2118-000",
+        "FUND_CODE":"5-600",
+        "GL_CODE":2118,
+        "DESCRIPTION":"Loan Principle Loan Term Barker Hill",
+        "Balance":-928902.98,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"6-000-2118-000",
+        "FUND_CODE":"6-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"Loan (USDA Principle-Longer Term Portion LT",
+        "Balance":-922158.27,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"7-000-2118-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"Loan (USDA Principle-Long Term Portion) LH",
+        "Balance":-932420.4300000001,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"7-000-2118-001",
+        "FUND_CODE":"7-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"Loan (USDA Principal - Long Term Portion) LH II",
+        "Balance":-938861.37,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"7-000-2118-010",
+        "FUND_CODE":"7-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"Loan (USDA Principle-Current Portion) LH",
+        "Balance":0.0,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"R-DEV-2118-010",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":2118,
+        "DESCRIPTION":"RD - USDA Loan (Current Portion)",
+        "Balance":0.0,
+        "Map_No":22811,
+        "Map Description":"Notes payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"1-000-2114-000",
+        "FUND_CODE":"1-000",
+        "GL_CODE":2114,
+        "DESCRIPTION":"Tenants Security Deposits - LR",
+        "Balance":-50490.0,
+        "Map_No":23120,
+        "Map Description":"Tenant Security Deposits",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"7-000-2114-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":2114,
+        "DESCRIPTION":"Tenant Security Deposits - LH",
+        "Balance":-1200.0,
+        "Map_No":23120,
+        "Map Description":"Tenant Security Deposits",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"7-100-2114-000",
+        "FUND_CODE":"7-100",
+        "GL_CODE":2114,
+        "DESCRIPTION":"Tenant Security Deposits - LH Homeownership",
+        "Balance":-5250.0,
+        "Map_No":23120,
+        "Map Description":"Tenant Security Deposits",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"9-000-2114-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":2114,
+        "DESCRIPTION":"NP - Tenants Security Deposits",
+        "Balance":-7200.0,
+        "Map_No":23120,
+        "Map Description":"Tenant Security Deposits",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"R-DEV-2114-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":2114,
+        "DESCRIPTION":"RD - Security Deposits Payable",
+        "Balance":-10000.0,
+        "Map_No":23120,
+        "Map Description":"Tenant Security Deposits",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"T-CRT-2114-000",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":2114,
+        "DESCRIPTION":"NP - Security Deposits Payable",
+        "Balance":-450.0,
+        "Map_No":23120,
+        "Map Description":"Tenant Security Deposits",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2118-100",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2118,
+        "DESCRIPTION":"Line of Credit - Dacotah Bank",
+        "Balance":-2249900.0,
+        "Map_No":28830,
+        "Map Description":"Line of Credit",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2135-200",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2135,
+        "DESCRIPTION":"Compensated Absences",
+        "Balance":-139663.04,
+        "Map_No":28820,
+        "Map Description":"Compensated Absences",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2135-300",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2135,
+        "DESCRIPTION":"Compensated Absences - Taxes",
+        "Balance":-10684.22,
+        "Map_No":28820,
+        "Map Description":"Compensated Absences",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0-000-2299-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2299,
+        "DESCRIPTION":"Prior Year adjustments",
+        "Balance":4504952.0899999999,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-000-2810-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2810,
+        "DESCRIPTION":"Unreserved Surplus",
+        "Balance":37652232.8800000027,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-000-2810-040",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2810,
+        "DESCRIPTION":"I29 Retained Earnings",
+        "Balance":23597.53,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-000-2822-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2822,
+        "DESCRIPTION":"ADMIN RESERVE",
+        "Balance":-8400.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-000-2840-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumulative HUD Annual Contribution",
+        "Balance":-30501682.4100000001,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-000-2840-010",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumulative HUD Contribution-Deb Serv-Int",
+        "Balance":-17577703.1799999997,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-000-2900-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":2900,
+        "DESCRIPTION":"Unrestricted\/Closing Account",
+        "Balance":15304698.9600000009,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-010-2804-000",
+        "FUND_CODE":"0-010",
+        "GL_CODE":2804,
+        "DESCRIPTION":"Other Government Contributions",
+        "Balance":-25000.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-010-2850-000",
+        "FUND_CODE":"0-010",
+        "GL_CODE":2850,
+        "DESCRIPTION":"Cumulative Donations",
+        "Balance":-34109.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-040-2802-000",
+        "FUND_CODE":"0-040",
+        "GL_CODE":2802,
+        "DESCRIPTION":"HUD-PHA Contributions",
+        "Balance":-5336481.3099999996,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-950-2850-000",
+        "FUND_CODE":"0-950",
+        "GL_CODE":2850,
+        "DESCRIPTION":"Cumulative Donationa",
+        "Balance":-250000.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0-990-2850-000",
+        "FUND_CODE":"0-990",
+        "GL_CODE":2850,
+        "DESCRIPTION":"Cumulative Donations",
+        "Balance":-300.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"1-000-2820-000",
+        "FUND_CODE":"1-000",
+        "GL_CODE":2820,
+        "DESCRIPTION":"Operating Reserve - LR",
+        "Balance":-941203.37,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"1-060-2820-000",
+        "FUND_CODE":"1-060",
+        "GL_CODE":2820,
+        "DESCRIPTION":"Operating Reserve - LR",
+        "Balance":-149822.85,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-000-2810-000",
+        "FUND_CODE":"2-000",
+        "GL_CODE":2810,
+        "DESCRIPTION":"Unreserved Surplus",
+        "Balance":3143155.27,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-000-2822-000",
+        "FUND_CODE":"2-000",
+        "GL_CODE":2822,
+        "DESCRIPTION":"Operating Reserve-NMH",
+        "Balance":-146109.28,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-000-2840-010",
+        "FUND_CODE":"2-000",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumulative HUD Cont. Debt Serv.-Int",
+        "Balance":-1377160.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-090-2840-000",
+        "FUND_CODE":"2-090",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumlative HUD Annual Contributions",
+        "Balance":-1890922.8500000001,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-090-2857-020",
+        "FUND_CODE":"2-090",
+        "GL_CODE":2857,
+        "DESCRIPTION":"Cumulative MH Unfund. Reserve",
+        "Balance":-17141.66,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-090-2890-000",
+        "FUND_CODE":"2-090",
+        "GL_CODE":2890,
+        "DESCRIPTION":"Cost Dwelling Conveyed-NMH",
+        "Balance":1129702.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-110-2840-000",
+        "FUND_CODE":"2-110",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumulative HUD Annual Contributions",
+        "Balance":-1496488.4099999999,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-110-2857-020",
+        "FUND_CODE":"2-110",
+        "GL_CODE":2857,
+        "DESCRIPTION":"Cumulative MH Unfund. Reserve",
+        "Balance":-13860.8,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-110-2890-000",
+        "FUND_CODE":"2-110",
+        "GL_CODE":2890,
+        "DESCRIPTION":"Cost Dwelling Conveyed-NMH",
+        "Balance":982993.28,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-120-2840-000",
+        "FUND_CODE":"2-120",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumulative HUD Annual Contributions",
+        "Balance":-2143334.6000000001,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-120-2857-020",
+        "FUND_CODE":"2-120",
+        "GL_CODE":2857,
+        "DESCRIPTION":"Cumulative MH Unfund. Reserve",
+        "Balance":-9000.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-120-2890-000",
+        "FUND_CODE":"2-120",
+        "GL_CODE":2890,
+        "DESCRIPTION":"Cost Dwelling Conveyed-NMH",
+        "Balance":882934.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-160-2840-000",
+        "FUND_CODE":"2-160",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumulative HUD Annual Contributions",
+        "Balance":-1954865.0800000001,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-170-2840-000",
+        "FUND_CODE":"2-170",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumulative HUD Annual Contributions",
+        "Balance":-1571094.98,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-980-2810-000",
+        "FUND_CODE":"2-980",
+        "GL_CODE":2810,
+        "DESCRIPTION":"Unreserved Surplus",
+        "Balance":-10458.01,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"2-980-2822-000",
+        "FUND_CODE":"2-980",
+        "GL_CODE":2822,
+        "DESCRIPTION":"Operating Reserve-NMH",
+        "Balance":-13041.99,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-000-2810-000",
+        "FUND_CODE":"3-000",
+        "GL_CODE":2810,
+        "DESCRIPTION":"Unreserved Surplus",
+        "Balance":330705.73,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-000-2810-990",
+        "FUND_CODE":"3-000",
+        "GL_CODE":2810,
+        "DESCRIPTION":"UnReserved Surplus-Deficit",
+        "Balance":6538.96,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-000-2840-000",
+        "FUND_CODE":"3-000",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumulative Interest Indebt Def.",
+        "Balance":-64243.77,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-000-2840-010",
+        "FUND_CODE":"3-000",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumualtive HUD  Contr. Debt. Serv-Int",
+        "Balance":-255468.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-050-2817-000",
+        "FUND_CODE":"3-050",
+        "GL_CODE":2817,
+        "DESCRIPTION":"Cumulative Interest Indebt Def.",
+        "Balance":294166.74,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-050-2840-000",
+        "FUND_CODE":"3-050",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumualtive HUD Annual Contributions",
+        "Balance":-821049.98,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-050-2857-020",
+        "FUND_CODE":"3-050",
+        "GL_CODE":2857,
+        "DESCRIPTION":"Cumulative MH Unfund. Res.",
+        "Balance":-63770.96,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-050-2890-000",
+        "FUND_CODE":"3-050",
+        "GL_CODE":2890,
+        "DESCRIPTION":"Cost Dwelling Conveyed-HB",
+        "Balance":550756.87,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-060-2817-000",
+        "FUND_CODE":"3-060",
+        "GL_CODE":2817,
+        "DESCRIPTION":"Cumulative Interest Indebt Def.",
+        "Balance":866530.55,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-060-2840-000",
+        "FUND_CODE":"3-060",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumualtive HUD Annual Contributions",
+        "Balance":-2100454.04,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-060-2857-020",
+        "FUND_CODE":"3-060",
+        "GL_CODE":2857,
+        "DESCRIPTION":"Cumulative MH Unfund. Res.",
+        "Balance":-70633.89,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-060-2890-000",
+        "FUND_CODE":"3-060",
+        "GL_CODE":2890,
+        "DESCRIPTION":"Cost Dwelling Conveyed-HB",
+        "Balance":1300435.1100000001,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-990-2840-000",
+        "FUND_CODE":"3-990",
+        "GL_CODE":2840,
+        "DESCRIPTION":"Cumualtive HUD Annual Contributions",
+        "Balance":-7500.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"3-990-2850-000",
+        "FUND_CODE":"3-990",
+        "GL_CODE":2850,
+        "DESCRIPTION":"Cumulative Donations",
+        "Balance":-1625.13,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"5-970-2850-000",
+        "FUND_CODE":"5-970",
+        "GL_CODE":2850,
+        "DESCRIPTION":"Cumulative Donations",
+        "Balance":2587.47,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"5-980-2850-000",
+        "FUND_CODE":"5-980",
+        "GL_CODE":2850,
+        "DESCRIPTION":"Cumulative Donations",
+        "Balance":103332.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"8-000-2822-000",
+        "FUND_CODE":"8-000",
+        "GL_CODE":2822,
+        "DESCRIPTION":"Operating Reserve BH",
+        "Balance":28146.36,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"D-500-2850-000",
+        "FUND_CODE":"D-500",
+        "GL_CODE":2850,
+        "DESCRIPTION":"Cumulative Donations",
+        "Balance":-75000.0,
+        "Map_No":30400,
+        "Map Description":"Unrestricted",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"1-000-3110-000",
+        "FUND_CODE":"1-000",
+        "GL_CODE":3110,
+        "DESCRIPTION":"Dwelling Rental Income - LR",
+        "Balance":-790294.65,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"1-000-3120-000",
+        "FUND_CODE":"1-000",
+        "GL_CODE":3120,
+        "DESCRIPTION":"Sewer & Water LR Income",
+        "Balance":-87139.87,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"1-000-3690-020",
+        "FUND_CODE":"1-000",
+        "GL_CODE":3690,
+        "DESCRIPTION":"Other Income - Misc Project Income - LR",
+        "Balance":-2426.0,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"1-000-3690-030",
+        "FUND_CODE":"1-000",
+        "GL_CODE":3690,
+        "DESCRIPTION":"Damage Income",
+        "Balance":-10851.18,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"1-000-4320-000",
+        "FUND_CODE":"1-000",
+        "GL_CODE":4320,
+        "DESCRIPTION":"Low Rent - Electricity Expense",
+        "Balance":-1060.37,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"1-000-4630-000",
+        "FUND_CODE":"1-000",
+        "GL_CODE":4630,
+        "DESCRIPTION":"Collection Loss\/Write Offs-LR",
+        "Balance":0.0,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"2-000-3110-000",
+        "FUND_CODE":"2-000",
+        "GL_CODE":3110,
+        "DESCRIPTION":"Dwelling Rental-NMH",
+        "Balance":-3597.24,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"2-000-4630-000",
+        "FUND_CODE":"2-000",
+        "GL_CODE":4630,
+        "DESCRIPTION":"Collection Loss\/Write Offs-NMH",
+        "Balance":0.0,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"7-000-3110-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":3110,
+        "DESCRIPTION":"Dwelling Rental - LH",
+        "Balance":-16627.0,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"7-100-3110-000",
+        "FUND_CODE":"7-100",
+        "GL_CODE":3110,
+        "DESCRIPTION":"Dwelling Rental - LH Homeownership",
+        "Balance":-181702.14,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"7-100-3690-000",
+        "FUND_CODE":"7-100",
+        "GL_CODE":3690,
+        "DESCRIPTION":"LHH - Other Income",
+        "Balance":-339280.56,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"9-000-3110-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":3110,
+        "DESCRIPTION":"NP - Dwelling Rental Income",
+        "Balance":-384098.96,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"9-000-3120-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":3120,
+        "DESCRIPTION":"NP - Sewer & Water LR Income",
+        "Balance":-47743.7,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"9-000-4630-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4630,
+        "DESCRIPTION":"NP - Collection Loss\/Write Offs",
+        "Balance":0.0,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"9-999-3110-000",
+        "FUND_CODE":"9-999",
+        "GL_CODE":3110,
+        "DESCRIPTION":"Default - Rent\/Admin",
+        "Balance":-1500.0,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"R-DEV-3110-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":3110,
+        "DESCRIPTION":"RD - Dwelling Rental Income",
+        "Balance":-159935.52,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"R-DEV-3690-030",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":3690,
+        "DESCRIPTION":"RD - Damages Income",
+        "Balance":0.0,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"R-DEV-4630-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4630,
+        "DESCRIPTION":"RD - Collection Loss\/Write Offs",
+        "Balance":0.0,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"T-CRT-3110-000",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":3110,
+        "DESCRIPTION":"NP - Dwelling Rental Income",
+        "Balance":-75603.0,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"T-CRT-4630-000",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":4630,
+        "DESCRIPTION":"Collection Loss\/Write Offs",
+        "Balance":0.0,
+        "Map_No":41440,
+        "Map Description":"Rental Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"7-000-3110-010",
+        "FUND_CODE":"7-000",
+        "GL_CODE":3110,
+        "DESCRIPTION":"USDA Rent Assistance - LH",
+        "Balance":-69757.0,
+        "Map_No":41445,
+        "Map Description":"USDA Rent Assistance",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"R-DEV-3110-010",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":3110,
+        "DESCRIPTION":"RD - USDA Rent Assistance Income",
+        "Balance":-317443.0,
+        "Map_No":41445,
+        "Map Description":"USDA Rent Assistance",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-180-3690-000",
+        "FUND_CODE":"0-180",
+        "GL_CODE":3690,
+        "DESCRIPTION":"Other Income",
+        "Balance":-58565.99,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-190-3690-000",
+        "FUND_CODE":"0-190",
+        "GL_CODE":3690,
+        "DESCRIPTION":"Other Income",
+        "Balance":0.0,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-210-3690-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":3690,
+        "DESCRIPTION":"Other Income",
+        "Balance":0.0,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-220-3690-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":3690,
+        "DESCRIPTION":"Other Income",
+        "Balance":-20296.23,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-ARP-3690-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":3690,
+        "DESCRIPTION":"Other Income",
+        "Balance":0.0,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"7-000-3690-030",
+        "FUND_CODE":"7-000",
+        "GL_CODE":3690,
+        "DESCRIPTION":"Other Income-ALLOCATION ACCT LH",
+        "Balance":0.0,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"8-500-2845-000",
+        "FUND_CODE":"8-500",
+        "GL_CODE":2845,
+        "DESCRIPTION":"SWO Program Income",
+        "Balance":-20000.0,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"8-500-3610-000",
+        "FUND_CODE":"8-500",
+        "GL_CODE":3610,
+        "DESCRIPTION":"SWO Program Support- -Interest Income",
+        "Balance":-191.01,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"9-000-3610-900",
+        "FUND_CODE":"9-000",
+        "GL_CODE":3610,
+        "DESCRIPTION":"NP - Misc Reciepts",
+        "Balance":0.0,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"9-000-3690-020",
+        "FUND_CODE":"9-000",
+        "GL_CODE":3690,
+        "DESCRIPTION":"NP - Other Income - Misc Project Income",
+        "Balance":-550.45,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"9-000-3690-030",
+        "FUND_CODE":"9-000",
+        "GL_CODE":3690,
+        "DESCRIPTION":"NP - Damage Income",
+        "Balance":-1385.0,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"9-999-3120-000",
+        "FUND_CODE":"9-999",
+        "GL_CODE":3120,
+        "DESCRIPTION":"Default - Water Charge",
+        "Balance":-120.0,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"R-DEV-3110-050",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":3110,
+        "DESCRIPTION":"RD - Overage fees and late charges",
+        "Balance":13852.0,
+        "Map_No":41460,
+        "Map Description":"Other income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-000-3620-001",
+        "FUND_CODE":"0-000",
+        "GL_CODE":3620,
+        "DESCRIPTION":"ROSS - Grant Revenue",
+        "Balance":-36167.31,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-000-3620-003",
+        "FUND_CODE":"0-000",
+        "GL_CODE":3620,
+        "DESCRIPTION":"SWO Program Support Revenue",
+        "Balance":-1166672.6499999999,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-000-3620-006",
+        "FUND_CODE":"0-000",
+        "GL_CODE":3620,
+        "DESCRIPTION":"HUD Grant Revenue",
+        "Balance":-5809114.04,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-000-3620-007",
+        "FUND_CODE":"0-000",
+        "GL_CODE":3620,
+        "DESCRIPTION":"Healthy Homes",
+        "Balance":-16963.39,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-ARP-3620-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":3620,
+        "DESCRIPTION":"ARP - IHBG",
+        "Balance":0.0,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-COV-3620-000",
+        "FUND_CODE":"0-COV",
+        "GL_CODE":3620,
+        "DESCRIPTION":"Covid-19 Care Act grant revenue",
+        "Balance":-14484.84,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-ERA-2845-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":2845,
+        "DESCRIPTION":"Emergency Rental Assistance Grant",
+        "Balance":-319077.0,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-HAF-3620-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":3620,
+        "DESCRIPTION":"HOMEOWNER ASSIST FUND",
+        "Balance":-414160.95,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"5-209-3610-000",
+        "FUND_CODE":"5-209",
+        "GL_CODE":3610,
+        "DESCRIPTION":"Grant Income HIP 2009",
+        "Balance":-384227.0,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"5-ARP-3620-000",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":3620,
+        "DESCRIPTION":"HIP - ARP FUND",
+        "Balance":-412798.0,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"9-000-2845-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":2845,
+        "DESCRIPTION":"IHS Quarters Mgmt Grant Revenue",
+        "Balance":-214398.0,
+        "Map_No":41550,
+        "Map Description":"Federal grants and contracts",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-000-3690-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":3690,
+        "DESCRIPTION":"Other income",
+        "Balance":-1420120.4399999999,
+        "Map_No":41456,
+        "Map Description":"Non-program",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"9-000-3130-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":3130,
+        "DESCRIPTION":"NP - Appliance Rental Income",
+        "Balance":-6160.0,
+        "Map_No":41456,
+        "Map Description":"Non-program",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0-000-4800-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":4800,
+        "DESCRIPTION":"Depreciation Expense",
+        "Balance":846207.76,
+        "Map_No":51900,
+        "Map Description":"Depreciation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-000-4190-555",
+        "FUND_CODE":"0-000",
+        "GL_CODE":4190,
+        "DESCRIPTION":"Non-Program Expenses",
+        "Balance":672873.12,
+        "Map_No":51910,
+        "Map Description":"Non-Program",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-000-9200-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":9200,
+        "DESCRIPTION":"Fixed Assets Clearing\/Contra Expense",
+        "Balance":0.0,
+        "Map_No":51960,
+        "Map Description":"Other expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4170-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4170,
+        "DESCRIPTION":"Accounting",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4190-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4190,
+        "DESCRIPTION":"Sundry",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4230-010",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4230,
+        "DESCRIPTION":"Legal and Consulting Expense",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4250-010",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4250,
+        "DESCRIPTION":"Travel\/Mileage",
+        "Balance":467.02,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4170-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4170,
+        "DESCRIPTION":"Accounting",
+        "Balance":113308.93,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4171-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4171,
+        "DESCRIPTION":"Auditing",
+        "Balance":38300.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4190-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4190,
+        "DESCRIPTION":"Sundry",
+        "Balance":31589.91,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4230-010",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4230,
+        "DESCRIPTION":"Legal and Consulting Expense",
+        "Balance":26013.13,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4250-010",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4250,
+        "DESCRIPTION":"Travel\/Mileage",
+        "Balance":4056.04,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4460-010",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4460,
+        "DESCRIPTION":"First Time Homebuyers-Down Payment Assistance",
+        "Balance":40000.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-300-4460-010",
+        "FUND_CODE":"0-300",
+        "GL_CODE":4460,
+        "DESCRIPTION":"First Time Homebuyers-Down Payment Assistance",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4140-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4140,
+        "DESCRIPTION":"Staff Training",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4170-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4170,
+        "DESCRIPTION":"Accounting",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4171-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4171,
+        "DESCRIPTION":"Auditing",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4190-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4190,
+        "DESCRIPTION":"Sundry",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4250-010",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4250,
+        "DESCRIPTION":"Travel\/Mileage",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-COV-4010-000",
+        "FUND_CODE":"0-COV",
+        "GL_CODE":4010,
+        "DESCRIPTION":"Acquisition of Equipment & Cleaning Supplies",
+        "Balance":20685.76,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4160-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4160,
+        "DESCRIPTION":"ERA Management\/Admin Fee",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4190-010",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4190,
+        "DESCRIPTION":"Other Expenses - Bank Charges",
+        "Balance":15465.74,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4250-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4250,
+        "DESCRIPTION":"Travel\/Mileage",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4270-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4270,
+        "DESCRIPTION":"Office Supplies\/Equipment",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4160-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4160,
+        "DESCRIPTION":"HAF AManagement\/Admin fees",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4440-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4440,
+        "DESCRIPTION":"Mortage Assistance",
+        "Balance":223943.86,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-500-4190-000",
+        "FUND_CODE":"5-500",
+        "GL_CODE":4190,
+        "DESCRIPTION":"Sundry",
+        "Balance":4885.17,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-260",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 260",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-261",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 261",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-262",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 262",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-263",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 263",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-264",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 264",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-265",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 265",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-266",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 266",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-267",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 267",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-268",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 268",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-269",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 269",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-270",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 270",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-271",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 271",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-272",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 272",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-273",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 273",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-274",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 274",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-275",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - OA Elderly Unit 275",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-437",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funda Adv - Crawf Elderly Unit 437",
+        "Balance":65.88,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-438",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - Crawf Elderly Unit 438",
+        "Balance":1185.34,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-439",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - Crawf Elderly Unit 439",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-440",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - Crawf Elderly Unit 440",
+        "Balance":192.39,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-441",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - Crawf Elderly Unit 441",
+        "Balance":913.2,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-442",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - Crawf Elderly Unit 442",
+        "Balance":462.24,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-443",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - Crawf Elderly Unit 443",
+        "Balance":1294.86,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-445",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - Crawf Elderly Unit 445",
+        "Balance":263.65,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-446",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Adv - Crawf Elderly Unit 446",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-824",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Advance - DW",
+        "Balance":15627.25,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-825",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Advance - LD",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-826",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Advance - MK",
+        "Balance":24561.2,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-827",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Advance - CD",
+        "Balance":25351.13,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-828",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Advance - L. Halbert",
+        "Balance":12397.87,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-829",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Advance - S. Crawford",
+        "Balance":9250.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-830",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Advance - D. Gill",
+        "Balance":12417.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-3000-831",
+        "FUND_CODE":"9-100",
+        "GL_CODE":3000,
+        "DESCRIPTION":"Funds Advance - C. Bissonette",
+        "Balance":5553.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-4190-000",
+        "FUND_CODE":"9-100",
+        "GL_CODE":4190,
+        "DESCRIPTION":"Other Expenses",
+        "Balance":305.37,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-4190-010",
+        "FUND_CODE":"9-100",
+        "GL_CODE":4190,
+        "DESCRIPTION":"Other Expenses-Bank Charges",
+        "Balance":60.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-200-4190-000",
+        "FUND_CODE":"9-200",
+        "GL_CODE":4190,
+        "DESCRIPTION":"Other Expenses",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-200-4290-010",
+        "FUND_CODE":"9-200",
+        "GL_CODE":4290,
+        "DESCRIPTION":"Filing Fees-FHLB New Const.",
+        "Balance":0.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-999-2114-000",
+        "FUND_CODE":"9-999",
+        "GL_CODE":2114,
+        "DESCRIPTION":"Default - Security Depost Charge",
+        "Balance":-150.0,
+        "Map_No":51650,
+        "Map Description":"General and Administrative",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-200-4150-000",
+        "FUND_CODE":"0-200",
+        "GL_CODE":4150,
+        "DESCRIPTION":"Board Travel \/ Stipends",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4110-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4110,
+        "DESCRIPTION":"Administrative Salary",
+        "Balance":123351.04,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4120-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4120,
+        "DESCRIPTION":"Employee Benefits Administration",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4150-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4150,
+        "DESCRIPTION":"Board Travel \/ Stipends",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4150-010",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4150,
+        "DESCRIPTION":"Board Travel\/Stipends Benefits",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4540-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4540,
+        "DESCRIPTION":"Employees Benefits Contibution - 401(k)",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4541-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4541,
+        "DESCRIPTION":"Employee Benefits Contribution - Insurance",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4110-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4110,
+        "DESCRIPTION":"Administrative Salary",
+        "Balance":1646439.47,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4120-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4120,
+        "DESCRIPTION":"Employee Benefits Administration",
+        "Balance":98782.99,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4150-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4150,
+        "DESCRIPTION":"Board Travel \/ Stipends",
+        "Balance":78806.9,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4150-010",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4150,
+        "DESCRIPTION":"Board Travel\/Stipends Benefits",
+        "Balance":1975.75,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4540-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4540,
+        "DESCRIPTION":"Employees Benefits Contibution - 401(k)",
+        "Balance":105199.02,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4541-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4541,
+        "DESCRIPTION":"Employee Benefits Contribution - Insurance",
+        "Balance":288683.04,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4110-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4110,
+        "DESCRIPTION":"ARP Salary",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4120-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4120,
+        "DESCRIPTION":"Employee Benefits ARP",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4150-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4150,
+        "DESCRIPTION":"Board Travel \/ Stipends",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4541-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4541,
+        "DESCRIPTION":"Employee Benefits Contribution - Insurance",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4110-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4110,
+        "DESCRIPTION":"Emergency Rental Assistance Salary",
+        "Balance":6845.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4120-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4120,
+        "DESCRIPTION":"Employee Benefits Emergency Rental Assistance",
+        "Balance":523.64,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4540-000",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4540,
+        "DESCRIPTION":"Employees Benefits Contibution - 401(k)",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4541-000",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4541,
+        "DESCRIPTION":"Employee Benefits Contribution - Insurance",
+        "Balance":0.0,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-010",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Non-Technical Salaries - HIP",
+        "Balance":24485.51,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4110-000",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4110,
+        "DESCRIPTION":"HIP ARP Salary",
+        "Balance":7377.75,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-200-4110-000",
+        "FUND_CODE":"7-200",
+        "GL_CODE":4110,
+        "DESCRIPTION":"Residential Renovation Program - Salaries",
+        "Balance":188313.27,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-200-4120-000",
+        "FUND_CODE":"7-200",
+        "GL_CODE":4120,
+        "DESCRIPTION":"RRP Employees Benefits",
+        "Balance":15124.77,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4120-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4120,
+        "DESCRIPTION":"NP - EE Benefits Expense",
+        "Balance":29104.71,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-4120-000",
+        "FUND_CODE":"9-100",
+        "GL_CODE":4120,
+        "DESCRIPTION":"FHLB - Admin EE Benefits Expe",
+        "Balance":6.5,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-800-4110-000",
+        "FUND_CODE":"9-800",
+        "GL_CODE":4110,
+        "DESCRIPTION":"Administrative Salary - Health Homes",
+        "Balance":23816.37,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-800-4120-000",
+        "FUND_CODE":"9-800",
+        "GL_CODE":4120,
+        "DESCRIPTION":"Employee Benefits ADM - Health Homes",
+        "Balance":1821.95,
+        "Map_No":51655,
+        "Map Description":"Payroll",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4130-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4130,
+        "DESCRIPTION":"Legal Expense",
+        "Balance":16567.86,
+        "Map_No":51700,
+        "Map Description":"Legal and professional",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4130-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4130,
+        "DESCRIPTION":"Legal Expense",
+        "Balance":1020.0,
+        "Map_No":51700,
+        "Map Description":"Legal and professional",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4130-000",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4130,
+        "DESCRIPTION":"Legal Expense",
+        "Balance":0.0,
+        "Map_No":51700,
+        "Map Description":"Legal and professional",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4510-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4510,
+        "DESCRIPTION":"Insurance",
+        "Balance":395004.34,
+        "Map_No":51710,
+        "Map Description":"Insurance Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4510-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4510,
+        "DESCRIPTION":"Insurance",
+        "Balance":0.0,
+        "Map_No":51710,
+        "Map Description":"Insurance Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"2-000-4510-000",
+        "FUND_CODE":"2-000",
+        "GL_CODE":4510,
+        "DESCRIPTION":"NMH - Insurance Expense",
+        "Balance":-303.12,
+        "Map_No":51710,
+        "Map Description":"Insurance Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"2-000-4510-010",
+        "FUND_CODE":"2-000",
+        "GL_CODE":4510,
+        "DESCRIPTION":"Insurance-NMH",
+        "Balance":-606.24,
+        "Map_No":51710,
+        "Map Description":"Insurance Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4510-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4510,
+        "DESCRIPTION":"IHS - Insurance Expense",
+        "Balance":48101.0,
+        "Map_No":51710,
+        "Map Description":"Insurance Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"R-DEV-4510-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4510,
+        "DESCRIPTION":"RD - Insurance Expense",
+        "Balance":31101.0,
+        "Map_No":51710,
+        "Map Description":"Insurance Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4210-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4210,
+        "DESCRIPTION":"Tenant Services - Salary",
+        "Balance":0.0,
+        "Map_No":51735,
+        "Map Description":"Tenant Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4230-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4230,
+        "DESCRIPTION":"Tenant Services Contract",
+        "Balance":356.25,
+        "Map_No":51735,
+        "Map Description":"Tenant Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4210-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4210,
+        "DESCRIPTION":"Tenant Services - Salary",
+        "Balance":181748.48,
+        "Map_No":51735,
+        "Map Description":"Tenant Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4230-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4230,
+        "DESCRIPTION":"Tenant Services Contract",
+        "Balance":5953.08,
+        "Map_No":51735,
+        "Map Description":"Tenant Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4230-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4230,
+        "DESCRIPTION":"Tenant Services Contract",
+        "Balance":0.0,
+        "Map_No":51735,
+        "Map Description":"Tenant Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4440-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4440,
+        "DESCRIPTION":"Rental Assistance",
+        "Balance":261304.45,
+        "Map_No":51735,
+        "Map Description":"Tenant Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-200-4431-000",
+        "FUND_CODE":"0-200",
+        "GL_CODE":4431,
+        "DESCRIPTION":"Garbage\/Trash Removal",
+        "Balance":276.81,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4260-010",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4260,
+        "DESCRIPTION":"Phone",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4310-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4310,
+        "DESCRIPTION":"Water & Sewer",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4320-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4320,
+        "DESCRIPTION":"Electricity",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4330-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4330,
+        "DESCRIPTION":"Gas \/ Propane",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4431-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4431,
+        "DESCRIPTION":"Garbage\/Trash Removal",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4260-010",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4260,
+        "DESCRIPTION":"Phone",
+        "Balance":32908.58,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4310-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4310,
+        "DESCRIPTION":"Water & Sewer",
+        "Balance":329824.91,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4320-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4320,
+        "DESCRIPTION":"Electricity",
+        "Balance":173986.62,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4330-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4330,
+        "DESCRIPTION":"Gas \/ Propane",
+        "Balance":29506.42,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4431-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4431,
+        "DESCRIPTION":"Garbage\/Trash Removal",
+        "Balance":167148.54,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4260-010",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4260,
+        "DESCRIPTION":"Phone",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4310-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4310,
+        "DESCRIPTION":"Water & Sewer",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4320-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4320,
+        "DESCRIPTION":"Electricity",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4330-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4330,
+        "DESCRIPTION":"Gas \/ Propane",
+        "Balance":1050.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4431-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4431,
+        "DESCRIPTION":"Garbage\/Trash Removal",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4260-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4260,
+        "DESCRIPTION":"Phone\/Fax\/Internet (office)",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4310-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4310,
+        "DESCRIPTION":"Water & Sewer (office)",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4320-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4320,
+        "DESCRIPTION":"Electricity (office)",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4330-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4330,
+        "DESCRIPTION":"Gas\/Propane (office)",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ERA-4450-021",
+        "FUND_CODE":"0-ERA",
+        "GL_CODE":4450,
+        "DESCRIPTION":"Utility Assistance",
+        "Balance":38355.63,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4260-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4260,
+        "DESCRIPTION":"Phone\/Fax\/Internet Office",
+        "Balance":2499.92,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4320-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4320,
+        "DESCRIPTION":"Electricty Office",
+        "Balance":770.53,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4330-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4330,
+        "DESCRIPTION":"Gas\/Propane Office",
+        "Balance":4201.77,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4450-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4450,
+        "DESCRIPTION":"Utility Assistance - HAF",
+        "Balance":152659.16,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4320-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4320,
+        "DESCRIPTION":"Water\/Sewer - LH",
+        "Balance":8956.3,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4320-010",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4320,
+        "DESCRIPTION":"Electricity - LH",
+        "Balance":25981.62,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4340-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4340,
+        "DESCRIPTION":"Propane - LH",
+        "Balance":6378.8,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-100-4310-000",
+        "FUND_CODE":"7-100",
+        "GL_CODE":4310,
+        "DESCRIPTION":"Water & Sewer LHH",
+        "Balance":60.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-100-4320-000",
+        "FUND_CODE":"7-100",
+        "GL_CODE":4320,
+        "DESCRIPTION":"LH Homeownership Electricity",
+        "Balance":14473.61,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-100-4340-000",
+        "FUND_CODE":"7-100",
+        "GL_CODE":4340,
+        "DESCRIPTION":"LHH - Fuel\/Propane",
+        "Balance":0.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4320-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4320,
+        "DESCRIPTION":"NP - Electricity Expense",
+        "Balance":3928.77,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4320-010",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4320,
+        "DESCRIPTION":"NP-Water\/Sewer",
+        "Balance":37863.72,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4340-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4340,
+        "DESCRIPTION":"NP-Fuel\/Propane",
+        "Balance":415.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4350-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4350,
+        "DESCRIPTION":"NP-Garbage",
+        "Balance":49357.97,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"R-DEV-4320-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4320,
+        "DESCRIPTION":"RD - Electricity\/Gas",
+        "Balance":109524.62,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"R-DEV-4320-010",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4320,
+        "DESCRIPTION":"RD - Water\/Sewer",
+        "Balance":26185.1,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"R-DEV-4340-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4340,
+        "DESCRIPTION":"RD - Fuel\/Propane",
+        "Balance":13376.46,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"R-DEV-4350-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4350,
+        "DESCRIPTION":"RD - Garbage",
+        "Balance":16815.9,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"T-CRT-3120-000",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":3120,
+        "DESCRIPTION":"Water Charge",
+        "Balance":-480.0,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"T-CRT-4320-010",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":4320,
+        "DESCRIPTION":"NP - Water\/Sewer",
+        "Balance":13528.36,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"T-CRT-4350-000",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":4350,
+        "DESCRIPTION":"NP - Garbage",
+        "Balance":811.96,
+        "Map_No":51745,
+        "Map Description":"Utilities",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4140-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4140,
+        "DESCRIPTION":"Staff Training",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4220-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4220,
+        "DESCRIPTION":"Tenant Services Employee Benefits",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4270-010",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4270,
+        "DESCRIPTION":"Office Supplies and Equipment",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4410-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Maintenance Salary",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4412-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4412,
+        "DESCRIPTION":"Maintenance Employee Benefits",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4420-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4420,
+        "DESCRIPTION":"Maintenance Materials",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4424-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4424,
+        "DESCRIPTION":"Roofing Labor",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4430-030",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4430,
+        "DESCRIPTION":"Maintenance & Repairs - Contract Costs",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4460-100",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4460,
+        "DESCRIPTION":"Model Activity",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-210-4490-000",
+        "FUND_CODE":"0-210",
+        "GL_CODE":4490,
+        "DESCRIPTION":"Maintenance Sundry",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4140-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4140,
+        "DESCRIPTION":"Staff Training",
+        "Balance":95237.56,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4172-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4172,
+        "DESCRIPTION":"Rural Development Loan Payment",
+        "Balance":0.04,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4220-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4220,
+        "DESCRIPTION":"Tenant Services Employee Benefits",
+        "Balance":13903.78,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4270-010",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4270,
+        "DESCRIPTION":"Office Supplies and Equipment",
+        "Balance":85429.48,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4410-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Maintenance Salary",
+        "Balance":1255158.7,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4412-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4412,
+        "DESCRIPTION":"Maintenance Employee Benefits",
+        "Balance":95332.85,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4420-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4420,
+        "DESCRIPTION":"Maintenance Materials",
+        "Balance":555657.47,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4422-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4422,
+        "DESCRIPTION":"Roofing Materials",
+        "Balance":36518.61,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4424-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4424,
+        "DESCRIPTION":"Roofing Labor",
+        "Balance":66562.4,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4430-030",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4430,
+        "DESCRIPTION":"Maintenance & Repairs - Contract Costs",
+        "Balance":508474.76,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4460-100",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4460,
+        "DESCRIPTION":"Model Activity",
+        "Balance":52474.25,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4490-000",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4490,
+        "DESCRIPTION":"Maintenance Sundry",
+        "Balance":319889.43,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-230-4490-000",
+        "FUND_CODE":"0-230",
+        "GL_CODE":4490,
+        "DESCRIPTION":"Maintenance Sundry",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4172-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4172,
+        "DESCRIPTION":"Rural Development Loan Payment",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4270-010",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4270,
+        "DESCRIPTION":"Office Supplies and Equipment",
+        "Balance":199.98,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4420-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4420,
+        "DESCRIPTION":"Maintenance Materials",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4424-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4424,
+        "DESCRIPTION":"Roofing Labor",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4430-030",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"Maintenance & Repairs - Contract Costs",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-ARP-4490-000",
+        "FUND_CODE":"0-ARP",
+        "GL_CODE":4490,
+        "DESCRIPTION":"Maintenance Sundry",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-COV-4000-000",
+        "FUND_CODE":"0-COV",
+        "GL_CODE":4000,
+        "DESCRIPTION":"Maintaining Normal Operations Impacted by COVID-19",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-COV-4020-000",
+        "FUND_CODE":"0-COV",
+        "GL_CODE":4020,
+        "DESCRIPTION":"Provide shelter-in-place assistance",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4270-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4270,
+        "DESCRIPTION":"HAF Office Supplies\/Equip Expense- -",
+        "Balance":8600.47,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4430-030",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4430,
+        "DESCRIPTION":"Rehab and Repair HAF",
+        "Balance":44632.61,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4460-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4460,
+        "DESCRIPTION":"PROPERTY TAXES",
+        "Balance":48976.75,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4470-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4470,
+        "DESCRIPTION":"Property Insurance HAF",
+        "Balance":7645.08,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-090",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Employee Benefit Contribution - HIP",
+        "Balance":440.64,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-930",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"DPA - Buffalo Dumarce",
+        "Balance":20000.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-948",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Emergency Repair - P. Gill-Eagle",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-949",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Emergency Repair - N. Bellonger Sr.",
+        "Balance":25.55,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-951",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Dwelling Structure - P. Adams",
+        "Balance":8598.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-953",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Dwelling Structure - M. Thompson",
+        "Balance":22688.46,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-954",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Dwelling Structure - D. Williams",
+        "Balance":2721.37,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-955",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Dwelling Structures - G. Hill",
+        "Balance":1725.47,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4270-010",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4270,
+        "DESCRIPTION":"HIP ARP Office Supplies\/Equip Expense- -",
+        "Balance":447.86,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-001",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARPA - V. WANNA",
+        "Balance":12780.61,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-002",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - D. ABRAHAM",
+        "Balance":19734.8,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-003",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - J. ADAMS",
+        "Balance":13619.64,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-004",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - JASON A.",
+        "Balance":15218.25,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-005",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - K. ADAMS",
+        "Balance":10.48,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-006",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - G. AMOS",
+        "Balance":6370.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-007",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - T. HAUG",
+        "Balance":8516.04,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-008",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - L. HAUG",
+        "Balance":10000.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-009",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - D. HISLAW",
+        "Balance":8523.12,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-010",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - P. JOHNSON",
+        "Balance":6073.83,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-011",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - E. JONES",
+        "Balance":7585.36,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-012",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - B. JONES",
+        "Balance":9503.09,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-013",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - A. KEEBLE",
+        "Balance":19836.33,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-014",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - J. KIRK",
+        "Balance":4622.27,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-015",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - R. KIRK",
+        "Balance":6200.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-017",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - K. KOHL",
+        "Balance":5000.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-018",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - S. LAFROMBOISE",
+        "Balance":9767.2,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-019",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - J. LEE",
+        "Balance":18914.92,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-020",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - D. MIREAU",
+        "Balance":13582.97,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-021",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - C. QUINN",
+        "Balance":7871.05,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-022",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - M. REDDAY",
+        "Balance":13577.47,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-023",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - E. REDEARTH",
+        "Balance":9762.5,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-025",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - R. STARR",
+        "Balance":6737.45,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-026",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - J. SWIFTEAGLE",
+        "Balance":20094.98,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-027",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - W. VARNES",
+        "Balance":1211.8,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-029",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - B. WHITE",
+        "Balance":14299.03,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4430-030",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4430,
+        "DESCRIPTION":"HIP ARP - A. WILLIAMS",
+        "Balance":1060.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4420-010",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4420,
+        "DESCRIPTION":"Maintenance Repairs and Supply LH",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4420-030",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4420,
+        "DESCRIPTION":"Rur Dev-Lake Hollow- -Maintenance Materials Ex- -",
+        "Balance":190.89,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-100-4420-000",
+        "FUND_CODE":"7-100",
+        "GL_CODE":4420,
+        "DESCRIPTION":"Maintenance Materials",
+        "Balance":22804.21,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-100-4430-030",
+        "FUND_CODE":"7-100",
+        "GL_CODE":4430,
+        "DESCRIPTION":"LH Homeowndership - Contract Costs",
+        "Balance":43894.41,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-190-4120-000",
+        "FUND_CODE":"7-190",
+        "GL_CODE":4120,
+        "DESCRIPTION":"RRP Employees Benefits",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"8-500-4420-000",
+        "FUND_CODE":"8-500",
+        "GL_CODE":4420,
+        "DESCRIPTION":"Materials",
+        "Balance":50870.17,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4270-010",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4270,
+        "DESCRIPTION":"NP - Office supplies\/Equipment",
+        "Balance":10315.61,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4410-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Maintenance Salary Expense",
+        "Balance":389074.49,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4420-030",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4420,
+        "DESCRIPTION":"NP-Maintenance & Repair Supplies",
+        "Balance":127297.59,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4430-030",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4430,
+        "DESCRIPTION":"NP - Maintenance & Repair - Contract Cost",
+        "Balance":30981.04,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-4410-000",
+        "FUND_CODE":"9-100",
+        "GL_CODE":4410,
+        "DESCRIPTION":"FHLB - Maintenance Salary Exp",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-4420-000",
+        "FUND_CODE":"9-100",
+        "GL_CODE":4420,
+        "DESCRIPTION":"FHLB Rehab Materials",
+        "Balance":359.04,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-200-4420-000",
+        "FUND_CODE":"9-200",
+        "GL_CODE":4420,
+        "DESCRIPTION":"FHLB NC Materials",
+        "Balance":1864.18,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-800-4420-000",
+        "FUND_CODE":"9-800",
+        "GL_CODE":4420,
+        "DESCRIPTION":"Supplies & Materials",
+        "Balance":7840.37,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-800-4430-030",
+        "FUND_CODE":"9-800",
+        "GL_CODE":4430,
+        "DESCRIPTION":"Contract Costs",
+        "Balance":0.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"R-DEV-4420-030",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4420,
+        "DESCRIPTION":"RD - Mantenance & Repair Supplies",
+        "Balance":35810.21,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"R-DEV-4430-030",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4430,
+        "DESCRIPTION":"RD - Maintenance & Repair - Contract Costs",
+        "Balance":15433.73,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"T-CRT-4430-030",
+        "FUND_CODE":"T-CRT",
+        "GL_CODE":4430,
+        "DESCRIPTION":"NP - Maintenance & Repair - Contract Costs",
+        "Balance":4360.07,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-930",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"16 DPA - Gwendoly Hill",
+        "Balance":500.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-930",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"17 DPA - Beatrice Biddell",
+        "Balance":500.0,
+        "Map_No":51792,
+        "Map Description":"Ordinary maintenance & operation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-220-4271-010",
+        "FUND_CODE":"0-220",
+        "GL_CODE":4271,
+        "DESCRIPTION":"Office Equipment",
+        "Balance":354.74,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4169-000",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4169,
+        "DESCRIPTION":"Bank Service Charge",
+        "Balance":77.6,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-HAF-4169-010",
+        "FUND_CODE":"0-HAF",
+        "GL_CODE":4169,
+        "DESCRIPTION":"HAF Bank Service Charge",
+        "Balance":32.8,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-100",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Mileage - HIP",
+        "Balance":94.59,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-165",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Office Supplies - HIP",
+        "Balance":2137.65,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-170",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Office Equipment - HIP",
+        "Balance":1546.48,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-175",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Advertising - HIP",
+        "Balance":1099.47,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-946",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Dwelling Structures - Charles Deegan",
+        "Balance":9719.99,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-947",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Dwelling Structures - Katie McKay",
+        "Balance":745.03,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-209-4410-950",
+        "FUND_CODE":"5-209",
+        "GL_CODE":4410,
+        "DESCRIPTION":"Dwelling Structures - T. St. John",
+        "Balance":0.0,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-888-4110-000",
+        "FUND_CODE":"5-888",
+        "GL_CODE":4110,
+        "DESCRIPTION":"ROSS - Salary TSA Coordinator",
+        "Balance":73696.19,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-888-4114-000",
+        "FUND_CODE":"5-888",
+        "GL_CODE":4114,
+        "DESCRIPTION":"ROSS - Fringe Benefits",
+        "Balance":7220.94,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-888-4115-000",
+        "FUND_CODE":"5-888",
+        "GL_CODE":4115,
+        "DESCRIPTION":"ROSS - Office Supplies",
+        "Balance":31.96,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-888-4121-000",
+        "FUND_CODE":"5-888",
+        "GL_CODE":4121,
+        "DESCRIPTION":"ROSS - Homebuyers Training",
+        "Balance":1410.64,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-888-4124-000",
+        "FUND_CODE":"5-888",
+        "GL_CODE":4124,
+        "DESCRIPTION":"ROSS - Mileage",
+        "Balance":96.88,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-888-4125-000",
+        "FUND_CODE":"5-888",
+        "GL_CODE":4125,
+        "DESCRIPTION":"ROSS - Advertising",
+        "Balance":968.43,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"5-ARP-4124-000",
+        "FUND_CODE":"5-ARP",
+        "GL_CODE":4124,
+        "DESCRIPTION":"HIP ARP Mileage Expense- -",
+        "Balance":75.0,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4169-010",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4169,
+        "DESCRIPTION":"LH - Bank Service Charges",
+        "Balance":38.6,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4195-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4195,
+        "DESCRIPTION":"Sundry LH",
+        "Balance":0.0,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4350-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4350,
+        "DESCRIPTION":"Rur Dev-Lake Hollow- - - -",
+        "Balance":2993.76,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4430-030",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4430,
+        "DESCRIPTION":"Rur Dev-Lake Hollow- - - -Contract Costs",
+        "Balance":3987.38,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-100-4195-000",
+        "FUND_CODE":"7-100",
+        "GL_CODE":4195,
+        "DESCRIPTION":"LH Homeownership Sundry",
+        "Balance":136203.29,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-210-4195-000",
+        "FUND_CODE":"7-210",
+        "GL_CODE":4195,
+        "DESCRIPTION":"RRP SUNDRY",
+        "Balance":0.0,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"8-500-4195-000",
+        "FUND_CODE":"8-500",
+        "GL_CODE":4195,
+        "DESCRIPTION":"SWO Prg Support - Sundry",
+        "Balance":345727.35,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"8-500-4430-030",
+        "FUND_CODE":"8-500",
+        "GL_CODE":4430,
+        "DESCRIPTION":"New Construction - Contract Cost",
+        "Balance":-9976.03,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4160-010",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4160,
+        "DESCRIPTION":"NP - Management Fee",
+        "Balance":5000.0,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-000-4195-000",
+        "FUND_CODE":"9-000",
+        "GL_CODE":4195,
+        "DESCRIPTION":"NP - Sundry",
+        "Balance":81859.99,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-4160-010",
+        "FUND_CODE":"9-100",
+        "GL_CODE":4160,
+        "DESCRIPTION":"FHLB Rehab Construction Mgment. Fees",
+        "Balance":0.0,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-100-4180-010",
+        "FUND_CODE":"9-100",
+        "GL_CODE":4180,
+        "DESCRIPTION":"FHLB Rehab Contractor Costs",
+        "Balance":0.0,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-200-4160-010",
+        "FUND_CODE":"9-200",
+        "GL_CODE":4160,
+        "DESCRIPTION":"FHLB NC Construction Mgment. Fees",
+        "Balance":13750.0,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-200-4180-010",
+        "FUND_CODE":"9-200",
+        "GL_CODE":4180,
+        "DESCRIPTION":"FHLB NC Contractor Fees",
+        "Balance":170417.68,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-200-4195-000",
+        "FUND_CODE":"9-200",
+        "GL_CODE":4195,
+        "DESCRIPTION":"FHLB New Const. Sundry",
+        "Balance":28791.21,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-800-4140-000",
+        "FUND_CODE":"9-800",
+        "GL_CODE":4140,
+        "DESCRIPTION":"HHG - Travel\/Mileage",
+        "Balance":248.63,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"9-800-4195-000",
+        "FUND_CODE":"9-800",
+        "GL_CODE":4195,
+        "DESCRIPTION":"Sundry - HHG",
+        "Balance":9136.1,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"R-DEV-4169-010",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4169,
+        "DESCRIPTION":"RD - Bank Service Charges",
+        "Balance":200.0,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"R-DEV-4195-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4195,
+        "DESCRIPTION":"RD - Sundry",
+        "Balance":4343.36,
+        "Map_No":51800,
+        "Map Description":"Project Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-000-4580-000",
+        "FUND_CODE":"0-000",
+        "GL_CODE":4580,
+        "DESCRIPTION":"Interest expenses (line of credit)",
+        "Balance":0.0,
+        "Map_No":61240,
+        "Map Description":"Interest expense",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0-000-4580-001",
+        "FUND_CODE":"0-000",
+        "GL_CODE":4580,
+        "DESCRIPTION":"Interest and surcharges on Admin loan",
+        "Balance":23906.23,
+        "Map_No":61240,
+        "Map Description":"Interest expense",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"4-000-4580-000",
+        "FUND_CODE":"4-000",
+        "GL_CODE":4580,
+        "DESCRIPTION":"Interest & Surcharges on USDA Loan",
+        "Balance":11402.02,
+        "Map_No":61240,
+        "Map Description":"Interest expense",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"6-000-4580-000",
+        "FUND_CODE":"6-000",
+        "GL_CODE":4580,
+        "DESCRIPTION":"Interest & Surcharges on USDA Loan - LT",
+        "Balance":16860.02,
+        "Map_No":61240,
+        "Map Description":"Interest expense",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4580-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4580,
+        "DESCRIPTION":"Interest & Surcharges on USDA Loan LH",
+        "Balance":19561.47,
+        "Map_No":61240,
+        "Map Description":"Interest expense",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-000-4581-000",
+        "FUND_CODE":"7-000",
+        "GL_CODE":4581,
+        "DESCRIPTION":"Interest expense - subsidy",
+        "Balance":15106.77,
+        "Map_No":61240,
+        "Map Description":"Interest expense",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"7-100-4580-000",
+        "FUND_CODE":"7-100",
+        "GL_CODE":4580,
+        "DESCRIPTION":"Interest Expense - LHH",
+        "Balance":150970.36,
+        "Map_No":61240,
+        "Map Description":"Interest expense",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"8-000-4580-000",
+        "FUND_CODE":"8-000",
+        "GL_CODE":4580,
+        "DESCRIPTION":"Interest & Surcharges on USDA Loan BH",
+        "Balance":17277.7,
+        "Map_No":61240,
+        "Map Description":"Interest expense",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"R-DEV-4580-000",
+        "FUND_CODE":"R-DEV",
+        "GL_CODE":4580,
+        "DESCRIPTION":"RD - USDA Loan Interest & Surcharge",
+        "Balance":45609.6,
+        "Map_No":61240,
+        "Map Description":"Interest expense",
+        "TYPE":"Expenses"
+    }
+]

@@ -1,0 +1,86 @@
+{
+  "card_id": "test1111_20260518",
+  "year": "2023",
+  "auditee_name": null,
+  "compliance_year": "2023",
+  "risk_level": "Low",
+  "validation_passed": false,
+  "validation_issues": [],
+  "cash_receipt_time_seconds": 12.79778242111206,
+  "steps": {
+    "load_documents": {
+      "status": "completed",
+      "started_at": "",
+      "finished_at": "2026-06-12T15:21:36",
+      "summary": "Pre-loaded from server pkl files",
+      "error": ""
+    },
+    "extract_tables": {
+      "status": "completed",
+      "started_at": "",
+      "finished_at": "2026-06-12T15:21:36",
+      "summary": "SEFA=62, TB=1017, GL=28016",
+      "error": ""
+    },
+    "validate_totals": {
+      "status": "skipped",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "Not part of this plan.",
+      "error": ""
+    },
+    "query_erp": {
+      "status": "completed",
+      "started_at": "2026-06-12T15:21:42",
+      "finished_at": "2026-06-12T15:21:46",
+      "summary": "TB=1, GL=592, unique GL codes=1",
+      "error": ""
+    },
+    "compare_values": {
+      "status": "completed",
+      "started_at": "2026-06-12T15:21:46",
+      "finished_at": "2026-06-12T15:21:59",
+      "summary": "GR/DR rows=1, cash-receipt funds=1, time=12.8s",
+      "error": ""
+    },
+    "generate_report": {
+      "status": "skipped",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "Not part of this plan.",
+      "error": ""
+    },
+    "query_previous_results": {
+      "status": "skipped",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "Not part of this plan.",
+      "error": ""
+    },
+    "assess_major_programs": {
+      "status": "skipped",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "Not part of this plan.",
+      "error": ""
+    },
+    "save_audit_trail": {
+      "status": "running",
+      "started_at": "2026-06-12T15:21:59",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    },
+    "return_result": {
+      "status": "pending",
+      "started_at": "",
+      "finished_at": "",
+      "summary": "",
+      "error": ""
+    }
+  },
+  "llm_analysis": {
+    "fund_classification": "```json\n{\n  \"federal\": [],\n  \"non_federal\": [],\n  \"uncertain\": [\"197\"]\n}\n```"
+  },
+  "report_path": ""
+}

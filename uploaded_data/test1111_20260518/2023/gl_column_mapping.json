@@ -1,0 +1,20 @@
+{
+  "mapping": {
+    "AMOUNT": "Net Amount",
+    "CREDIT": "Credit",
+    "DATE": "PostTo",
+    "DEBIT": "Debit",
+    "FUND_CODE": "Fund Code",
+    "GL_CODE": "GL Code",
+    "GL_DESCRIPTION": "GL Title"
+  },
+  "rename_applied": {
+    "Net Amount": "AMOUNT",
+    "Credit": "CREDIT",
+    "PostTo": "DATE",
+    "Debit": "DEBIT",
+    "Fund Code": "FUND_CODE",
+    "GL Code": "GL_CODE",
+    "GL Title": "GL_DESCRIPTION"
+  }
+}

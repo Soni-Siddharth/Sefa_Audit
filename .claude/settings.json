@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ':*)",
+      "Bash(python -c \"import json; data=json.load\\(open\\('d:/CODE/Sefa-Audit_new/uploaded_data/plumas_test_20260401/2023/cash_receipt_cache.json'\\)\\); keys=list\\(data.keys\\(\\)\\)[:3]; print\\(keys\\); first_key=keys[0]; print\\(json.dumps\\(data[first_key], indent=2\\)[:1000]\\)\")"
+    ]
+  }
+}

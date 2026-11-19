@@ -1,0 +1,1522 @@
+[
+    {
+        "STRING":"0000-1001",
+        "FUND_CODE":"0000",
+        "GL_CODE":1001,
+        "DESCRIPTION":" Chase Bank",
+        "Amount":2948477.7599999998,
+        "Map_No":10000,
+        "MAP DESCRIPTION":"Cash and Cash Equivalents",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1072",
+        "FUND_CODE":"0000",
+        "GL_CODE":1072,
+        "DESCRIPTION":" Bill.com Money Out Clearing",
+        "Amount":0.0,
+        "Map_No":10000,
+        "MAP DESCRIPTION":"Cash and Cash Equivalents",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1005",
+        "FUND_CODE":"0000",
+        "GL_CODE":1005,
+        "DESCRIPTION":" PayPal",
+        "Amount":1644.0,
+        "Map_No":10000,
+        "MAP DESCRIPTION":"Cash and Cash Equivalents",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1010",
+        "FUND_CODE":"0000",
+        "GL_CODE":1010,
+        "DESCRIPTION":" Petty Cash",
+        "Amount":182.12,
+        "Map_No":10000,
+        "MAP DESCRIPTION":"Cash and Cash Equivalents",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1012",
+        "FUND_CODE":"0000",
+        "GL_CODE":1012,
+        "DESCRIPTION":" Petty Cash for Refugees",
+        "Amount":845.0,
+        "Map_No":10000,
+        "MAP DESCRIPTION":"Cash and Cash Equivalents",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1100",
+        "FUND_CODE":"0000",
+        "GL_CODE":1100,
+        "DESCRIPTION":" Accounts Receivable",
+        "Amount":1306444.0600000001,
+        "Map_No":12100,
+        "MAP DESCRIPTION":"Accounts Receivable",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1102",
+        "FUND_CODE":"0000",
+        "GL_CODE":1102,
+        "DESCRIPTION":" Pledges Receivable",
+        "Amount":230083.86,
+        "Map_No":12500,
+        "MAP DESCRIPTION":"Pledges Receivable",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1103",
+        "FUND_CODE":"0000",
+        "GL_CODE":1103,
+        "DESCRIPTION":" Allowance on Pledges Receivable",
+        "Amount":-633.5,
+        "Map_No":12500,
+        "MAP DESCRIPTION":"Pledges Receivable",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1902",
+        "FUND_CODE":"0000",
+        "GL_CODE":1902,
+        "DESCRIPTION":" Right of Use Assets Accumulated",
+        "Amount":-205183.0,
+        "Map_No":16000,
+        "MAP DESCRIPTION":"Right of Use Assets",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1901",
+        "FUND_CODE":"0000",
+        "GL_CODE":1901,
+        "DESCRIPTION":" Right of Use Asset",
+        "Amount":761747.0,
+        "Map_No":16000,
+        "MAP DESCRIPTION":"Right of Use Assets",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1390",
+        "FUND_CODE":"0000",
+        "GL_CODE":1390,
+        "DESCRIPTION":" Due to\/from Center fo Aging",
+        "Amount":43946.75,
+        "Map_No":16500,
+        "MAP DESCRIPTION":"Due to\/from",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1260",
+        "FUND_CODE":"0000",
+        "GL_CODE":1260,
+        "DESCRIPTION":" Grant Rev Not Billed",
+        "Amount":42886.29,
+        "Map_No":12200,
+        "MAP DESCRIPTION":"Grants Receivable",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1280",
+        "FUND_CODE":"0000",
+        "GL_CODE":1280,
+        "DESCRIPTION":" Benefits Receivable",
+        "Amount":0.0,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1262",
+        "FUND_CODE":"0000",
+        "GL_CODE":1262,
+        "DESCRIPTION":" Deposits",
+        "Amount":29174.76,
+        "Map_No":12800,
+        "MAP DESCRIPTION":"Deposit",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1405",
+        "FUND_CODE":"0000",
+        "GL_CODE":1405,
+        "DESCRIPTION":" Raymond James",
+        "Amount":0.0,
+        "Map_No":11000,
+        "MAP DESCRIPTION":"Investment",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1402",
+        "FUND_CODE":"0000",
+        "GL_CODE":1402,
+        "DESCRIPTION":" RBC- Endowment",
+        "Amount":550116.5699999999,
+        "Map_No":11000,
+        "MAP DESCRIPTION":"Investment",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1404",
+        "FUND_CODE":"0000",
+        "GL_CODE":1404,
+        "DESCRIPTION":" RBC",
+        "Amount":295824.22,
+        "Map_No":11000,
+        "MAP DESCRIPTION":"Investment",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1406",
+        "FUND_CODE":"0000",
+        "GL_CODE":1406,
+        "DESCRIPTION":" JSV Investment",
+        "Amount":192491.67,
+        "Map_No":11000,
+        "MAP DESCRIPTION":"Investment",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1202",
+        "FUND_CODE":"0000",
+        "GL_CODE":1202,
+        "DESCRIPTION":" Inventory - Gift Cards",
+        "Amount":3826.0,
+        "Map_No":13000,
+        "MAP DESCRIPTION":"Inventory",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1250",
+        "FUND_CODE":"0000",
+        "GL_CODE":1250,
+        "DESCRIPTION":" Prepaid Expenses",
+        "Amount":109329.0,
+        "Map_No":14000,
+        "MAP DESCRIPTION":"Prepaid Expenses",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1499",
+        "FUND_CODE":"0000",
+        "GL_CODE":1499,
+        "DESCRIPTION":" Undeposited Funds",
+        "Amount":0.0,
+        "Map_No":14500,
+        "MAP DESCRIPTION":"Other Current Asset",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1520",
+        "FUND_CODE":"0000",
+        "GL_CODE":1520,
+        "DESCRIPTION":" Accumulated Depreciation",
+        "Amount":0.0,
+        "Map_No":15500,
+        "MAP DESCRIPTION":"Accumulated Depreciation",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-1502",
+        "FUND_CODE":"0000",
+        "GL_CODE":1502,
+        "DESCRIPTION":" Equipment",
+        "Amount":0.0,
+        "Map_No":15000,
+        "MAP DESCRIPTION":"Property & Equipment",
+        "TYPE":"Asset"
+    },
+    {
+        "STRING":"0000-2000",
+        "FUND_CODE":"0000",
+        "GL_CODE":2000,
+        "DESCRIPTION":" Accounts Payable",
+        "Amount":-848053.16,
+        "Map_No":21000,
+        "MAP DESCRIPTION":"Accounts Payable",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2010",
+        "FUND_CODE":"0000",
+        "GL_CODE":2010,
+        "DESCRIPTION":" Divvy - Credit Card",
+        "Amount":-21.13,
+        "Map_No":24000,
+        "MAP DESCRIPTION":"Other Current Liability",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2100",
+        "FUND_CODE":"0000",
+        "GL_CODE":2100,
+        "DESCRIPTION":" Payroll Liabilities",
+        "Amount":0.0,
+        "Map_No":22200,
+        "MAP DESCRIPTION":"Payroll Liabilities",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2134",
+        "FUND_CODE":"0000",
+        "GL_CODE":2134,
+        "DESCRIPTION":" Workers Comp Liability",
+        "Amount":-1310.25,
+        "Map_No":22200,
+        "MAP DESCRIPTION":"Payroll Liabilities",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2132",
+        "FUND_CODE":"0000",
+        "GL_CODE":2132,
+        "DESCRIPTION":" State Withholding",
+        "Amount":0.0,
+        "Map_No":22200,
+        "MAP DESCRIPTION":"Payroll Liabilities",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2133",
+        "FUND_CODE":"0000",
+        "GL_CODE":2133,
+        "DESCRIPTION":" Federal Withholding",
+        "Amount":0.0,
+        "Map_No":22200,
+        "MAP DESCRIPTION":"Payroll Liabilities",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2131",
+        "FUND_CODE":"0000",
+        "GL_CODE":2131,
+        "DESCRIPTION":" SUI",
+        "Amount":0.0,
+        "Map_No":22200,
+        "MAP DESCRIPTION":"Payroll Liabilities",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2157",
+        "FUND_CODE":"0000",
+        "GL_CODE":2157,
+        "DESCRIPTION":" 401B \/ FLAP 'ER liability",
+        "Amount":-5697.34,
+        "Map_No":22000,
+        "MAP DESCRIPTION":"Accrued Expenses",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2154",
+        "FUND_CODE":"0000",
+        "GL_CODE":2154,
+        "DESCRIPTION":" Garnishments",
+        "Amount":0.0,
+        "Map_No":22200,
+        "MAP DESCRIPTION":"Payroll Liabilities",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2158",
+        "FUND_CODE":"0000",
+        "GL_CODE":2158,
+        "DESCRIPTION":" 403B EE Liability",
+        "Amount":-7246.17,
+        "Map_No":22000,
+        "MAP DESCRIPTION":"Accrued Expenses",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2161",
+        "FUND_CODE":"0000",
+        "GL_CODE":2161,
+        "DESCRIPTION":" Medical Benefits Payable",
+        "Amount":-2712.71,
+        "Map_No":51500,
+        "MAP DESCRIPTION":"Payroll Taxes",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2163",
+        "FUND_CODE":"0000",
+        "GL_CODE":2163,
+        "DESCRIPTION":" Dental Benefits Payable",
+        "Amount":34.86,
+        "Map_No":51500,
+        "MAP DESCRIPTION":"Payroll Taxes",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2162",
+        "FUND_CODE":"0000",
+        "GL_CODE":2162,
+        "DESCRIPTION":" Vision Benefits Payable",
+        "Amount":3.76,
+        "Map_No":51500,
+        "MAP DESCRIPTION":"Payroll Taxes",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2164",
+        "FUND_CODE":"0000",
+        "GL_CODE":2164,
+        "DESCRIPTION":" Life INS Payable",
+        "Amount":7.72,
+        "Map_No":51500,
+        "MAP DESCRIPTION":"Payroll Taxes",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2166",
+        "FUND_CODE":"0000",
+        "GL_CODE":2166,
+        "DESCRIPTION":" FSA Payble",
+        "Amount":0.0,
+        "Map_No":22200,
+        "MAP DESCRIPTION":"Payroll Liabilities",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2101",
+        "FUND_CODE":"0000",
+        "GL_CODE":2101,
+        "DESCRIPTION":" Accrued Payroll",
+        "Amount":-121264.81,
+        "Map_No":22000,
+        "MAP DESCRIPTION":"Accrued Expenses",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2130",
+        "FUND_CODE":"0000",
+        "GL_CODE":2130,
+        "DESCRIPTION":" Payroll Tax Liabilities",
+        "Amount":-51154.91,
+        "Map_No":22200,
+        "MAP DESCRIPTION":"Payroll Liabilities",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2200",
+        "FUND_CODE":"0000",
+        "GL_CODE":2200,
+        "DESCRIPTION":" Accrued Expenses",
+        "Amount":0.0,
+        "Map_No":22000,
+        "MAP DESCRIPTION":"Accrued Expenses",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2205",
+        "FUND_CODE":"0000",
+        "GL_CODE":2205,
+        "DESCRIPTION":" Accrued Vacation",
+        "Amount":-159771.05,
+        "Map_No":22500,
+        "MAP DESCRIPTION":"Accrued Compensation",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2210",
+        "FUND_CODE":"0000",
+        "GL_CODE":2210,
+        "DESCRIPTION":" Deferred Revenue",
+        "Amount":-2057911.8700000001,
+        "Map_No":24000,
+        "MAP DESCRIPTION":"Deferred Revenue",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-2701",
+        "FUND_CODE":"0000",
+        "GL_CODE":2701,
+        "DESCRIPTION":" Lease Liability Long term",
+        "Amount":-559692.0,
+        "Map_No":25000,
+        "MAP DESCRIPTION":"Lease liabilitiy Long term",
+        "TYPE":"Liability"
+    },
+    {
+        "STRING":"0000-3005",
+        "FUND_CODE":"0000",
+        "GL_CODE":3005,
+        "DESCRIPTION":" Net Assets With Restrictions",
+        "Amount":-1648843.77,
+        "Map_No":31000,
+        "MAP DESCRIPTION":"Purpose and time restrictions",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0000-3010",
+        "FUND_CODE":"0000",
+        "GL_CODE":3010,
+        "DESCRIPTION":" Net Assets Without Restrictions",
+        "Amount":-734970.09,
+        "Map_No":32000,
+        "MAP DESCRIPTION":"Without Donor Restrictions",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0000-3015",
+        "FUND_CODE":"0000",
+        "GL_CODE":3015,
+        "DESCRIPTION":" Net Asset Allocation",
+        "Amount":-56299.82,
+        "Map_No":32000,
+        "MAP DESCRIPTION":"Without Donor Restrictions",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0000-3000",
+        "FUND_CODE":"0000",
+        "GL_CODE":3000,
+        "DESCRIPTION":" Opening Bal Equity",
+        "Amount":0.0,
+        "Map_No":31500,
+        "MAP DESCRIPTION":"Opening Bal Equity",
+        "TYPE":"Equity"
+    },
+    {
+        "STRING":"0000-4601",
+        "FUND_CODE":"0000",
+        "GL_CODE":4601,
+        "DESCRIPTION":" Other Income Other",
+        "Amount":-335.0,
+        "Map_No":46500,
+        "MAP DESCRIPTION":"Other Income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4000",
+        "FUND_CODE":"0000",
+        "GL_CODE":4000,
+        "DESCRIPTION":" Contracts",
+        "Amount":-389.66,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4421",
+        "FUND_CODE":"0000",
+        "GL_CODE":"4421",
+        "DESCRIPTION":"4421 UNSP",
+        "Amount":-42886.29,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4422",
+        "FUND_CODE":"0000",
+        "GL_CODE":4422,
+        "DESCRIPTION":" 4422 ANSP",
+        "Amount":-87048.16,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4510",
+        "FUND_CODE":"0000",
+        "GL_CODE":4510,
+        "DESCRIPTION":" ALAMEDA EF",
+        "Amount":-171800.0,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4031",
+        "FUND_CODE":"0000",
+        "GL_CODE":4031,
+        "DESCRIPTION":" Claim Conference - WF SO64",
+        "Amount":-30000.0,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4034",
+        "FUND_CODE":"0000",
+        "GL_CODE":4034,
+        "DESCRIPTION":" Claims Conference - GG",
+        "Amount":-6884694.7199999997,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4026",
+        "FUND_CODE":"0000",
+        "GL_CODE":4026,
+        "DESCRIPTION":" Health Navigator - RHPP",
+        "Amount":-90622.16,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4002",
+        "FUND_CODE":"0000",
+        "GL_CODE":4002,
+        "DESCRIPTION":" County of Santa Clara",
+        "Amount":-1360244.28,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4004",
+        "FUND_CODE":"0000",
+        "GL_CODE":4004,
+        "DESCRIPTION":" CA AIRS",
+        "Amount":-84489.93,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4006",
+        "FUND_CODE":"0000",
+        "GL_CODE":4006,
+        "DESCRIPTION":" CA ACS",
+        "Amount":-55950.56,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4020",
+        "FUND_CODE":"0000",
+        "GL_CODE":4020,
+        "DESCRIPTION":" Hias - PC grant",
+        "Amount":-436821.8,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4024",
+        "FUND_CODE":"0000",
+        "GL_CODE":4024,
+        "DESCRIPTION":" HIAS (R&P)",
+        "Amount":-631556.91,
+        "Map_No":41000,
+        "MAP DESCRIPTION":"Contract and awards",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4300",
+        "FUND_CODE":"0000",
+        "GL_CODE":4300,
+        "DESCRIPTION":" Donations & Fundraising",
+        "Amount":-1157.45,
+        "Map_No":43000,
+        "MAP DESCRIPTION":"Donations",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4315",
+        "FUND_CODE":"0000",
+        "GL_CODE":4315,
+        "DESCRIPTION":" Donations & Fundraising - Other",
+        "Amount":-227835.42,
+        "Map_No":43000,
+        "MAP DESCRIPTION":"Donations",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4310",
+        "FUND_CODE":"0000",
+        "GL_CODE":4310,
+        "DESCRIPTION":" Endowment Donation",
+        "Amount":-6353.51,
+        "Map_No":43000,
+        "MAP DESCRIPTION":"Donations",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4302",
+        "FUND_CODE":"0000",
+        "GL_CODE":4302,
+        "DESCRIPTION":" Services Where Most Needed",
+        "Amount":-653069.05,
+        "Map_No":43000,
+        "MAP DESCRIPTION":"Donations",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4390",
+        "FUND_CODE":"0000",
+        "GL_CODE":4390,
+        "DESCRIPTION":" In-Kind Donations",
+        "Amount":-32815.0,
+        "Map_No":43500,
+        "MAP DESCRIPTION":"In-Kind Donations",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4304",
+        "FUND_CODE":"0000",
+        "GL_CODE":4304,
+        "DESCRIPTION":" Tributes and Donations",
+        "Amount":-329778.83,
+        "Map_No":43000,
+        "MAP DESCRIPTION":"Donations",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4402",
+        "FUND_CODE":"0000",
+        "GL_CODE":4402,
+        "DESCRIPTION":" Good Day JFS",
+        "Amount":-430676.63,
+        "Map_No":44000,
+        "MAP DESCRIPTION":"Special Events",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4405",
+        "FUND_CODE":"0000",
+        "GL_CODE":4405,
+        "DESCRIPTION":" Event Expenses",
+        "Amount":55821.57,
+        "Map_No":44000,
+        "MAP DESCRIPTION":"Special Events",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4110",
+        "FUND_CODE":"0000",
+        "GL_CODE":4110,
+        "DESCRIPTION":" Grants",
+        "Amount":-75000.0,
+        "Map_No":42000,
+        "MAP DESCRIPTION":"Grants",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4102",
+        "FUND_CODE":"0000",
+        "GL_CODE":4102,
+        "DESCRIPTION":" CAL AIM --Services",
+        "Amount":-395576.97,
+        "Map_No":45000,
+        "MAP DESCRIPTION":"Program Fees",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4200",
+        "FUND_CODE":"0000",
+        "GL_CODE":4200,
+        "DESCRIPTION":" Homecare Services",
+        "Amount":-160993.53,
+        "Map_No":42000,
+        "MAP DESCRIPTION":"Grants",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4104",
+        "FUND_CODE":"0000",
+        "GL_CODE":4104,
+        "DESCRIPTION":" CAL AIM IPP",
+        "Amount":-434697.0,
+        "Map_No":42000,
+        "MAP DESCRIPTION":"Grants",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4130",
+        "FUND_CODE":"0000",
+        "GL_CODE":4130,
+        "DESCRIPTION":" Project NOAH",
+        "Amount":-6155.0,
+        "Map_No":43000,
+        "MAP DESCRIPTION":"Donations",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4133",
+        "FUND_CODE":"0000",
+        "GL_CODE":4133,
+        "DESCRIPTION":" Koret Program",
+        "Amount":-25000.0,
+        "Map_No":42000,
+        "MAP DESCRIPTION":"Grants",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4132",
+        "FUND_CODE":"0000",
+        "GL_CODE":"4132",
+        "DESCRIPTION":"Backpack Drive",
+        "Amount":-2507.75,
+        "Map_No":43000,
+        "MAP DESCRIPTION":"Donations",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4134",
+        "FUND_CODE":"0000",
+        "GL_CODE":4134,
+        "DESCRIPTION":" Embrace a Family",
+        "Amount":-27206.49,
+        "Map_No":42000,
+        "MAP DESCRIPTION":"Grants",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4135",
+        "FUND_CODE":"0000",
+        "GL_CODE":4135,
+        "DESCRIPTION":" Emergency Food Fund",
+        "Amount":-115000.0,
+        "Map_No":42000,
+        "MAP DESCRIPTION":"Grants",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4136",
+        "FUND_CODE":"0000",
+        "GL_CODE":4136,
+        "DESCRIPTION":" Project NOAH General",
+        "Amount":-20000.0,
+        "Map_No":42000,
+        "MAP DESCRIPTION":"Grants",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4120",
+        "FUND_CODE":"0000",
+        "GL_CODE":4120,
+        "DESCRIPTION":" Chai House Income",
+        "Amount":-300000.0,
+        "Map_No":42000,
+        "MAP DESCRIPTION":"Grants",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4156",
+        "FUND_CODE":"0000",
+        "GL_CODE":4156,
+        "DESCRIPTION":" Other foundations",
+        "Amount":-18672.95,
+        "Map_No":42000,
+        "MAP DESCRIPTION":"Grants",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4600",
+        "FUND_CODE":"0000",
+        "GL_CODE":4600,
+        "DESCRIPTION":" Investment Income",
+        "Amount":-128498.38,
+        "Map_No":46000,
+        "MAP DESCRIPTION":"Investment income",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-4999",
+        "FUND_CODE":"0000",
+        "GL_CODE":4999,
+        "DESCRIPTION":" Use of Restricted Funds",
+        "Amount":-2041147.25,
+        "Map_No":47000,
+        "MAP DESCRIPTION":"Use of Restricted Funds",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-6411",
+        "FUND_CODE":"0000",
+        "GL_CODE":6411,
+        "DESCRIPTION":" Bad Debts Expense",
+        "Amount":108848.4,
+        "Map_No":57000,
+        "MAP DESCRIPTION":"Bad Debts Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6410",
+        "FUND_CODE":"0000",
+        "GL_CODE":6410,
+        "DESCRIPTION":" In-kind donation Expense",
+        "Amount":32815.0,
+        "Map_No":55700,
+        "MAP DESCRIPTION":"Development Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6602",
+        "FUND_CODE":"0000",
+        "GL_CODE":6602,
+        "DESCRIPTION":" Advertising",
+        "Amount":17387.51,
+        "Map_No":53500,
+        "MAP DESCRIPTION":"Advertising",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6604",
+        "FUND_CODE":"0000",
+        "GL_CODE":6604,
+        "DESCRIPTION":" Bank and Credit Card Charge",
+        "Amount":5336.39,
+        "Map_No":54000,
+        "MAP DESCRIPTION":"Office Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6606",
+        "FUND_CODE":"0000",
+        "GL_CODE":6606,
+        "DESCRIPTION":" Conference and Meetings",
+        "Amount":38193.74,
+        "Map_No":54500,
+        "MAP DESCRIPTION":"Conference and Meetings",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6630",
+        "FUND_CODE":"0000",
+        "GL_CODE":6630,
+        "DESCRIPTION":" Office Expenses",
+        "Amount":128958.03,
+        "Map_No":54000,
+        "MAP DESCRIPTION":"Office Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6634",
+        "FUND_CODE":"0000",
+        "GL_CODE":6634,
+        "DESCRIPTION":" Printing and Publication",
+        "Amount":195.0,
+        "Map_No":54000,
+        "MAP DESCRIPTION":"Office Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6632",
+        "FUND_CODE":"0000",
+        "GL_CODE":6632,
+        "DESCRIPTION":" Postage",
+        "Amount":4790.08,
+        "Map_No":54000,
+        "MAP DESCRIPTION":"Office Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6631",
+        "FUND_CODE":"0000",
+        "GL_CODE":6631,
+        "DESCRIPTION":" Dues and Subscriptions",
+        "Amount":87696.75,
+        "Map_No":54000,
+        "MAP DESCRIPTION":"Office Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6809",
+        "FUND_CODE":"0000",
+        "GL_CODE":6809,
+        "DESCRIPTION":" Professional Services - Other",
+        "Amount":44149.73,
+        "Map_No":53000,
+        "MAP DESCRIPTION":"Professional Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6804",
+        "FUND_CODE":"0000",
+        "GL_CODE":6804,
+        "DESCRIPTION":" HR",
+        "Amount":143634.2,
+        "Map_No":53000,
+        "MAP DESCRIPTION":"Professional Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6802",
+        "FUND_CODE":"0000",
+        "GL_CODE":6802,
+        "DESCRIPTION":" Other Services",
+        "Amount":67407.38,
+        "Map_No":53000,
+        "MAP DESCRIPTION":"Professional Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6808",
+        "FUND_CODE":"0000",
+        "GL_CODE":6808,
+        "DESCRIPTION":" Legal",
+        "Amount":11943.75,
+        "Map_No":53000,
+        "MAP DESCRIPTION":"Professional Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6806",
+        "FUND_CODE":"0000",
+        "GL_CODE":6806,
+        "DESCRIPTION":" Accounting",
+        "Amount":418814.28,
+        "Map_No":53000,
+        "MAP DESCRIPTION":"Professional Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6636",
+        "FUND_CODE":"0000",
+        "GL_CODE":6636,
+        "DESCRIPTION":" Travel",
+        "Amount":24211.73,
+        "Map_No":54500,
+        "MAP DESCRIPTION":"Conference and Meetings",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6640",
+        "FUND_CODE":"0000",
+        "GL_CODE":6640,
+        "DESCRIPTION":" Volunteer Expense",
+        "Amount":2220.26,
+        "Map_No":54000,
+        "MAP DESCRIPTION":"Office Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6514",
+        "FUND_CODE":"0000",
+        "GL_CODE":6514,
+        "DESCRIPTION":" Security",
+        "Amount":76701.71,
+        "Map_No":55600,
+        "MAP DESCRIPTION":"Security Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6590",
+        "FUND_CODE":"0000",
+        "GL_CODE":6590,
+        "DESCRIPTION":" Depreciation Expense",
+        "Amount":6439.01,
+        "Map_No":56000,
+        "MAP DESCRIPTION":"Depreciation",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6502",
+        "FUND_CODE":"0000",
+        "GL_CODE":6502,
+        "DESCRIPTION":" Property Tax",
+        "Amount":401.69,
+        "Map_No":54000,
+        "MAP DESCRIPTION":"Office Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6504",
+        "FUND_CODE":"0000",
+        "GL_CODE":6504,
+        "DESCRIPTION":" Storage - Admin",
+        "Amount":6678.18,
+        "Map_No":54000,
+        "MAP DESCRIPTION":"Office Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6506",
+        "FUND_CODE":"0000",
+        "GL_CODE":6506,
+        "DESCRIPTION":" Repairs & Maint",
+        "Amount":7574.96,
+        "Map_No":54000,
+        "MAP DESCRIPTION":"Office Expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6508",
+        "FUND_CODE":"0000",
+        "GL_CODE":6508,
+        "DESCRIPTION":" Property Insurance",
+        "Amount":28793.94,
+        "Map_No":56500,
+        "MAP DESCRIPTION":"Insurance",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6510",
+        "FUND_CODE":"0000",
+        "GL_CODE":6510,
+        "DESCRIPTION":" IT\/Internet Service",
+        "Amount":150082.82,
+        "Map_No":55000,
+        "MAP DESCRIPTION":"IT Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6512",
+        "FUND_CODE":"0000",
+        "GL_CODE":6512,
+        "DESCRIPTION":" Occupancy",
+        "Amount":309064.37,
+        "Map_No":55500,
+        "MAP DESCRIPTION":"Occupancy",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6110",
+        "FUND_CODE":"0000",
+        "GL_CODE":6110,
+        "DESCRIPTION":" Indirect Fringe Benefits",
+        "Amount":-5824.65,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6024",
+        "FUND_CODE":"0000",
+        "GL_CODE":6024,
+        "DESCRIPTION":" Indirect Cell Phone Reimb",
+        "Amount":673.5,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6120",
+        "FUND_CODE":"0000",
+        "GL_CODE":6120,
+        "DESCRIPTION":" Indirect - Severance",
+        "Amount":31250.0,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6118",
+        "FUND_CODE":"0000",
+        "GL_CODE":6118,
+        "DESCRIPTION":" Indirect - Retirement Benefits",
+        "Amount":10584.05,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6119",
+        "FUND_CODE":"0000",
+        "GL_CODE":6119,
+        "DESCRIPTION":" Indirect - Retirement Pension",
+        "Amount":10998.45,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6117",
+        "FUND_CODE":"0000",
+        "GL_CODE":6117,
+        "DESCRIPTION":" Indirect - Benefits Insurance",
+        "Amount":92480.63,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6116",
+        "FUND_CODE":"0000",
+        "GL_CODE":6116,
+        "DESCRIPTION":" Indirect - Workers Comp Ins",
+        "Amount":14207.24,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6115",
+        "FUND_CODE":"0000",
+        "GL_CODE":6115,
+        "DESCRIPTION":" Indirect - Payroll Taxes",
+        "Amount":83756.66,
+        "Map_No":51500,
+        "MAP DESCRIPTION":"Payroll Taxes",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6122",
+        "FUND_CODE":"0000",
+        "GL_CODE":6122,
+        "DESCRIPTION":" Indirect - Bonus",
+        "Amount":4000.0,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6011",
+        "FUND_CODE":"0000",
+        "GL_CODE":6011,
+        "DESCRIPTION":" Indirect Wages",
+        "Amount":-23298.62,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6023",
+        "FUND_CODE":"0000",
+        "GL_CODE":6023,
+        "DESCRIPTION":" Indirect - Sick - Used",
+        "Amount":12940.19,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6022",
+        "FUND_CODE":"0000",
+        "GL_CODE":6022,
+        "DESCRIPTION":" Indirect - Holiday",
+        "Amount":48574.14,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6021",
+        "FUND_CODE":"0000",
+        "GL_CODE":6021,
+        "DESCRIPTION":" Indirect - Vacation Accrual",
+        "Amount":38166.88,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6016",
+        "FUND_CODE":"0000",
+        "GL_CODE":6016,
+        "DESCRIPTION":" Indirect - Overtime",
+        "Amount":442.19,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6015",
+        "FUND_CODE":"0000",
+        "GL_CODE":6015,
+        "DESCRIPTION":" Indirect Labor",
+        "Amount":826392.48,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6130",
+        "FUND_CODE":"0000",
+        "GL_CODE":6130,
+        "DESCRIPTION":" Payroll Processing Fees",
+        "Amount":13378.12,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-6135",
+        "FUND_CODE":"0000",
+        "GL_CODE":6135,
+        "DESCRIPTION":" Staffing & Hiring",
+        "Amount":61381.08,
+        "Map_No":53000,
+        "MAP DESCRIPTION":"Professional Services",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5200",
+        "FUND_CODE":"0000",
+        "GL_CODE":5200,
+        "DESCRIPTION":" Emergency Assistance",
+        "Amount":4763.35,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5221",
+        "FUND_CODE":"0000",
+        "GL_CODE":5221,
+        "DESCRIPTION":" Program Levenson Grant",
+        "Amount":186.6,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5208",
+        "FUND_CODE":"0000",
+        "GL_CODE":5208,
+        "DESCRIPTION":" Homecare",
+        "Amount":6401680.7400000002,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5202",
+        "FUND_CODE":"0000",
+        "GL_CODE":5202,
+        "DESCRIPTION":" Direct Assistance",
+        "Amount":252117.24,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5206",
+        "FUND_CODE":"0000",
+        "GL_CODE":5206,
+        "DESCRIPTION":" Housekeeping",
+        "Amount":856.29,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5204",
+        "FUND_CODE":"0000",
+        "GL_CODE":5204,
+        "DESCRIPTION":" Housing",
+        "Amount":587174.42,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5210",
+        "FUND_CODE":"0000",
+        "GL_CODE":5210,
+        "DESCRIPTION":" Personal Care",
+        "Amount":11340.06,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5212",
+        "FUND_CODE":"0000",
+        "GL_CODE":5212,
+        "DESCRIPTION":" Phones",
+        "Amount":976.03,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5214",
+        "FUND_CODE":"0000",
+        "GL_CODE":5214,
+        "DESCRIPTION":" Professional",
+        "Amount":9403.01,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5216",
+        "FUND_CODE":"0000",
+        "GL_CODE":5216,
+        "DESCRIPTION":" Supplies",
+        "Amount":31600.62,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5218",
+        "FUND_CODE":"0000",
+        "GL_CODE":5218,
+        "DESCRIPTION":" Storage",
+        "Amount":23636.95,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5220",
+        "FUND_CODE":"0000",
+        "GL_CODE":5220,
+        "DESCRIPTION":" Transportation",
+        "Amount":29608.19,
+        "Map_No":52500,
+        "MAP DESCRIPTION":"Grants expenses",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5110",
+        "FUND_CODE":"0000",
+        "GL_CODE":5110,
+        "DESCRIPTION":" Direct Fringe Benefits",
+        "Amount":26499.7,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5024",
+        "FUND_CODE":"0000",
+        "GL_CODE":5024,
+        "DESCRIPTION":" Direct Cell Phone Reim",
+        "Amount":31.52,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5119",
+        "FUND_CODE":"0000",
+        "GL_CODE":5119,
+        "DESCRIPTION":" Direct - Retirements-Pension",
+        "Amount":59551.38,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5113",
+        "FUND_CODE":"0000",
+        "GL_CODE":5113,
+        "DESCRIPTION":" Direct - Retirement Benefits",
+        "Amount":27868.14,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5117",
+        "FUND_CODE":"0000",
+        "GL_CODE":5117,
+        "DESCRIPTION":" Direct - Benefits Insurance",
+        "Amount":339375.63,
+        "Map_No":56500,
+        "MAP DESCRIPTION":"Insurance",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5116",
+        "FUND_CODE":"0000",
+        "GL_CODE":5116,
+        "DESCRIPTION":" Direct - Workers Comp Ins",
+        "Amount":23331.81,
+        "Map_No":52000,
+        "MAP DESCRIPTION":"Employee Benefits",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5115",
+        "FUND_CODE":"0000",
+        "GL_CODE":5115,
+        "DESCRIPTION":" Direct - Payroll Taxes",
+        "Amount":231773.55,
+        "Map_No":51500,
+        "MAP DESCRIPTION":"Payroll Taxes",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5011",
+        "FUND_CODE":"0000",
+        "GL_CODE":5011,
+        "DESCRIPTION":" Direct Wages",
+        "Amount":23298.62,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5023",
+        "FUND_CODE":"0000",
+        "GL_CODE":5023,
+        "DESCRIPTION":" Direct - Sick - Used",
+        "Amount":72585.26,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5022",
+        "FUND_CODE":"0000",
+        "GL_CODE":5022,
+        "DESCRIPTION":" Direct - Holiday",
+        "Amount":180623.91,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5021",
+        "FUND_CODE":"0000",
+        "GL_CODE":5021,
+        "DESCRIPTION":" Direct - Vacation Accrual",
+        "Amount":76861.99,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5016",
+        "FUND_CODE":"0000",
+        "GL_CODE":5016,
+        "DESCRIPTION":" Direct - Overtime",
+        "Amount":3256.32,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-5015",
+        "FUND_CODE":"0000",
+        "GL_CODE":5015,
+        "DESCRIPTION":" Direct Labor",
+        "Amount":2614283.5600000001,
+        "Map_No":51000,
+        "MAP DESCRIPTION":"Salaries and wages",
+        "TYPE":"Expenses"
+    },
+    {
+        "STRING":"0000-7012",
+        "FUND_CODE":"0000",
+        "GL_CODE":7012,
+        "DESCRIPTION":" Restricted Contributions",
+        "Amount":-877227.28,
+        "Map_No":47000,
+        "MAP DESCRIPTION":"Use of Restricted Funds",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-7014",
+        "FUND_CODE":"0000",
+        "GL_CODE":7014,
+        "DESCRIPTION":" Releases From Restrictions",
+        "Amount":2041144.55,
+        "Map_No":47000,
+        "MAP DESCRIPTION":"Use of Restricted Funds",
+        "TYPE":"Revenue"
+    },
+    {
+        "STRING":"0000-8020",
+        "FUND_CODE":"0000",
+        "GL_CODE":8020,
+        "DESCRIPTION":" Other Expenses",
+        "Amount":57815.88,
+        "Map_No":54000,
+        "MAP DESCRIPTION":"Office Expenses",
+        "TYPE":"Expenses"
+    }
+]

@@ -1,0 +1,22 @@
+{
+  "query": "what is the type for cfda program 93.568?",
+  "plan": {
+    "tools": [
+      "assess_major_programs"
+    ],
+    "reasoning": "Need to determine the Type A/B classification for a specific CFDA program, which is provided by the assess_major_programs tool.",
+    "direct_answer": null,
+    "question": "what is the type for cfda program 93.568?",
+    "filters": {}
+  },
+  "executed_tools": [
+    "assess_major_programs",
+    "save_audit_trail",
+    "return_result"
+  ],
+  "query_answer": "The CFDA program\u202f93.568 is classified as a **Type\u202fB** program (see the entry for cfda\u202f93.568, which lists `\"type\": \"B\"`). This classification is provided directly in the audit data.",
+  "risk_level": "High",
+  "validation_passed": false,
+  "validation_issues": [],
+  "report_path": ""
+}

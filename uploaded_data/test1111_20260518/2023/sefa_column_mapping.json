@@ -1,0 +1,16 @@
+{
+  "header_row": 1,
+  "mapping": {
+    "CFDA": "CFDANumber",
+    "FUND_CODE": "Fund Codes",
+    "EXPENDITURES": "Federal Expenditures",
+    "PROGRAM_NAME": "Grantor/Program Title",
+    "FEDERAL_PROGRAM": null
+  },
+  "rename_applied": {
+    "CFDANumber": "CFDA",
+    "Fund Codes": "FUND_CODE",
+    "Federal Expenditures": "EXPENDITURES",
+    "Grantor/Program Title": "PROGRAM_NAME"
+  }
+}

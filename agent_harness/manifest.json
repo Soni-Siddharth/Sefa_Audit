@@ -1,0 +1,22 @@
+{
+  "name": "sefa_harness",
+  "version": "1.0.0",
+  "description": "Agent harness that runs the full SEFA audit automation pipeline using Ollama LLM.",
+  "entry_point": "harness.run",
+  "tools": ["bash", "read", "write", "edit", "web_search"],
+  "llm": {
+    "provider": "ollama",
+    "model_env": "OLLAMA_ACTIVE_MODEL",
+    "url_env": "OLLAMA_URL"
+  },
+  "pipeline_steps": [
+    "load_documents",
+    "extract_tables",
+    "validate_totals",
+    "query_erp",
+    "compare_values",
+    "generate_report",
+    "save_audit_trail",
+    "return_result"
+  ]
+}

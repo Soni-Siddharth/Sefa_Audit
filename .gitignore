@@ -1,0 +1,27 @@
+﻿# Environment files
+.env
+*.env
+!.env.example
+!.env.template
+
+# Logs
+*.log
+*.logs
+logs/
+
+# Python cache & virtualenvs
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Node / dependencies
+node_modules/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
